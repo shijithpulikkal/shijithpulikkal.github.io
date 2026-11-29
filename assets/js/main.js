@@ -17,7 +17,8 @@
   const KIND = {
     album: { ext: true, pill: 'Album', label: () => 'Google Photos album', go: `Open album ${ICON.ext}` },
     app: { ext: true, pill: 'Live app', label: () => 'Interactive web app', go: `Open app ${ICON.ext}` },
-    dashboards: { ext: false, pill: 'Dashboards', label: c => `${c.count} dashboards`, go: `View gallery ${ICON.arrow}` }
+    dashboards: { ext: false, pill: 'Dashboards', label: c => `${c.count} dashboards`, go: `View gallery ${ICON.arrow}` },
+    sites: { ext: false, pill: 'Websites', label: c => `${c.count} websites`, go: `View gallery ${ICON.arrow}` }
   };
   const kindOf = c => KIND[c.kind] || KIND.dashboards;
   const target = c => kindOf(c).ext ? ' target="_blank" rel="noopener"' : '';
@@ -53,7 +54,7 @@
   const params = new URLSearchParams(location.search);
   const TOOLS = {
     looker: 'Looker Studio', claude: 'Claude', powerbi: 'Power BI', tableau: 'Tableau', sheets: 'Google Sheets',
-    excel: 'Excel', ai: 'AI', animated: 'Animated'
+    excel: 'Excel', ai: 'AI', animated: 'Animated', web: 'Website'
   };
   // old links from before the tabs were merged
   const OLD = { base44: 'ai', lovable: 'ai', softr: 'ai', html: 'claude' };
@@ -65,12 +66,20 @@
   let filter = 'All';
   let view = items;
 
-  document.title = `${toolName} Dashboards · Shijith Pulikkal`;
-  document.getElementById('gal-title').textContent = `${toolName} Dashboards`;
-  const n = items.length, nLabel = `${n} dashboard${n === 1 ? '' : 's'}`;
-  document.getElementById('gal-sub').textContent = hasLive
+  const isWeb = tool === 'web';
+  const pageTitle = isWeb ? 'Website Development' : `${toolName} Dashboards`;
+  document.title = `${pageTitle} · Shijith Pulikkal`;
+  document.getElementById('gal-title').textContent = pageTitle;
+  const n = items.length, nLabel = `${n} ${isWeb ? 'website' : 'dashboard'}${n === 1 ? '' : 's'}`;
+  document.getElementById('gal-sub').textContent = isWeb
+    ? `${nLabel} I designed and built · each one opens the live site`
+    : hasLive
     ? `${nLabel} · ${n === 1 ? 'opens' : 'every one opens'} a live, clickable report · data is anonymised or sample data`
     : `${nLabel} · click any one to view it full size · data is anonymised or sample data`;
+  if (isWeb) {
+    const tag = document.querySelector('.gal-head .tagline'); if (tag) tag.textContent = 'Web design & development';
+    const s = document.querySelector('.switch'); if (s) s.style.display = 'none';
+  }
   document.querySelectorAll('.switch a').forEach(a => a.setAttribute('aria-current', a.dataset.tool === tool ? 'true' : 'false'));
   // on narrow screens the tab strip scrolls: bring the active tab into view
   const sw = document.querySelector('.switch'), act = sw && sw.querySelector('[aria-current="true"]');
@@ -80,7 +89,7 @@
   const counts = items.reduce((m, d) => (m[d.cat] = (m[d.cat] || 0) + 1, m), {});
   const cats = ['All', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b))];
   const chips = document.getElementById('chips');
-  chips.hidden = cats.length <= 2; // only one topic: filter buttons add nothing
+  chips.hidden = isWeb || cats.length <= 2; // only one topic: filter buttons add nothing
   chips.innerHTML = cats.map(c =>
     `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === 'All'}">${esc(c)}<span class="n">${c === 'All' ? items.length : counts[c]}</span></button>`
   ).join('');
@@ -96,7 +105,7 @@
     gal.classList.toggle('single', view.length === 1);
     gal.innerHTML = view.map((d, i) =>
       `<button class="tile" type="button" data-i="${i}" aria-label="Open ${esc(d.title)}">
-        <img src="${esc(d.img)}" alt="${esc(d.title)} ${toolName} dashboard" loading="lazy" width="${d.w}" height="${d.h}">
+        <img src="${esc(d.img)}" alt="${esc(d.title)} ${isWeb ? 'website' : toolName + ' dashboard'}" loading="lazy" width="${d.w}" height="${d.h}">
         <span class="cap"><small>${esc(d.cat)}</small><b>${esc(d.title)}</b></span></button>`
     ).join('');
   }
@@ -110,15 +119,15 @@
   function show(i) {
     cur = (i + view.length) % view.length;
     const d = view[cur];
-    lbImg.src = d.img; lbImg.alt = `${d.title} ${toolName} dashboard`;
+    lbImg.src = d.img; lbImg.alt = `${d.title} ${isWeb ? 'website' : toolName + ' dashboard'}`;
     lb.querySelector('[data-f=title]').textContent = d.title;
     lb.querySelector('[data-f=cat]').textContent = d.cat;
-    lb.querySelector('[data-f=tool]').textContent = tool === 'ai' ? d.cat : toolName;
+    lb.querySelector('[data-f=tool]').textContent = isWeb ? 'Website development' : tool === 'ai' ? d.cat : toolName;
     lb.querySelector('[data-f=topic]').textContent = d.cat;
     const link = lb.querySelector('[data-f=link]');
     link.href = d.url || d.img;
-    link.querySelector('.lbl').textContent = d.url ? 'Open live dashboard' : 'View full size';
-    lb.querySelector('.note').textContent = d.url
+    link.querySelector('.lbl').textContent = isWeb ? 'Visit live website' : d.url ? 'Open live dashboard' : 'View full size';
+    lb.querySelector('.note').textContent = isWeb ? 'Opens the live website in a new tab.' : d.url
       ? 'Opens the interactive report in a new tab. Data is anonymised or sample data.'
       : 'Opens the full-size image in a new tab. Data is anonymised or sample data.';
     lb.querySelector('[data-f=count]').textContent = `${cur + 1} of ${view.length}`;

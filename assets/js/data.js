@@ -75,6 +75,15 @@ window.CATEGORIES = [
   "count": 2
  },
  {
+  "id": "web",
+  "title": "Website Development",
+  "kind": "sites",
+  "url": "dashboards.html?tool=web",
+  "cover": "assets/covers/web.webp",
+  "blurb": "Business websites I designed and built: a bilingual corporate gifting store for the UAE and the Xtract Studio agency site.",
+  "count": 2
+ },
+ {
   "id": "illustrations",
   "title": "Illustrations & Wallpaper",
   "kind": "album",
@@ -1291,5 +1300,23 @@ window.DASHBOARDS = [
   "url": "https://www.xtractstudio.com/claude/cricket-world-cup-champions",
   "w": 1280,
   "h": 640
+ },
+ {
+  "tool": "web",
+  "title": "Giftech UAE",
+  "cat": "Corporate gifting store",
+  "img": "assets/dashboards/web-giftech-uae.webp",
+  "url": "https://giftechuae.com/",
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "web",
+  "title": "Xtract Studio",
+  "cat": "Agency website",
+  "img": "assets/dashboards/web-xtract-studio.webp",
+  "url": "https://www.xtractstudio.com/",
+  "w": 1440,
+  "h": 900
  }
 ];
