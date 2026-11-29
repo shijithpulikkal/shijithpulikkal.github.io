@@ -142,7 +142,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Website Perf Dashboard",
+  "title": "Website Channel Performance",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/reporting/28735a58-a821-486e-8780-0a21a1a9ef0f",
   "img": "assets/dashboards/looker-website-perf-dashboard.webp",
@@ -151,7 +151,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Emirates",
+  "title": "Airline Financial Highlights",
   "cat": "Other industries",
   "url": "https://lookerstudio.google.com/reporting/1Pyr-w81wdi_hL2bnFdAGKcMaSJB-b4-F",
   "img": "assets/dashboards/looker-emirates.webp",
@@ -160,7 +160,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "GYM",
+  "title": "Gym Strength Tracker",
   "cat": "Other industries",
   "url": "https://lookerstudio.google.com/reporting/edebc5a8-026b-424a-ad00-76c2bb9f26ba",
   "img": "assets/dashboards/looker-gym.webp",
@@ -196,7 +196,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Warehouse Exp Dashboard",
+  "title": "Business Costs & Revenue Tracker",
   "cat": "Finance & sales",
   "url": "https://lookerstudio.google.com/reporting/1e67e527-77c2-4951-90a1-4a7c823970d6",
   "img": "assets/dashboards/looker-warehouse-exp-dashboard.webp",
@@ -205,7 +205,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Funding Services",
+  "title": "Funding by Service & Region",
   "cat": "Finance & sales",
   "url": "https://lookerstudio.google.com/reporting/4ae54e98-6d9d-4ca2-8e36-210b8efeb908",
   "img": "assets/dashboards/looker-funding-services.webp",
@@ -214,7 +214,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Analytics",
+  "title": "GA4 Audience & Geography",
   "cat": "GA4",
   "url": "https://lookerstudio.google.com/reporting/6b1916e5-6f34-4356-b553-493dd7c816e5",
   "img": "assets/dashboards/looker-google-analytics.webp",
@@ -223,7 +223,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "mypizzahome",
+  "title": "Restaurant Orders & Sales",
   "cat": "Marketing",
   "url": "https://lookerstudio.google.com/reporting/226b8cf5-b69e-4929-bb37-ec7cebbc1f11",
   "img": "assets/dashboards/looker-mypizzahome.webp",
@@ -232,7 +232,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Ads Pro V4",
+  "title": "Google Ads Monthly Overview",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/reporting/6d1d2706-20b8-4808-8acf-3b2ce0515ea3",
   "img": "assets/dashboards/looker-google-ads-pro-v4.webp",
@@ -241,7 +241,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Search Console Pro V1",
+  "title": "Search Console Multi-Page Report",
   "cat": "Search Console",
   "url": "https://lookerstudio.google.com/reporting/0c951b0c-6f59-4cb7-9f9d-233e2155af91",
   "img": "assets/dashboards/looker-google-search-console-pro-v1.webp",
@@ -250,7 +250,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Leads Dashboard V3",
+  "title": "Sales Pipeline: Status, Stage & Deals",
   "cat": "Marketing",
   "url": "https://lookerstudio.google.com/reporting/8afc006f-2347-439e-abe4-905ddd93b428",
   "img": "assets/dashboards/looker-leads-dashboard-v3.webp",
@@ -259,7 +259,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "My Financials Dashboard",
+  "title": "Sales Financials Overview",
   "cat": "Finance & sales",
   "url": "https://lookerstudio.google.com/reporting/3b6efb5c-b025-4a10-858a-e6dafe4ef35f",
   "img": "assets/dashboards/looker-my-financials-dashboard.webp",
@@ -268,7 +268,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Multiple Analytics Comparison",
+  "title": "Multi-Property GA4 vs Targets",
   "cat": "Marketing",
   "url": "https://lookerstudio.google.com/reporting/7d46ba60-dcef-41ab-af64-5a0c220cbf04",
   "img": "assets/dashboards/looker-multiple-analytics-comparison.webp",
@@ -286,7 +286,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Monthly Ad Performance V2",
+  "title": "E-commerce Ad Funnel Report",
   "cat": "Marketing",
   "url": "https://lookerstudio.google.com/reporting/c500253d-f05c-45fc-9756-07641e5de3d3",
   "img": "assets/dashboards/looker-monthly-ad-performance-v2.webp",
@@ -295,7 +295,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Data Counter",
+  "title": "Live Data Breach Counter",
   "cat": "Other industries",
   "url": "https://lookerstudio.google.com/reporting/c26c91fa-4533-49af-820a-96ef7c907cbf",
   "img": "assets/dashboards/looker-data-counter.webp",
@@ -313,7 +313,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Monthly Ad Report V1",
+  "title": "Monthly Ad Campaign Report",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/reporting/b9277ac2-33b2-476e-b3c7-bbbc94e29869",
   "img": "assets/dashboards/looker-monthly-ad-report-v1.webp",
@@ -376,7 +376,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Ecommerce V2",
+  "title": "GA4 Ecommerce Overview",
   "cat": "GA4",
   "url": "https://datastudio.google.com/reporting/24ae6989-58e7-4458-a095-9578cd7dee29",
   "img": "assets/dashboards/looker-ecommerce-v2.webp",
@@ -403,7 +403,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "SEO Pro V4",
+  "title": "SEO Snapshot (Green)",
   "cat": "SEO",
   "url": "https://lookerstudio.google.com/reporting/553202e7-74cd-473d-8f3b-a4b69a0ce796",
   "img": "assets/dashboards/looker-seo-pro-v4.webp",
@@ -412,7 +412,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "SEO Pro V3",
+  "title": "SEO Snapshot (Blue)",
   "cat": "SEO",
   "url": "https://lookerstudio.google.com/reporting/64ccc8e8-e6cf-49c3-87fb-595454846894",
   "img": "assets/dashboards/looker-seo-pro-v3.webp",
@@ -421,7 +421,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Credit Card Swipe Timesheet",
+  "title": "Card Swipe Activity by Time",
   "cat": "Other industries",
   "url": "https://lookerstudio.google.com/reporting/4d38dd9a-06bd-4b2c-9e98-2ddeca1f5e7e",
   "img": "assets/dashboards/looker-credit-card-swipe-timesheet.webp",
@@ -439,7 +439,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Agrostat",
+  "title": "Agricultural Product Sales",
   "cat": "Other industries",
   "url": "https://lookerstudio.google.com/reporting/1CxLK02s7XJ6AOPfyMSb7gP_5eICrO-f-",
   "img": "assets/dashboards/looker-agrostat.webp",
@@ -448,7 +448,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Youtube Analytics V2",
+  "title": "YouTube Channel Analytics",
   "cat": "YouTube",
   "url": "https://lookerstudio.google.com/reporting/7114c3da-60b1-45cb-be24-fc511ebc16aa",
   "img": "assets/dashboards/looker-youtube-analytics-v2.webp",
@@ -457,7 +457,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Youtube Analytics",
+  "title": "YouTube Video Performance",
   "cat": "YouTube",
   "url": "https://lookerstudio.google.com/reporting/471896dc-6bfb-4a34-88a0-8f957eb3af4e",
   "img": "assets/dashboards/looker-youtube-analytics.webp",
@@ -475,7 +475,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "SEO Pro V2",
+  "title": "Search Performance Summary",
   "cat": "SEO",
   "url": "https://lookerstudio.google.com/reporting/89195954-53ef-4a29-9996-b114e3ec7c19",
   "img": "assets/dashboards/looker-seo-pro-v2.webp",
@@ -484,7 +484,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "SEO Pro V1",
+  "title": "Search Visibility Guide",
   "cat": "SEO",
   "url": "https://lookerstudio.google.com/reporting/39708a5f-4d28-43cd-ab0b-f4eca2f87525",
   "img": "assets/dashboards/looker-seo-pro-v1.webp",
@@ -502,7 +502,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Search Console V3",
+  "title": "Search Console Landing Pages",
   "cat": "Search Console",
   "url": "https://lookerstudio.google.com/reporting/3dee609a-a6d4-4eab-98fd-5f47a64077f1",
   "img": "assets/dashboards/looker-google-search-console-v3.webp",
@@ -511,7 +511,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Search Console V2",
+  "title": "Search Console Query Report",
   "cat": "Search Console",
   "url": "https://lookerstudio.google.com/u/0/reporting/693bcfa6-8c5e-4384-836c-4a9aacf9b70c",
   "img": "assets/dashboards/looker-google-search-console-v2.webp",
@@ -520,7 +520,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Search Console V4",
+  "title": "Search Console Query Evolution",
   "cat": "Search Console",
   "url": "https://lookerstudio.google.com/reporting/570794d2-fe82-48f9-afb1-4629f20388f8",
   "img": "assets/dashboards/looker-google-search-console-v4.webp",
@@ -529,7 +529,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Amazon Ads V2",
+  "title": "Amazon Advertising Performance",
   "cat": "Amazon",
   "url": "https://lookerstudio.google.com/u/0/reporting/a73f63bd-d911-49db-ab40-3837a81aa63b",
   "img": "assets/dashboards/looker-amazon-ads-v2.webp",
@@ -538,7 +538,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Ads Modern",
+  "title": "Google Ads Campaign Highlights",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/u/0/reporting/01289361-4b8e-49af-b5d8-8825c461635c/page/p_7cwlu24toc/edit",
   "img": "assets/dashboards/looker-google-ads-modern.webp",
@@ -547,7 +547,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Ads Pro V1",
+  "title": "Google Ads Daily Breakdown",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/reporting/3213ffae-c894-499c-a7cd-bedad8c504c1",
   "img": "assets/dashboards/looker-google-ads-pro-v1.webp",
@@ -565,7 +565,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Ads Dashboard Pro V3",
+  "title": "Google Ads Trend Overview",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/reporting/b3a174fa-1c0c-4181-9e58-5029213981fb",
   "img": "assets/dashboards/looker-google-ads-dashboard-pro-v3.webp",
@@ -574,7 +574,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Google Ads Pro V2",
+  "title": "Google Ads Device Performance",
   "cat": "Google Ads",
   "url": "https://lookerstudio.google.com/reporting/c8aa3e74-a736-4e24-90d8-2a429597b119",
   "img": "assets/dashboards/looker-google-ads-pro-v2.webp",
@@ -592,7 +592,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Amazon V4",
+  "title": "Amazon Seller Central Overview",
   "cat": "Amazon",
   "url": "https://lookerstudio.google.com/reporting/496f5668-ffad-43bf-89b8-000dba2449bf",
   "img": "assets/dashboards/looker-amazon-v4.webp",
@@ -601,7 +601,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Amazon Pro V1",
+  "title": "Amazon Marketplace Sales",
   "cat": "Amazon",
   "url": "https://lookerstudio.google.com/reporting/1a6574d4-642b-4822-9f45-7c1b5802921c",
   "img": "assets/dashboards/looker-amazon-pro-v1.webp",
@@ -610,7 +610,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "looker",
-  "title": "Amazon V3",
+  "title": "Amazon Supplier Orders & Profit",
   "cat": "Amazon",
   "url": "https://lookerstudio.google.com/reporting/e96fb878-3267-4971-9e97-571f5e1decb0",
   "img": "assets/dashboards/looker-amazon-v3.webp",
@@ -826,7 +826,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "powerbi",
-  "title": "SaaS/RLS",
+  "title": "Executive SaaS Overview (Row-Level Security)",
   "cat": "SaaS & finance",
   "img": "assets/dashboards/powerbi-saas-rls.webp",
   "url": "https://app.powerbi.com/reportEmbed?reportId=ce27a9cf-f5fd-4658-a701-59583df2e320&autoAuth=true&ctid=12f4b704-e5d2-40eb-b1aa-ce49794e97a7",
@@ -844,7 +844,7 @@ window.DASHBOARDS = [
  },
  {
   "tool": "powerbi",
-  "title": "Gym",
+  "title": "Gym Progress Report",
   "cat": "Operations",
   "img": "assets/dashboards/powerbi-gym.webp",
   "url": "https://app.powerbi.com/view?r=eyJrIjoiNmUyMGRjMTUtMTYxZS00MTgxLTgwNzMtZWRiNTE1Mzk2YjMyIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
