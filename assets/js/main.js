@@ -52,10 +52,13 @@
 
   const params = new URLSearchParams(location.search);
   const TOOLS = {
-    looker: 'Looker Studio', powerbi: 'Power BI', tableau: 'Tableau', sheets: 'Google Sheets & Excel', claude: 'Claude',
-    base44: 'Base44', lovable: 'Lovable', softr: 'Softr', html: 'HTML', animated: 'Animated'
+    looker: 'Looker Studio', claude: 'Claude', powerbi: 'Power BI', tableau: 'Tableau', sheets: 'Google Sheets',
+    excel: 'Excel', ai: 'AI', animated: 'Animated'
   };
-  const tool = TOOLS[params.get('tool')] ? params.get('tool') : 'looker';
+  // old links from before the tabs were merged
+  const OLD = { base44: 'ai', lovable: 'ai', softr: 'ai', html: 'claude' };
+  const asked = OLD[params.get('tool')] || params.get('tool');
+  const tool = TOOLS[asked] ? asked : 'looker';
   const toolName = TOOLS[tool];
   const items = DASH.filter(d => d.tool === tool);
   const hasLive = items.some(d => d.url);
@@ -110,7 +113,7 @@
     lbImg.src = d.img; lbImg.alt = `${d.title} ${toolName} dashboard`;
     lb.querySelector('[data-f=title]').textContent = d.title;
     lb.querySelector('[data-f=cat]').textContent = d.cat;
-    lb.querySelector('[data-f=tool]').textContent = toolName;
+    lb.querySelector('[data-f=tool]').textContent = tool === 'ai' ? d.cat : toolName;
     lb.querySelector('[data-f=topic]').textContent = d.cat;
     const link = lb.querySelector('[data-f=link]');
     link.href = d.url || d.img;

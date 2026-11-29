@@ -11,13 +11,22 @@ window.CATEGORIES = [
   "count": 56
  },
  {
+  "id": "claude",
+  "title": "Claude Dashboards",
+  "kind": "dashboards",
+  "url": "dashboards.html?tool=claude",
+  "cover": "assets/covers/claude.webp",
+  "blurb": "Dashboards and reports built with Claude: sales, marketing, finance and operations samples, a live GA4 Pulse dashboard and an automated GA4 monthly report.",
+  "count": 19
+ },
+ {
   "id": "powerbi",
   "title": "Power BI Dashboards",
   "kind": "dashboards",
   "url": "dashboards.html?tool=powerbi",
   "cover": "assets/covers/powerbi.webp",
-  "blurb": "Retail media, attribution, cohort and executive operations reports.",
-  "count": 7
+  "blurb": "Retail media, attribution, cohort, finance and executive operations reports.",
+  "count": 16
  },
  {
   "id": "tableau",
@@ -25,68 +34,43 @@ window.CATEGORIES = [
   "kind": "dashboards",
   "url": "dashboards.html?tool=tableau",
   "cover": "assets/covers/tableau.webp",
-  "blurb": "Interactive Tableau Public dashboards: executive KPIs, HR analytics and airline customer reviews.",
-  "count": 3
+  "blurb": "Interactive Tableau Public dashboards: executive KPIs, HR, sales, marketing and customer analytics.",
+  "count": 15
  },
  {
   "id": "sheets",
-  "title": "Google Sheets & Excel Dashboards",
+  "title": "Google Sheets Dashboards",
   "kind": "dashboards",
   "url": "dashboards.html?tool=sheets",
   "cover": "assets/covers/sheets.webp",
-  "blurb": "KPI, sales and operations dashboards built in Google Sheets and Excel.",
-  "count": 10
+  "blurb": "KPI, sales, sports and operations dashboards built in Google Sheets.",
+  "count": 12
  },
  {
-  "id": "base44",
-  "title": "Base44 Dashboards",
-  "kind": "app",
-  "url": "https://brightline-solar-flow.base44.app",
-  "cover": "assets/covers/base44.webp",
-  "blurb": "Custom marketing data app built in Base44: blended leads, spend and cost per lead across ads, CallRail and analytics."
+  "id": "excel",
+  "title": "Excel Dashboards",
+  "kind": "dashboards",
+  "url": "dashboards.html?tool=excel",
+  "cover": "assets/covers/excel.webp",
+  "blurb": "Interactive workbooks running live in Excel for the web: SaaS, fleet, energy, finance, HR and supply chain.",
+  "count": 9
  },
  {
-  "id": "lovable",
-  "title": "Lovable Dashboards",
-  "kind": "app",
-  "url": "https://brightline-paid-dashboard.lovable.app/",
-  "cover": "assets/covers/lovable.webp",
-  "blurb": "Paid search performance app built in Lovable, comparing Google, Bing and ChatGPT Ads with date and channel filters."
- },
- {
-  "id": "softr",
-  "title": "Softr Dashboards",
-  "kind": "app",
-  "url": "https://ivory4923.mysoftr.app/",
-  "cover": "assets/covers/softr.webp",
-  "blurb": "ChatGPT Ads performance portal built in Softr, with spend, clicks, conversions and ad-level reporting.",
-  "hero": false
- },
- {
-  "id": "html",
-  "title": "HTML Dashboards",
-  "kind": "app",
-  "url": "https://xtractdesignstudio.github.io/public/ga4-pulse-dashboard.html",
-  "cover": "assets/covers/html.webp",
-  "blurb": "Pulse: a hand-built HTML dashboard reading live from the GA4 Data API, with KPIs, trends, channels, devices and real-time users.",
-  "hero": false
+  "id": "ai",
+  "title": "AI Dashboards",
+  "kind": "dashboards",
+  "url": "dashboards.html?tool=ai",
+  "cover": "assets/covers/ai.webp",
+  "blurb": "Live marketing data apps built with AI app builders: Base44, Lovable and Softr.",
+  "count": 3
  },
  {
   "id": "animated",
   "title": "Animated Dashboards",
-  "kind": "app",
-  "url": "https://public.flourish.studio/visualisation/16878760/",
-  "cover": "assets/covers/animated.webp",
-  "blurb": "Animated data stories built in Flourish, like this bar chart race of company rankings over a decade.",
-  "hero": false
- },
- {
-  "id": "claude",
-  "title": "Claude Dashboards",
   "kind": "dashboards",
-  "url": "dashboards.html?tool=claude",
-  "cover": "assets/covers/claude.webp",
-  "blurb": "Reports and dashboards built with Claude: an automated GA4 monthly client report and an ecommerce dashboard on BigQuery.",
+  "url": "dashboards.html?tool=animated",
+  "cover": "assets/covers/animated.webp",
+  "blurb": "Animated data stories: a Flourish bar chart race and every Cricket World Cup champion.",
   "hero": false,
   "count": 2
  },
@@ -120,69 +104,6 @@ window.CATEGORIES = [
 ];
 
 window.DASHBOARDS = [
- {
-  "tool": "powerbi",
-  "title": "ROAS Command Center",
-  "cat": "Retail media",
-  "url": "https://app.powerbi.com/view?r=eyJrIjoiMTJlMGEzNGYtOWM3Zi00Yjc1LTliZjYtZjFjNmMyYTIxMzYyIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
-  "img": "assets/dashboards/powerbi-roas-command-center.webp",
-  "w": 1245,
-  "h": 720
- },
- {
-  "tool": "powerbi",
-  "title": "GA4 Attribution & Funnel",
-  "cat": "Web & marketing",
-  "url": "https://app.powerbi.com/view?r=eyJrIjoiZWU2Mjc3ZDAtNWYxYi00NmFhLWIzNDEtZWVkOGMyNzFjN2M2IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
-  "img": "assets/dashboards/powerbi-ga4-attribution-funnel.webp",
-  "w": 1245,
-  "h": 720
- },
- {
-  "tool": "powerbi",
-  "title": "RFM Cohort",
-  "cat": "Customer analytics",
-  "url": "https://app.powerbi.com/view?r=eyJrIjoiOWU2MmI2NWItZjZjZC00MGJlLWJiMjAtNjE4MTlmYmNjZTY4IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
-  "img": "assets/dashboards/powerbi-rfm-cohort.webp",
-  "w": 1245,
-  "h": 720
- },
- {
-  "tool": "powerbi",
-  "title": "Executive Operations",
-  "cat": "Operations",
-  "url": "https://app.powerbi.com/view?r=eyJrIjoiZDQ1ZDE4YjEtODhjYy00OTFjLWE3ZTktYjFkMTlkOWJmZDIwIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
-  "img": "assets/dashboards/powerbi-executive-operations.webp",
-  "w": 1245,
-  "h": 720
- },
- {
-  "tool": "powerbi",
-  "title": "SaaS/RLS",
-  "cat": "SaaS & finance",
-  "url": "https://app.powerbi.com/reportEmbed?reportId=ce27a9cf-f5fd-4658-a701-59583df2e320&autoAuth=true&ctid=12f4b704-e5d2-40eb-b1aa-ce49794e97a7",
-  "img": "assets/dashboards/powerbi-saas-rls.webp",
-  "w": 1245,
-  "h": 720
- },
- {
-  "tool": "powerbi",
-  "title": "Amazon Dashboard",
-  "cat": "E-commerce",
-  "url": "https://app.powerbi.com/view?r=eyJrIjoiYTJhZWE0MjMtYjZmMS00YWM0LWI3NzAtMmE5YjYyYzI2MzYzIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
-  "img": "assets/dashboards/powerbi-amazon-dashboard.webp",
-  "w": 905,
-  "h": 593
- },
- {
-  "tool": "powerbi",
-  "title": "Gym",
-  "cat": "Operations",
-  "url": "https://app.powerbi.com/view?r=eyJrIjoiNmUyMGRjMTUtMTYxZS00MTgxLTgwNzMtZWRiNTE1Mzk2YjMyIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
-  "img": "assets/dashboards/powerbi-gym.webp",
-  "w": 1170,
-  "h": 889
- },
  {
   "tool": "looker",
   "title": "GA4 Traffic Intelligence Hub",
@@ -688,101 +609,164 @@ window.DASHBOARDS = [
   "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard A1",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-a1.webp",
-  "url": "",
-  "w": 1600,
-  "h": 860
+  "tool": "claude",
+  "title": "Google Ads Performance",
+  "cat": "Google Ads",
+  "img": "assets/dashboards/claude-google-ads-performance.webp",
+  "url": "https://www.xtractstudio.com/claude/google-ads",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard A2",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-a2.webp",
-  "url": "",
-  "w": 1600,
-  "h": 862
+  "tool": "claude",
+  "title": "Meta Ads Creative Report",
+  "cat": "Meta Ads",
+  "img": "assets/dashboards/claude-meta-ads-creative-report.webp",
+  "url": "https://www.xtractstudio.com/claude/meta-ads-creative",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard A3",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-a3.webp",
-  "url": "",
-  "w": 1600,
-  "h": 863
+  "tool": "claude",
+  "title": "Cross-Channel Paid Media",
+  "cat": "Paid media",
+  "img": "assets/dashboards/claude-cross-channel-paid-media.webp",
+  "url": "https://www.xtractstudio.com/claude/cross-channel",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard A4",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-a4.webp",
-  "url": "",
-  "w": 1600,
-  "h": 863
+  "tool": "claude",
+  "title": "Budget Pacing & Forecast",
+  "cat": "Paid media",
+  "img": "assets/dashboards/claude-budget-pacing-forecast.webp",
+  "url": "https://www.xtractstudio.com/claude/budget-pacing",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard B1",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-b1.webp",
-  "url": "",
-  "w": 1600,
-  "h": 863
+  "tool": "claude",
+  "title": "GoHighLevel Pipeline & Leads",
+  "cat": "CRM",
+  "img": "assets/dashboards/claude-gohighlevel-pipeline-leads.webp",
+  "url": "https://www.xtractstudio.com/claude/ghl-pipeline",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard B2",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-b2.webp",
-  "url": "",
-  "w": 1600,
-  "h": 863
+  "tool": "claude",
+  "title": "Lead-to-Revenue Attribution",
+  "cat": "Attribution",
+  "img": "assets/dashboards/claude-lead-to-revenue-attribution.webp",
+  "url": "https://www.xtractstudio.com/claude/lead-attribution",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard B3",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-b3.webp",
-  "url": "",
-  "w": 1600,
-  "h": 862
+  "tool": "claude",
+  "title": "Sales Rep Leaderboard",
+  "cat": "Sales",
+  "img": "assets/dashboards/claude-sales-rep-leaderboard.webp",
+  "url": "https://www.xtractstudio.com/claude/sales-leaderboard",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Google Sheets Dashboard B4",
-  "cat": "Google Sheets",
-  "img": "assets/dashboards/sheets-google-sheets-dashboard-b4.webp",
-  "url": "",
-  "w": 1600,
-  "h": 863
+  "tool": "claude",
+  "title": "Agency Client Portfolio",
+  "cat": "Agency",
+  "img": "assets/dashboards/claude-agency-client-portfolio.webp",
+  "url": "https://www.xtractstudio.com/claude/agency-portfolio",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Excel Dashboard A1",
-  "cat": "Excel",
-  "img": "assets/dashboards/sheets-excel-dashboard-a1.webp",
-  "url": "",
-  "w": 1600,
-  "h": 863
+  "tool": "claude",
+  "title": "Monday Morning Brief",
+  "cat": "AI summary",
+  "img": "assets/dashboards/claude-monday-morning-brief.webp",
+  "url": "https://www.xtractstudio.com/claude/monday-brief",
+  "w": 1200,
+  "h": 900
  },
  {
-  "tool": "sheets",
-  "title": "Excel Dashboard A2",
-  "cat": "Excel",
-  "img": "assets/dashboards/sheets-excel-dashboard-a2.webp",
-  "url": "",
-  "w": 1600,
-  "h": 862
+  "tool": "claude",
+  "title": "E-commerce Funnel",
+  "cat": "E-commerce",
+  "img": "assets/dashboards/claude-e-commerce-funnel.webp",
+  "url": "https://www.xtractstudio.com/claude/ecommerce-funnel",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Social Media Organic",
+  "cat": "Social media",
+  "img": "assets/dashboards/claude-social-media-organic.webp",
+  "url": "https://www.xtractstudio.com/claude/social-organic",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "SEO Search Console",
+  "cat": "SEO",
+  "img": "assets/dashboards/claude-seo-search-console.webp",
+  "url": "https://www.xtractstudio.com/claude/seo-search-console",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Local Business Leads",
+  "cat": "Local business",
+  "img": "assets/dashboards/claude-local-business-leads.webp",
+  "url": "https://www.xtractstudio.com/claude/local-business",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Email & SMS Marketing",
+  "cat": "Email & SMS",
+  "img": "assets/dashboards/claude-email-sms-marketing.webp",
+  "url": "https://www.xtractstudio.com/claude/email-sms",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "A/B Test Results",
+  "cat": "CRO",
+  "img": "assets/dashboards/claude-a-b-test-results.webp",
+  "url": "https://www.xtractstudio.com/claude/ab-tests",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "TikTok Ads Creative",
+  "cat": "TikTok Ads",
+  "img": "assets/dashboards/claude-tiktok-ads-creative.webp",
+  "url": "https://www.xtractstudio.com/claude/tiktok-ads",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Pulse GA4 Live Dashboard",
+  "cat": "GA4 Data API",
+  "img": "assets/dashboards/claude-pulse-ga4-live-dashboard.webp",
+  "url": "https://www.xtractstudio.com/claude/ga4-pulse-dashboard",
+  "w": 1384,
+  "h": 896
  },
  {
   "tool": "claude",
   "title": "GA4 Monthly Performance Report",
   "cat": "GA4 report",
-  "img": "assets/dashboards/claude-ga4-monthly-report.webp",
-  "url": "claude/ga4-monthly-report.html",
+  "img": "assets/dashboards/claude-ga4-monthly-performance-report.webp",
+  "url": "https://www.xtractstudio.com/claude/ga4-monthly-report",
   "w": 1080,
   "h": 1000
  },
@@ -796,49 +780,148 @@ window.DASHBOARDS = [
   "h": 710
  },
  {
-  "tool": "base44",
-  "title": "Brightline Solar Marketing Overview",
-  "cat": "Marketing data app",
-  "img": "assets/dashboards/app-base44.webp",
-  "url": "https://brightline-solar-flow.base44.app",
-  "w": 1600,
-  "h": 713
+  "tool": "powerbi",
+  "title": "ROAS Command Center",
+  "cat": "Retail media",
+  "img": "assets/dashboards/powerbi-roas-command-center.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiMTJlMGEzNGYtOWM3Zi00Yjc1LTliZjYtZjFjNmMyYTIxMzYyIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1245,
+  "h": 720
  },
  {
-  "tool": "lovable",
-  "title": "Brightline Paid Search Performance",
-  "cat": "Paid search",
-  "img": "assets/dashboards/app-lovable.webp",
-  "url": "https://brightline-paid-dashboard.lovable.app/",
-  "w": 1410,
-  "h": 794
+  "tool": "powerbi",
+  "title": "GA4 Attribution & Funnel",
+  "cat": "Web & marketing",
+  "img": "assets/dashboards/powerbi-ga4-attribution-funnel.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiZWU2Mjc3ZDAtNWYxYi00NmFhLWIzNDEtZWVkOGMyNzFjN2M2IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1245,
+  "h": 720
  },
  {
-  "tool": "softr",
-  "title": "ChatGPT Ads Performance",
-  "cat": "ChatGPT Ads",
-  "img": "assets/dashboards/app-softr.webp",
-  "url": "https://ivory4923.mysoftr.app/",
-  "w": 1250,
-  "h": 845
+  "tool": "powerbi",
+  "title": "RFM Cohort",
+  "cat": "Customer analytics",
+  "img": "assets/dashboards/powerbi-rfm-cohort.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiOWU2MmI2NWItZjZjZC00MGJlLWJiMjAtNjE4MTlmYmNjZTY4IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1245,
+  "h": 720
  },
  {
-  "tool": "html",
-  "title": "Pulse GA4 Live Dashboard",
-  "cat": "GA4 Data API",
-  "img": "assets/dashboards/app-html.webp",
-  "url": "https://xtractdesignstudio.github.io/public/ga4-pulse-dashboard.html",
-  "w": 1384,
-  "h": 896
+  "tool": "powerbi",
+  "title": "Executive Operations",
+  "cat": "Operations",
+  "img": "assets/dashboards/powerbi-executive-operations.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiZDQ1ZDE4YjEtODhjYy00OTFjLWE3ZTktYjFkMTlkOWJmZDIwIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1245,
+  "h": 720
  },
  {
-  "tool": "animated",
-  "title": "Leaderboard History",
-  "cat": "Bar chart race",
-  "img": "assets/dashboards/animated-leaderboard-history.webp",
-  "url": "https://public.flourish.studio/visualisation/16878760/",
-  "w": 1040,
-  "h": 672
+  "tool": "powerbi",
+  "title": "SaaS/RLS",
+  "cat": "SaaS & finance",
+  "img": "assets/dashboards/powerbi-saas-rls.webp",
+  "url": "https://app.powerbi.com/reportEmbed?reportId=ce27a9cf-f5fd-4658-a701-59583df2e320&autoAuth=true&ctid=12f4b704-e5d2-40eb-b1aa-ce49794e97a7",
+  "w": 1245,
+  "h": 720
+ },
+ {
+  "tool": "powerbi",
+  "title": "Amazon Dashboard",
+  "cat": "E-commerce",
+  "img": "assets/dashboards/powerbi-amazon-dashboard.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiYTJhZWE0MjMtYjZmMS00YWM0LWI3NzAtMmE5YjYyYzI2MzYzIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 905,
+  "h": 593
+ },
+ {
+  "tool": "powerbi",
+  "title": "Gym",
+  "cat": "Operations",
+  "img": "assets/dashboards/powerbi-gym.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiNmUyMGRjMTUtMTYxZS00MTgxLTgwNzMtZWRiNTE1Mzk2YjMyIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1170,
+  "h": 889
+ },
+ {
+  "tool": "powerbi",
+  "title": "AI-Powered Customer Support & Churn Intelligence",
+  "cat": "Customer analytics",
+  "img": "assets/dashboards/powerbi-ai-powered-customer-support-churn-intelligence.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiNmY2MjAyNDktNzNmNy00ODc0LTk0NDktYTFjM2VmZWIzYjNlIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 694
+ },
+ {
+  "tool": "powerbi",
+  "title": "HR Attrition Dashboard",
+  "cat": "HR analytics",
+  "img": "assets/dashboards/powerbi-hr-attrition-dashboard.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiYjU1NTc4NmItMzQ0Mi00OTk5LThmOGYtZTc0NTY5OTM1MzhjIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 679
+ },
+ {
+  "tool": "powerbi",
+  "title": "Retail Sales Command Center",
+  "cat": "Sales & retail",
+  "img": "assets/dashboards/powerbi-retail-sales-command-center.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiZWFmMTViMTctMDk0My00ZDUwLTkxNGItZGYyNDMyNzkyYjMwIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "E-commerce Customer Analytics",
+  "cat": "Customer analytics",
+  "img": "assets/dashboards/powerbi-e-commerce-customer-analytics.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiMGZhN2I0Y2MtOTZhMS00YmZmLWE4MzAtZjQ4OTFiNGQ5MWY0IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "Airline On-Time Performance",
+  "cat": "Transportation",
+  "img": "assets/dashboards/powerbi-airline-on-time-performance.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiYWMzOTJmNjgtN2Q0ZS00NzU2LWIxMzctMmRkY2NhNDkyNjZlIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "US Hospital Quality",
+  "cat": "Healthcare",
+  "img": "assets/dashboards/powerbi-us-hospital-quality.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiZjZmYmE3MzQtNzk1Ny00NWU0LThhYWItY2I1YWUyYzc3ODY5IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "Global CO2 and Energy Transition",
+  "cat": "ESG & sustainability",
+  "img": "assets/dashboards/powerbi-global-co2-and-energy-transition.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiYmFjMzA0YjItYzFjNC00MmZkLTk1MzQtMTc0MWY5NDdiNmU0IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "US Macroeconomic Pulse",
+  "cat": "Economics & finance",
+  "img": "assets/dashboards/powerbi-us-macroeconomic-pulse.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiYjg0YjBiNTItNWM5Zi00MGEzLWJhMTMtMjllMDM4MDQ3ZmYzIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "NYC Taxi Revenue and Mobility",
+  "cat": "Urban mobility",
+  "img": "assets/dashboards/powerbi-nyc-taxi-revenue-and-mobility.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiOGYwYTAwN2EtNjUzMS00MjI2LWIwY2YtODA2ZDFlMWNiZGMxIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
  },
  {
   "tool": "tableau",
@@ -846,8 +929,8 @@ window.DASHBOARDS = [
   "cat": "Executive KPIs",
   "img": "assets/dashboards/tableau-xtract-executive-overview.webp",
   "url": "https://public.tableau.com/app/profile/shijith/viz/XtractExecutiveOverview/ExecutiveOverview",
-  "w": 1366,
-  "h": 766
+  "w": 1200,
+  "h": 698
  },
  {
   "tool": "tableau",
@@ -855,8 +938,8 @@ window.DASHBOARDS = [
   "cat": "HR analytics",
   "img": "assets/dashboards/tableau-hr-analytics-dashboard.webp",
   "url": "https://public.tableau.com/app/profile/shijith/viz/HRAnalyticsDashboard-XtractStudio/HRDashboard",
-  "w": 1580,
-  "h": 894
+  "w": 1200,
+  "h": 704
  },
  {
   "tool": "tableau",
@@ -864,7 +947,349 @@ window.DASHBOARDS = [
   "cat": "Customer reviews",
   "img": "assets/dashboards/tableau-british-airways-reviews.webp",
   "url": "https://public.tableau.com/app/profile/shijith/viz/BritishAirwaysReviews-XtractStudio/CustomerReviews",
-  "w": 1366,
-  "h": 766
+  "w": 1200,
+  "h": 698
+ },
+ {
+  "tool": "tableau",
+  "title": "GA4 Ecommerce Performance",
+  "cat": "Web analytics",
+  "img": "assets/dashboards/tableau-ga4-ecommerce-performance.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/GA4EcommercePerformance/GA4EcommercePerformance",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Paid Ads Performance",
+  "cat": "Paid media",
+  "img": "assets/dashboards/tableau-paid-ads-performance.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/PaidAdsPerformance/PaidAdsPerformance",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Customer Retention",
+  "cat": "E-commerce",
+  "img": "assets/dashboards/tableau-customer-retention.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/CustomerRetention_17957580252280/CustomerRetention",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Subscription Churn Analysis",
+  "cat": "Customer churn",
+  "img": "assets/dashboards/tableau-subscription-churn-analysis.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/SubscriptionChurnAnalysis_17957580309560/ChurnOverview",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Hotel Bookings",
+  "cat": "Hospitality",
+  "img": "assets/dashboards/tableau-hotel-bookings.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/HotelBookings_17957599549200/HotelBookings",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Consumer Complaints",
+  "cat": "Finance",
+  "img": "assets/dashboards/tableau-consumer-complaints.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/ConsumerComplaints_17957599558590/ConsumerComplaints",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Airbnb Market Austin",
+  "cat": "Real estate",
+  "img": "assets/dashboards/tableau-airbnb-market-austin.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/AirbnbMarketAustin/AirbnbMarketAustin",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "NYC Road Safety",
+  "cat": "Public safety",
+  "img": "assets/dashboards/tableau-nyc-road-safety.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/NYCRoadSafety/NYCRoadSafety",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Global CO2 and Energy",
+  "cat": "Sustainability",
+  "img": "assets/dashboards/tableau-global-co2-and-energy.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/GlobalCO2andEnergy/GlobalCO2andEnergy",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Retail Store Operations",
+  "cat": "Retail",
+  "img": "assets/dashboards/tableau-retail-store-operations.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/RetailStoreOperations/RetailStoreOperations",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "SaaS Revenue and Retention",
+  "cat": "SaaS",
+  "img": "assets/dashboards/tableau-saas-revenue-and-retention.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/SaaSRevenueandRetention/SaaSRevenueandRetention",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Email Marketing Performance",
+  "cat": "Email marketing",
+  "img": "assets/dashboards/tableau-email-marketing-performance.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/EmailMarketingPerformance_17957612186900/EmailMarketingPerformance",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "sheets",
+  "title": "Athlete Performance Dashboard",
+  "cat": "Sports analytics",
+  "img": "assets/dashboards/sheets-athlete-performance-dashboard.webp",
+  "url": "",
+  "w": 1425,
+  "h": 670
+ },
+ {
+  "tool": "sheets",
+  "title": "Amazon Sales Dashboard",
+  "cat": "E-commerce",
+  "img": "assets/dashboards/sheets-amazon-sales-dashboard.webp",
+  "url": "",
+  "w": 1163,
+  "h": 542
+ },
+ {
+  "tool": "sheets",
+  "title": "Customer Support & SLA Dashboard",
+  "cat": "Customer support",
+  "img": "assets/dashboards/sheets-customer-support-sla-dashboard.webp",
+  "url": "",
+  "w": 1255,
+  "h": 647
+ },
+ {
+  "tool": "sheets",
+  "title": "Investment Portfolio Dashboard",
+  "cat": "Finance",
+  "img": "assets/dashboards/sheets-investment-portfolio-dashboard.webp",
+  "url": "",
+  "w": 1255,
+  "h": 632
+ },
+ {
+  "tool": "sheets",
+  "title": "Rental Portfolio Dashboard",
+  "cat": "Real estate",
+  "img": "assets/dashboards/sheets-rental-portfolio-dashboard.webp",
+  "url": "",
+  "w": 1255,
+  "h": 647
+ },
+ {
+  "tool": "sheets",
+  "title": "Clinic Operations Dashboard",
+  "cat": "Healthcare",
+  "img": "assets/dashboards/sheets-clinic-operations-dashboard.webp",
+  "url": "",
+  "w": 1255,
+  "h": 647
+ },
+ {
+  "tool": "sheets",
+  "title": "Restaurant Performance Dashboard",
+  "cat": "Hospitality",
+  "img": "assets/dashboards/sheets-restaurant-performance-dashboard.webp",
+  "url": "",
+  "w": 1255,
+  "h": 647
+ },
+ {
+  "tool": "sheets",
+  "title": "Lead Generation Dashboard",
+  "cat": "Lead generation",
+  "img": "assets/dashboards/sheets-lead-generation-dashboard.webp",
+  "url": "",
+  "w": 1255,
+  "h": 647
+ },
+ {
+  "tool": "sheets",
+  "title": "Store Command Centre",
+  "cat": "E-commerce",
+  "img": "assets/dashboards/sheets-store-command-centre.webp",
+  "url": "",
+  "w": 1255,
+  "h": 694
+ },
+ {
+  "tool": "sheets",
+  "title": "Hotel Performance Brief",
+  "cat": "Hospitality",
+  "img": "assets/dashboards/sheets-hotel-performance-brief.webp",
+  "url": "",
+  "w": 1253,
+  "h": 694
+ },
+ {
+  "tool": "sheets",
+  "title": "Plant Floor OEE",
+  "cat": "Manufacturing",
+  "img": "assets/dashboards/sheets-plant-floor-oee.webp",
+  "url": "",
+  "w": 1255,
+  "h": 694
+ },
+ {
+  "tool": "sheets",
+  "title": "Northgate Giving",
+  "cat": "Nonprofit",
+  "img": "assets/dashboards/sheets-northgate-giving.webp",
+  "url": "",
+  "w": 1275,
+  "h": 694
+ },
+ {
+  "tool": "excel",
+  "title": "SaaS Revenue & Retention Dashboard",
+  "cat": "SaaS",
+  "img": "assets/dashboards/excel-saas-revenue-retention-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBKv0gTox9VT4RgovWPVRxqAUzUfeKUMeYTetQAxj3ceLY?e=eVwx8R&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1224
+ },
+ {
+  "tool": "excel",
+  "title": "Fleet Delivery Operations Dashboard",
+  "cat": "Logistics",
+  "img": "assets/dashboards/excel-fleet-delivery-operations-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBaG3--gxtuQKn_POG2P2ZvAT_rsHzllb5RKnxVP_5cjXI?e=of45PG&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1045
+ },
+ {
+  "tool": "excel",
+  "title": "Energy & Sustainability Dashboard",
+  "cat": "Sustainability",
+  "img": "assets/dashboards/excel-energy-sustainability-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQDxbrh-v-iHRYn9-JHVMyW0AWRXpJJURCxLA_-zW-Amlxc?e=y7Wewo&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 981
+ },
+ {
+  "tool": "excel",
+  "title": "Amazon Excel Dashboard",
+  "cat": "E-commerce",
+  "img": "assets/dashboards/excel-amazon-excel-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQCJbWh057uIQ5iDwsuf-RnHAUwcNlMi_T5OTGfC5XsvbYI?e=8yeXX5&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 523
+ },
+ {
+  "tool": "excel",
+  "title": "Financial Performance Dashboard",
+  "cat": "Finance",
+  "img": "assets/dashboards/excel-financial-performance-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQC6ahcOm14LQI-w_n-qO8dKASKxjBr2eo2vWPlY7bUvZdo?e=tdoWed&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1388
+ },
+ {
+  "tool": "excel",
+  "title": "HR Workforce Dashboard",
+  "cat": "HR analytics",
+  "img": "assets/dashboards/excel-hr-workforce-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQC7lVcbaLfxRa5LW-31cccQAchP38EsefOmuhaCmHVjmlM?e=durXHA&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1172
+ },
+ {
+  "tool": "excel",
+  "title": "Marketing & Customer Analytics",
+  "cat": "Marketing",
+  "img": "assets/dashboards/excel-marketing-customer-analytics.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQCIY_g8LRuBTqLWhVtb6a2gAfBcggMwVZS4TJM3ckNNkww?e=OEAJsK&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1167
+ },
+ {
+  "tool": "excel",
+  "title": "Project Portfolio Dashboard",
+  "cat": "Project management",
+  "img": "assets/dashboards/excel-project-portfolio-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQDL53HFd54yRoYpVYTbWAKIAWbOKcBCZxTcnkUO1Ihpnfs?e=clF7Nz&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1376
+ },
+ {
+  "tool": "excel",
+  "title": "Supply Chain & Inventory Dashboard",
+  "cat": "Supply chain",
+  "img": "assets/dashboards/excel-supply-chain-inventory-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBB3OGtkKQuQ4WbS8IOR7g9ASFZlt_-pOJ656BQ_7PEZ-E?e=E9lFUf&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!AP3&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1192
+ },
+ {
+  "tool": "ai",
+  "title": "Brightline Solar Marketing Overview",
+  "cat": "Base44",
+  "img": "assets/dashboards/ai-brightline-solar-marketing-overview.webp",
+  "url": "https://brightline-solar-flow.base44.app",
+  "w": 1600,
+  "h": 713
+ },
+ {
+  "tool": "ai",
+  "title": "Brightline Paid Search Performance",
+  "cat": "Lovable",
+  "img": "assets/dashboards/ai-brightline-paid-search-performance.webp",
+  "url": "https://brightline-paid-dashboard.lovable.app/",
+  "w": 1410,
+  "h": 794
+ },
+ {
+  "tool": "ai",
+  "title": "ChatGPT Ads Performance",
+  "cat": "Softr",
+  "img": "assets/dashboards/ai-chatgpt-ads-performance.webp",
+  "url": "https://ivory4923.mysoftr.app/",
+  "w": 1250,
+  "h": 845
+ },
+ {
+  "tool": "animated",
+  "title": "Leaderboard History Demo",
+  "cat": "Flourish bar chart race",
+  "img": "assets/dashboards/animated-leaderboard-history.webp",
+  "url": "https://public.flourish.studio/visualisation/16878760/",
+  "w": 1040,
+  "h": 672
+ },
+ {
+  "tool": "animated",
+  "title": "Cricket World Cup Champions",
+  "cat": "Animated HTML chart",
+  "img": "assets/dashboards/animated-cricket-world-cup-champions.webp",
+  "url": "https://www.xtractstudio.com/claude/cricket-world-cup-champions",
+  "w": 1280,
+  "h": 640
  }
 ];
