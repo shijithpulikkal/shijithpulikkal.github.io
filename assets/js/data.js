@@ -34,8 +34,8 @@ window.CATEGORIES = [
   "kind": "dashboards",
   "url": "dashboards.html?tool=tableau",
   "cover": "assets/covers/tableau.webp",
-  "blurb": "Interactive Tableau Public dashboards: executive KPIs, HR, sales, marketing and customer analytics.",
-  "count": 15
+  "blurb": "Interactive Tableau Public dashboards: executive KPIs, marketing, retention and churn, plus public-data dashboards on manufacturing, credit risk, education, housing, health, earthquakes, SEO, support, supply chain and projects.",
+  "count": 25
  },
  {
   "id": "sheets",
@@ -1199,6 +1199,96 @@ window.DASHBOARDS = [
   "cat": "Email marketing",
   "img": "assets/dashboards/tableau-email-marketing-performance.webp",
   "url": "https://public.tableau.com/app/profile/shijith/viz/EmailMarketingPerformance_17957612186900/EmailMarketingPerformance",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Predictive Maintenance",
+  "cat": "Manufacturing",
+  "img": "assets/dashboards/tableau-predictive-maintenance.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/PredictiveMaintenance_17964275796150/PredictiveMaintenance",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Credit Default Risk",
+  "cat": "Banking",
+  "img": "assets/dashboards/tableau-credit-default-risk.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/CreditDefaultRisk_17964276008240/CreditDefaultRisk",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Student Success",
+  "cat": "Education",
+  "img": "assets/dashboards/tableau-student-success.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/StudentSuccess_17964276474920/StudentSuccess",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "US House Prices",
+  "cat": "Real estate",
+  "img": "assets/dashboards/tableau-us-house-prices.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/USHousePrices/USHousePrices",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Global Life Expectancy",
+  "cat": "Health",
+  "img": "assets/dashboards/tableau-global-life-expectancy.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/GlobalLifeExpectancy_17964277027770/GlobalLifeExpectancy",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Earthquakes 2025",
+  "cat": "Geoscience",
+  "img": "assets/dashboards/tableau-earthquakes-2025.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/Earthquakes2025/Earthquakes2025",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "SEO Search Performance",
+  "cat": "SEO",
+  "img": "assets/dashboards/tableau-seo-search-performance.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/SEOSearchPerformance/SEOSearchPerformance",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Customer Support SLA",
+  "cat": "Customer support",
+  "img": "assets/dashboards/tableau-customer-support-sla.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/CustomerSupportSLA/CustomerSupportSLA",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Supply Chain Fulfilment",
+  "cat": "Supply chain",
+  "img": "assets/dashboards/tableau-supply-chain-fulfilment.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/SupplyChainFulfilment/SupplyChainFulfilment",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "tableau",
+  "title": "Project Portfolio PMO",
+  "cat": "Project management",
+  "img": "assets/dashboards/tableau-project-portfolio-pmo.webp",
+  "url": "https://public.tableau.com/app/profile/shijith/viz/ProjectPortfolioPMO/ProjectPortfolioPMO",
   "w": 1200,
   "h": 675
  },
