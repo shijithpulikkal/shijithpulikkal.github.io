@@ -16,8 +16,8 @@ window.CATEGORIES = [
   "kind": "dashboards",
   "url": "dashboards.html?tool=claude",
   "cover": "assets/covers/claude.webp",
-  "blurb": "Dashboards and reports built with Claude: sales, marketing, finance and operations samples, a live GA4 Pulse dashboard and an automated GA4 monthly report.",
-  "count": 19
+  "blurb": "Dashboards and reports built with Claude: sales, marketing, finance and operations samples, a budget scenario planner, AI-scored call quality, a live GA4 Pulse dashboard and an automated GA4 monthly report.",
+  "count": 25
  },
  {
   "id": "powerbi",
@@ -758,6 +758,60 @@ window.DASHBOARDS = [
   "cat": "TikTok Ads",
   "img": "assets/dashboards/claude-tiktok-ads-creative.webp",
   "url": "https://www.xtractstudio.com/claude/tiktok-ads",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Budget Scenario Planner",
+  "cat": "Budget planning",
+  "img": "assets/dashboards/claude-budget-scenario-planner.webp",
+  "url": "https://www.xtractstudio.com/claude/budget-planner",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "AI Call & Lead Quality",
+  "cat": "Call tracking",
+  "img": "assets/dashboards/claude-ai-call-lead-quality.webp",
+  "url": "https://www.xtractstudio.com/claude/ai-call-quality",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Customer Cohorts & LTV",
+  "cat": "Retention",
+  "img": "assets/dashboards/claude-customer-cohorts-ltv.webp",
+  "url": "https://www.xtractstudio.com/claude/cohorts-ltv",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Amazon Ads",
+  "cat": "Amazon Ads",
+  "img": "assets/dashboards/claude-amazon-ads.webp",
+  "url": "https://www.xtractstudio.com/claude/amazon-ads",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Influencer & Creator Campaigns",
+  "cat": "Influencer",
+  "img": "assets/dashboards/claude-influencer-creator-campaigns.webp",
+  "url": "https://www.xtractstudio.com/claude/influencer-campaigns",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "tool": "claude",
+  "title": "Agency Profitability",
+  "cat": "Agency",
+  "img": "assets/dashboards/claude-agency-profitability.webp",
+  "url": "https://www.xtractstudio.com/claude/agency-profitability",
   "w": 1200,
   "h": 900
  },
