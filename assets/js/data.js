@@ -25,8 +25,8 @@ window.CATEGORIES = [
   "kind": "dashboards",
   "url": "dashboards.html?tool=powerbi",
   "cover": "assets/covers/powerbi.webp",
-  "blurb": "Retail media, attribution, cohort, finance and executive operations reports.",
-  "count": 16
+  "blurb": "Retail media, attribution, cohort, finance and operations reports, plus public-data dashboards on property, crime, energy, healthcare, education, cybersecurity, lending and sport.",
+  "count": 25
  },
  {
   "id": "tableau",
@@ -983,6 +983,87 @@ window.DASHBOARDS = [
   "cat": "Urban mobility",
   "img": "assets/dashboards/powerbi-nyc-taxi-revenue-and-mobility.webp",
   "url": "https://app.powerbi.com/view?r=eyJrIjoiOGYwYTAwN2EtNjUzMS00MjI2LWIwY2YtODA2ZDFlMWNiZGMxIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "UK Property Market Monitor",
+  "cat": "Real estate",
+  "img": "assets/dashboards/powerbi-uk-property-market-monitor.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiNWViM2Y5MDUtNjFlZi00Yzk0LWExMjgtZWE5OWJiOWU3ZWQzIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "Chicago Crime & Public Safety",
+  "cat": "Public safety",
+  "img": "assets/dashboards/powerbi-chicago-crime-public-safety.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiZjZiN2Y1OGEtMTQ1My00MzkzLTk0MWMtODQ0NTZjNDBjYTE3IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "US Power Grid Operations",
+  "cat": "Energy & utilities",
+  "img": "assets/dashboards/powerbi-us-power-grid-operations.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiMTY4ZWM2YTctMmNkYS00OWM5LTllOTQtYzE2OWI0ZWNmMWU5IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "London Short-Term Rental Market",
+  "cat": "Hospitality",
+  "img": "assets/dashboards/powerbi-london-short-term-rental-market.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiZGE3ZDE2ZjEtMmZjNS00YjlkLTkyYzQtNDc1YzNkMzFiNDUwIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "US College Value Explorer",
+  "cat": "Education",
+  "img": "assets/dashboards/powerbi-us-college-value-explorer.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiMDM1OTBhZmItMWFiMi00NzY2LWE5MDQtYjIyZmE2Njk5NjVmIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "Predictive Maintenance Monitor",
+  "cat": "Manufacturing",
+  "img": "assets/dashboards/powerbi-predictive-maintenance-monitor.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiMjEwYzg0MWItYWNkYy00MTdiLWFlMjYtODA5NmVlMmFlYTJhIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "Cyber Vulnerability Intelligence",
+  "cat": "Cybersecurity",
+  "img": "assets/dashboards/powerbi-cyber-vulnerability-intelligence.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiYjFjZTFiN2UtMGU4MC00NWE4LWEzMTAtYTgwZjFlYzFlNzJkIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "Mortgage Lending Insights",
+  "cat": "Banking & lending",
+  "img": "assets/dashboards/powerbi-mortgage-lending-insights.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiY2NlYzQ2ZDMtZGIxMS00M2IyLTg5ZjktYTA2MzA4NDVmYWY5IiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "tool": "powerbi",
+  "title": "NFL Team & Player Performance",
+  "cat": "Sports",
+  "img": "assets/dashboards/powerbi-nfl-team-player-performance.webp",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiY2U2MjcyZWYtYzMyMy00OGE1LTk3MjYtOWQ4OWI1MmZmMGZjIiwidCI6IjEyZjRiNzA0LWU1ZDItNDBlYi1iMWFhLWNlNDk3OTRlOTdhNyJ9",
   "w": 1200,
   "h": 675
  },
