@@ -106,6 +106,7 @@
     gal.innerHTML = view.map((d, i) =>
       `<button class="tile" type="button" data-i="${i}" aria-label="Open ${esc(d.title)}">
         <img src="${esc(d.img)}" alt="${esc(d.title)} ${isWeb ? 'website' : toolName + ' dashboard'}" loading="lazy" width="${d.w}" height="${d.h}">
+        ${d.embed ? '<span class="live-tag">Live preview</span>' : ''}
         <span class="cap"><small>${esc(d.cat)}</small><b>${esc(d.title)}</b></span></button>`
     ).join('');
   }
@@ -114,12 +115,26 @@
   /* ---------- Lightbox ---------- */
   const lb = document.getElementById('lb');
   const lbImg = lb.querySelector('.lb-stage img');
+  // live preview frame for entries with an "embed" URL (animated charts); the still image is used otherwise
+  const lbFrame = document.createElement('iframe');
+  lbFrame.className = 'lb-embed'; lbFrame.hidden = true; lbFrame.setAttribute('allowfullscreen', '');
+  lbImg.after(lbFrame);
   let cur = 0, lastFocus = null;
 
   function show(i) {
     cur = (i + view.length) % view.length;
     const d = view[cur];
-    lbImg.src = d.img; lbImg.alt = `${d.title} ${isWeb ? 'website' : toolName + ' dashboard'}`;
+    if (d.embed) {
+      lbImg.hidden = true; lbImg.removeAttribute('src');
+      lbFrame.hidden = false; lbFrame.title = `${d.title} (live preview)`;
+      lbFrame.style.setProperty('--eh', (d.embedH || 720) + 'px');
+      if (lbFrame.src !== d.embed) lbFrame.src = d.embed;
+    } else {
+      lbFrame.hidden = true; lbFrame.removeAttribute('src'); // stop any animation that was playing
+      lbImg.hidden = false;
+    }
+    if (!d.embed) lbImg.src = d.img;
+    lbImg.alt = `${d.title} ${isWeb ? 'website' : toolName + ' dashboard'}`;
     lb.querySelector('[data-f=title]').textContent = d.title;
     lb.querySelector('[data-f=cat]').textContent = d.cat;
     lb.querySelector('[data-f=tool]').textContent = isWeb ? 'Website development' : tool === 'ai' ? d.cat : toolName;
@@ -132,7 +147,7 @@
       : 'Opens the full-size image in a new tab. Data is anonymised or sample data.';
     lb.querySelector('[data-f=count]').textContent = `${cur + 1} of ${view.length}`;
     // preload neighbours
-    [cur + 1, cur - 1].forEach(j => { const n = view[(j + view.length) % view.length]; if (n) new Image().src = n.img; });
+    [cur + 1, cur - 1].forEach(j => { const n = view[(j + view.length) % view.length]; if (n && !n.embed) new Image().src = n.img; });
   }
   function open(i) {
     lastFocus = document.activeElement;
@@ -141,6 +156,7 @@
   }
   function close() {
     lb.classList.remove('open'); document.body.style.overflow = '';
+    lbFrame.hidden = true; lbFrame.removeAttribute('src'); // stop the animation when the viewer closes
     if (lastFocus) lastFocus.focus();
   }
   gal.addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) open(+t.dataset.i); });

@@ -1685,6 +1685,8 @@ window.DASHBOARDS = [
   "cat": "Flourish bar chart race",
   "img": "assets/dashboards/animated-leaderboard-history.webp",
   "url": "https://public.flourish.studio/visualisation/16878760/",
+  "embed": "https://flo.uri.sh/visualisation/16878760/embed",
+  "embedH": 640,
   "w": 1040,
   "h": 672
  },
@@ -1694,6 +1696,8 @@ window.DASHBOARDS = [
   "cat": "Animated HTML chart",
   "img": "assets/dashboards/animated-cricket-world-cup-champions.webp",
   "url": "https://www.xtractstudio.com/claude/cricket-world-cup-champions",
+  "embed": "https://www.xtractstudio.com/claude/cricket-world-cup-champions",
+  "embedH": 780,
   "w": 1280,
   "h": 640
  },
