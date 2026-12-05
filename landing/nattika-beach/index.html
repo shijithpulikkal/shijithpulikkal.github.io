@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nattika Beach</title>
+<meta name="description" content="Nattika Beach, Thrissur, Kerala: three kilometres of quiet sand on the Arabian Sea, the shore where Chemmeen was filmed, and a coast with centuries of history.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0f0806; --night-2:#1a0e09; --ember:#e8641e; --flame:#f28a2e; --gold:#f4b54a; --gold-soft:#e9c98f;
+  --sand:#f6efe4; --sand-2:#ede2d0; --ink:#21160f; --ink-soft:#5b4a3d; --line:rgba(33,22,15,.14);
+  --on-dark:#f6efe4; --on-dark-soft:rgba(246,239,228,.68); --line-dark:rgba(246,239,228,.14);
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ml:"Noto Serif Malayalam", serif;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--ember)}
+.dark .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.4rem,5vw,4rem);margin:.35em 0 .45em}
+h2 em{font-style:italic;color:var(--ember)}
+.dark h2 em{color:var(--gold)}
+p.lead{font-size:1.12rem;color:var(--ink-soft);max-width:60ch}
+.dark p.lead{color:var(--on-dark-soft)}
+section{padding:120px 0}
+.dark{background:var(--night);color:var(--on-dark)}
+
+/* NAV */
+nav.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.top.scrolled{background:rgba(15,8,6,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line-dark)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{font-family:var(--serif);font-size:1.5rem;color:var(--on-dark);text-decoration:none;letter-spacing:.02em}
+.brand span{font-family:var(--ml);font-size:.95rem;color:var(--gold);margin-left:10px}
+nav.top ul{display:flex;gap:34px;list-style:none}
+nav.top ul a{color:var(--on-dark-soft);text-decoration:none;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;transition:color .3s}
+nav.top ul a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:1px solid var(--line-dark);color:var(--on-dark);padding:8px 14px;border-radius:40px;font:500 .75rem var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--night);color:var(--on-dark);padding:0}
+.hero-img{position:absolute;inset:0;background:url(assets/hero-sunset.jpg) center 38%/cover no-repeat;transform:scale(1.08);animation:drift 22s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+/* boat photo band */
+.photo-band{padding:0;background:var(--night)}
+.photo-band figure{position:relative;margin:0;height:clamp(380px,78vh,820px);overflow:hidden}
+.photo-band img{width:100%;height:100%;object-fit:cover;object-position:62% 58%;display:block;transform:scale(1.06);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.photo-band figure.in img{transform:scale(1)}
+.photo-band figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,8,6,.18) 0%,rgba(15,8,6,0) 35%,rgba(15,8,6,0) 55%,rgba(15,8,6,.72) 100%);pointer-events:none}
+.photo-band figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;color:var(--on-dark)}
+.photo-band figcaption .wrap{padding-bottom:clamp(28px,5vw,56px);display:grid;gap:10px}
+.photo-band figcaption .eyebrow{color:var(--gold)}
+.photo-band figcaption b{font:400 clamp(1.8rem,4vw,3.2rem)/1.05 var(--serif);max-width:18ch}
+.photo-band figcaption b em{color:var(--gold-soft)}
+@media (max-width:700px){.photo-band figure{height:clamp(320px,62vh,520px)}.photo-band img{object-position:72% 66%}}
+/* google links under the map */
+.g-links{display:flex;flex-wrap:wrap;gap:10px;padding:16px 24px;border-top:1px solid var(--line)}
+.g-links a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:40px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.04em;transition:border-color .25s,background .25s}
+.g-links a:hover{border-color:var(--ember);background:var(--sand)}
+.g-links .stars{color:#e8a321;letter-spacing:.08em}
+/* seagull cursor */
+@media (pointer:fine){
+  html,body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg stroke='%231d1410' stroke-width='1.15' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath fill='%23A9A39A' d='M10.5 15Q9.6 10.4 7.6 7.6Q6 5.4 3.6 3.4Q8.6 4.6 11.3 7.4Q13.6 10 14 14.6Z'/%3E%3Cpath fill='%23fff' d='M2 17.2L5.2 16.2Q7.2 14.6 10.2 14.8L19.4 15.9L23.6 14.2L22 17.6Q15.4 20 9.2 19Q6 18.5 5 17.8Z'/%3E%3Cpath fill='%23DAD5CD' d='M11.4 15.6Q13 10.4 17.2 8.4Q23.2 5.6 30.6 4.6Q25.4 8.4 21.8 11Q18.4 13.8 15.4 17Z'/%3E%3C/g%3E%3Cpath fill='%231d1410' d='M30.6 4.6Q28.3 6.3 26.6 7.5L25.4 6Q28 5 30.6 4.6Z M3.6 3.4Q5.4 4 6.6 4.8L5.7 6Q4.7 4.7 3.6 3.4Z'/%3E%3Cpath fill='%23F2B233' stroke='%231d1410' stroke-width='.6' stroke-linejoin='round' d='M1.2 17.6L5 16.3L5.3 17.9Z'/%3E%3Ccircle cx='6.9' cy='16.4' r='.85' fill='%231d1410'/%3E%3C/svg%3E") 1 17,auto}
+  a,button,[role=button],summary,label,select,.btn,.menu-btn{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg stroke='%231d1410' stroke-width='1.15' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath fill='%23C9973F' d='M10.5 15Q9.6 10.4 7.6 7.6Q6 5.4 3.6 3.4Q8.6 4.6 11.3 7.4Q13.6 10 14 14.6Z'/%3E%3Cpath fill='%23fff' d='M2 17.2L5.2 16.2Q7.2 14.6 10.2 14.8L19.4 15.9L23.6 14.2L22 17.6Q15.4 20 9.2 19Q6 18.5 5 17.8Z'/%3E%3Cpath fill='%23F2C46B' d='M11.4 15.6Q13 10.4 17.2 8.4Q23.2 5.6 30.6 4.6Q25.4 8.4 21.8 11Q18.4 13.8 15.4 17Z'/%3E%3C/g%3E%3Cpath fill='%231d1410' d='M30.6 4.6Q28.3 6.3 26.6 7.5L25.4 6Q28 5 30.6 4.6Z M3.6 3.4Q5.4 4 6.6 4.8L5.7 6Q4.7 4.7 3.6 3.4Z'/%3E%3Cpath fill='%23F2B233' stroke='%231d1410' stroke-width='.6' stroke-linejoin='round' d='M1.2 17.6L5 16.3L5.3 17.9Z'/%3E%3Ccircle cx='6.9' cy='16.4' r='.85' fill='%231d1410'/%3E%3C/svg%3E") 1 17,pointer}
+  input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,[contenteditable]{cursor:text}
+}
+/* live seagull cursor (JS) */
+html.gull-on,html.gull-on *{cursor:none!important}
+html.gull-on input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),html.gull-on textarea{cursor:text!important}
+.gull{position:fixed;left:0;top:0;z-index:2147483647;pointer-events:none;width:52px;height:44px;opacity:0;transition:opacity .25s;will-change:transform}
+.gull.show{opacity:1}
+.gull svg{display:block;width:52px;height:44px;overflow:visible;transform-origin:2.4px 24px;transition:transform .28s cubic-bezier(.3,.7,.3,1);filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.gull .ring{transform-box:fill-box;transform-origin:center;transform:scale(0);opacity:0;transition:transform .25s,opacity .25s}
+.gull.hot .ring{transform:scale(1);opacity:1}
+/* sea sound toggle */
+.sea-btn{position:fixed;left:clamp(14px,2.2vw,28px);bottom:clamp(14px,2.2vw,28px);z-index:60;display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:40px;border:1px solid rgba(246,239,228,.22);background:rgba(15,8,6,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--on-dark);font:500 .72rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;box-shadow:0 10px 30px -12px rgba(0,0,0,.55);transition:background .3s,border-color .3s,transform .3s}
+.sea-btn:hover{background:rgba(15,8,6,.82);border-color:var(--gold);transform:translateY(-2px)}
+.sea-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.sea-btn .bars{display:flex;align-items:flex-end;gap:2px;width:18px;height:14px}
+.sea-btn .bars i{flex:1;height:30%;border-radius:2px;background:var(--gold);transition:height .4s}
+.sea-btn.on .bars i{animation:sea-bar 1.6s ease-in-out infinite}
+.sea-btn.on .bars i:nth-child(2){animation-delay:-.4s}.sea-btn.on .bars i:nth-child(3){animation-delay:-.8s}.sea-btn.on .bars i:nth-child(4){animation-delay:-1.2s}
+@keyframes sea-bar{0%,100%{height:25%}50%{height:100%}}
+.sea-btn .state{color:var(--gold);min-width:2.2em}
+.sea-btn.hint{animation:sea-hint 2.4s ease-in-out 2.5s 2}
+@keyframes sea-hint{0%,100%{box-shadow:0 10px 30px -12px rgba(0,0,0,.55),0 0 0 0 rgba(244,181,74,0)}50%{box-shadow:0 10px 30px -12px rgba(0,0,0,.55),0 0 0 8px rgba(244,181,74,.18)}}
+@media (max-width:600px){.sea-btn .label{display:none}.sea-btn{padding:11px 14px}}
+/* breeze + birds */
+.hero-sway{position:absolute;inset:-2% -1% 0;transform-origin:50% 100%;animation:sway 8s ease-in-out infinite alternate}
+@keyframes sway{0%{transform:skewX(-.55deg) translateX(-.3%)}100%{transform:skewX(.45deg) translateX(.25%)}}
+.breeze{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+.birds{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.bird{position:absolute;left:0;will-change:transform;animation:fly linear infinite}
+.bird .bob{animation:bob ease-in-out infinite alternate}
+.bird svg{display:block;fill:#0d0705;overflow:visible}
+@keyframes fly{from{transform:translateX(-8vw)}to{transform:translateX(108vw)}}
+@keyframes fly-rtl{from{transform:translateX(108vw)}to{transform:translateX(-8vw)}}
+.bird.rtl{animation-name:fly-rtl}
+.photo-band .birds{z-index:1}
+.photo-band .rain{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+.photo-band figure.rainy img{filter:saturate(.88) brightness(.94)}
+@keyframes bob{from{transform:translateY(-10px) rotate(-3deg)}to{transform:translateY(12px) rotate(2deg)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,8,6,.35) 0%,rgba(15,8,6,0) 30%,rgba(15,8,6,.25) 55%,rgba(15,8,6,.96) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:9vh}
+.hero .ml{font-family:var(--ml);font-size:clamp(1rem,2vw,1.35rem);color:var(--gold);letter-spacing:.06em}
+.hero h1{font-size:clamp(4.2rem,14vw,11.5rem);font-weight:400;line-height:.86;margin:.08em 0 .14em;letter-spacing:-.025em}
+.hero h1 i{font-weight:400;color:var(--gold-soft)}
+.hero p{max-width:46ch;font-size:clamp(1rem,1.5vw,1.18rem);color:var(--on-dark-soft);font-weight:300}
+.hero-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
+.coord-chip{display:inline-flex;align-items:center;gap:14px;border:1px solid var(--line-dark);background:rgba(15,8,6,.42);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:14px 22px;border-radius:60px;font-size:.82rem;letter-spacing:.12em;color:var(--on-dark)}
+.coord-chip .dot{width:8px;height:8px;border-radius:50%;background:var(--flame);box-shadow:0 0 0 0 rgba(242,138,46,.7);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(242,138,46,0)}100%{box-shadow:0 0 0 0 rgba(242,138,46,0)}}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 30px;border-radius:60px;background:linear-gradient(120deg,var(--ember),var(--gold));color:var(--night);font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -12px rgba(232,100,30,.7)}
+.btn.ghost{background:none;color:var(--on-dark);border:1px solid var(--line-dark)}
+.btn.ghost:hover{border-color:var(--gold);box-shadow:none}
+.scroll-cue{position:absolute;left:50%;bottom:22px;z-index:2;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:cue 2.2s infinite}
+@keyframes cue{0%{opacity:0;transform:translate(-50%,-10px)}50%{opacity:1}100%{opacity:0;transform:translate(-50%,10px)}}
+
+/* FACTS */
+.facts{background:var(--night);color:var(--on-dark);padding:0 0 90px}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-dark)}
+.fact{padding:38px 26px 0 0}
+.fact+.fact{padding-left:26px;border-left:1px solid var(--line-dark)}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4vw,3.3rem);line-height:1;color:var(--gold-soft)}
+.fact span{display:block;margin-top:12px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-soft)}
+
+/* INTRO / LOCATION */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+.loc-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(33,22,15,.35)}
+.loc-card iframe{width:100%;height:360px;border:0;display:block}
+.loc-meta{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.loc-meta div{padding:22px 24px}
+.loc-meta div+div{border-left:1px solid var(--line)}
+.loc-meta small{display:block;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
+.loc-meta strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.75rem;margin-top:4px}
+.loc-meta em{font-style:normal;font-size:.85rem;color:var(--ink-soft)}
+.loc-note{padding:14px 24px;font-size:.78rem;color:var(--ink-soft);border-top:1px solid var(--line);background:var(--sand)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pill{border:1px solid var(--line);border-radius:40px;padding:8px 16px;font-size:.82rem;color:var(--ink-soft)}
+
+/* HISTORY TIMELINE */
+.history{background:var(--sand-2)}
+.history-head{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:70px}
+.timeline{position:relative;border-left:1px solid var(--line);margin-left:140px}
+.t-item{position:relative;padding:0 0 54px 48px}
+.t-item:last-child{padding-bottom:0}
+.t-item::before{content:"";position:absolute;left:-6px;top:12px;width:11px;height:11px;border-radius:50%;background:var(--sand-2);border:2px solid var(--ember)}
+.t-year{position:absolute;left:-140px;top:0;width:110px;text-align:right;font-family:var(--serif);font-size:1.7rem;color:var(--ember);line-height:1.3}
+.t-item h3{font-size:1.7rem;margin-bottom:8px}
+.t-item p{color:var(--ink-soft);max-width:62ch}
+.t-item .ml{font-family:var(--ml);font-size:.88em;color:var(--ink)}
+
+/* CHEMMEEN */
+.chemmeen{position:relative;overflow:hidden}
+.chemmeen::before{content:"ചെമ്മീൻ";position:absolute;right:-2vw;top:40px;font-family:var(--ml);font-size:clamp(7rem,20vw,18rem);line-height:1;color:rgba(244,181,74,.05);pointer-events:none;white-space:nowrap}
+.chem-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;position:relative}
+.reel{display:grid;grid-template-columns:1fr 1fr;gap:16px;position:sticky;top:96px}
+.reel figure{border-radius:16px;overflow:hidden;position:relative;background:#000}
+.reel figure:first-child{grid-column:1/-1}
+.reel img{width:100%;height:100%;object-fit:cover;filter:sepia(.35) contrast(1.05);transition:transform 1.2s,filter .6s}
+.reel figure:hover img{transform:scale(1.04);filter:sepia(.1)}
+.reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 14px;font-size:.74rem;letter-spacing:.06em;color:var(--on-dark);background:linear-gradient(transparent,rgba(15,8,6,.88))}
+.credits{margin-top:40px;border-top:1px solid var(--line-dark)}
+.credits div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line-dark);font-size:.92rem}
+.credits dt{color:var(--on-dark-soft);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;padding-top:3px}
+.credits dd{text-align:right;font-family:var(--serif);font-size:1.2rem}
+.chem-story p{color:var(--on-dark-soft);margin-bottom:18px}
+.chem-story p strong{color:var(--on-dark);font-weight:500}
+.award{display:flex;gap:18px;align-items:center;margin-top:34px;padding:22px 24px;border:1px solid rgba(244,181,74,.35);border-radius:18px;background:linear-gradient(120deg,rgba(232,100,30,.12),rgba(244,181,74,.04))}
+.award .medal{flex:none;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe3a1,var(--gold) 45%,#a8661c);box-shadow:0 0 30px rgba(244,181,74,.35)}
+.award b{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:500;color:var(--gold-soft)}
+.award span{font-size:.86rem;color:var(--on-dark-soft)}
+
+/* FESTIVAL */
+.fest{background:linear-gradient(170deg,#2a1109 0%,#5a1d0a 45%,#b8461a 100%);color:var(--on-dark);position:relative;overflow:hidden}
+.fest::after{content:"";position:absolute;inset:auto -10% -45% -10%;height:70%;background:radial-gradient(ellipse at center,rgba(244,181,74,.45),transparent 65%);pointer-events:none}
+.fest .wrap{position:relative;z-index:1}
+.fest p.lead{color:var(--on-dark-soft)}
+.fest .eyebrow,.fest h2 em{color:var(--gold)}
+.fest-top{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:end}
+.fest-date{font-family:var(--serif);font-size:clamp(5rem,12vw,9.5rem);line-height:.85;color:var(--gold-soft);font-weight:400}
+.fest-date small{display:block;font-family:var(--sans);font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--on-dark-soft);margin-top:18px}
+.fest-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:70px}
+.f-card{padding:30px 28px;border-radius:20px;background:rgba(15,8,6,.28);border:1px solid rgba(246,239,228,.12);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.f-card .k{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.f-card h3{font-size:1.75rem;margin:10px 0 10px}
+.f-card p{font-size:.94rem;color:var(--on-dark-soft)}
+.arts{margin-top:50px;display:flex;flex-wrap:wrap;gap:10px}
+.arts span{padding:8px 16px;border-radius:40px;border:1px solid rgba(246,239,228,.2);font-size:.82rem;color:var(--on-dark)}
+
+/* HERITAGE */
+.heritage-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:60px}
+.h-card{border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.h-card.big{grid-column:span 7}
+.h-card.tall{grid-column:span 5}
+.h-card.third{grid-column:span 4}
+.h-card .img{aspect-ratio:16/10;overflow:hidden;background:var(--sand-2)}
+.h-card.tall .img{aspect-ratio:auto;flex:1;min-height:260px}
+.h-card .img img{width:100%;height:100%;object-fit:cover;filter:sepia(.25);transition:transform 1.2s}
+.h-card:hover .img img{transform:scale(1.05)}
+.h-card .body{padding:24px 26px 28px}
+.h-card .k{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ember)}
+.h-card h3{font-size:1.6rem;margin:6px 0 8px}
+.h-card p{font-size:.93rem;color:var(--ink-soft)}
+.h-card.text{background:var(--night);color:var(--on-dark);border-color:transparent;justify-content:flex-end}
+.h-card.text p{color:var(--on-dark-soft)}
+.h-card.text .k{color:var(--gold)}
+
+/* RESORTS */
+.resorts{background:var(--sand-2)}
+.resort-list{margin-top:60px;border-top:1px solid var(--line)}
+.resort{display:grid;grid-template-columns:70px 1.1fr 1.4fr 180px;gap:30px;align-items:start;padding:36px 0;border-bottom:1px solid var(--line);transition:background .4s}
+.resort:hover{background:rgba(255,255,255,.4)}
+.resort .n{font-family:var(--serif);font-size:1.3rem;color:var(--ember);padding-top:6px}
+.resort h3{font-size:2rem}
+.resort .type{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin-top:8px}
+.resort p{color:var(--ink-soft);font-size:.96rem}
+.resort .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.resort .tags span{font-size:.72rem;padding:6px 12px;border-radius:30px;background:#fff;border:1px solid var(--line);white-space:nowrap}
+.disclaimer{margin-top:24px;font-size:.82rem;color:var(--ink-soft)}
+
+/* VISIT */
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);border-radius:22px;overflow:hidden;margin-top:60px}
+.v-cell{background:var(--night);padding:38px 32px}
+.v-cell .k{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.v-cell h3{font-size:1.65rem;margin:10px 0 12px}
+.v-cell p,.v-cell li{color:var(--on-dark-soft);font-size:.94rem}
+.v-cell ul{list-style:none}
+.v-cell li{padding:7px 0;border-bottom:1px solid var(--line-dark);display:flex;justify-content:space-between;gap:12px}
+.v-cell li b{color:var(--on-dark);font-weight:500}
+.cta-band{margin-top:90px;text-align:center}
+.cta-band h2{font-size:clamp(2.6rem,6vw,5rem)}
+.cta-band .actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+
+/* FOOTER */
+footer{background:#080403;color:var(--on-dark-soft);padding:80px 0 40px;font-size:.86rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:60px}
+footer h4{font-family:var(--sans);font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:500}
+footer ul{list-style:none}
+footer li{margin-bottom:8px}
+footer a{text-decoration:none;border-bottom:1px solid var(--line-dark);transition:color .3s,border-color .3s}
+footer a:hover{color:var(--gold);border-color:var(--gold)}
+.foot-brand{font-family:var(--serif);font-size:2.4rem;color:var(--on-dark);line-height:1}
+.credit{margin-top:70px;padding-top:30px;border-top:1px solid var(--line-dark);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.xs{display:flex;align-items:center;gap:18px;text-decoration:none;border:0}
+.xs-badge{background:#002B3D;border-radius:14px;padding:10px;display:flex}
+.xs-badge img{width:120px;height:auto}
+.xs small{display:block;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:#68CBDB}
+.xs strong{font-weight:600;color:var(--on-dark);font-size:.95rem}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  section{padding:90px 0}
+  .split,.history-head,.chem-grid,.fest-top{grid-template-columns:1fr;gap:48px}
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){border-left:0;padding-left:0}
+  .fest-cards,.visit-grid{grid-template-columns:1fr}
+  .h-card.big,.h-card.tall,.h-card.third{grid-column:1/-1}
+  .resort{grid-template-columns:50px 1fr;gap:14px 20px}
+  .resort p,.resort .tags{grid-column:2}
+  .resort .tags{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.top ul{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:rgba(15,8,6,.96);padding:12px 28px 24px;border-bottom:1px solid var(--line-dark)}
+  nav.top ul.open{display:flex}
+  nav.top ul a{display:block;padding:14px 0;border-bottom:1px solid var(--line-dark)}
+  .menu-btn{display:block}
+}
+@media (max-width:620px){
+  .wrap{padding:0 16px}
+  .timeline{margin-left:0;border-left:0}
+  .t-item{padding:0 0 40px 22px;border-left:1px solid var(--line)}
+  .t-item::before{left:-6px}
+  .t-year{position:static;width:auto;text-align:left;margin-bottom:4px}
+  .facts-grid{grid-template-columns:1fr}
+  .fact,.fact+.fact{padding:26px 0 0;border-left:0}
+  .loc-meta{grid-template-columns:1fr}
+  .loc-meta div+div{border-left:0;border-top:1px solid var(--line)}
+  .foot-grid{grid-template-columns:1fr}
+  .credits div{flex-direction:column;gap:2px}
+  .credits dd{text-align:left}
+  .reel{grid-template-columns:1fr}
+  .hero-row{flex-direction:column;align-items:flex-start}
+}
+
+/* CHEMMEEN NUMBERS */
+.chem-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:22px;border:1px solid var(--line-dark);border-radius:18px;overflow:hidden;background:var(--line-dark)}
+.chem-nums div{background:var(--night);padding:18px 14px;display:grid;gap:4px;text-align:center}
+.chem-nums b{font:400 clamp(1.3rem,2.2vw,1.75rem)/1.05 var(--serif);color:var(--gold-soft);white-space:nowrap}
+.chem-nums span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark-soft)}
+
+/* MEMORIES */
+.memories{background:var(--sand)}
+.mem-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:56px}
+.mem{padding:28px 24px;border-radius:20px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;position:relative}
+.mem .k{font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--ember)}
+.mem h3{font-size:1.4rem;line-height:1.2}
+.mem p{font-size:.92rem;color:var(--ink-soft)}
+.src-note{margin-top:28px;font-size:.8rem;color:var(--ink-soft)}
+.src-note a{color:var(--ink);text-decoration-color:var(--ember);text-underline-offset:3px}
+
+/* SHORE LIFE */
+.shore{background:var(--sand-2)}
+.shore-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;margin-top:56px}
+.shot{margin:0;border-radius:20px;overflow:hidden;position:relative;background:#000}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.035)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;font-size:.8rem;letter-spacing:.04em;color:var(--on-dark);background:linear-gradient(transparent,rgba(15,8,6,.82))}
+.shot.wide{grid-column:span 7;aspect-ratio:3/2}
+.shot.side{grid-column:span 5;aspect-ratio:auto}
+.yt-poster{display:block;padding:0;cursor:pointer;background:#000 center/cover no-repeat;color:var(--on-dark);font:inherit;text-align:left}
+.yt-poster::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,8,6,.1),rgba(15,8,6,.7))}
+.yt-poster .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:linear-gradient(120deg,var(--ember),var(--gold));box-shadow:0 12px 40px -8px rgba(232,100,30,.7);transition:transform .3s}
+.yt-poster .play::after{content:"";position:absolute;left:34px;top:26px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent var(--night)}
+.yt-poster:hover .play,.yt-poster:focus-visible .play{transform:scale(1.08)}
+.yt-poster:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.yt-poster .cap{position:absolute;left:22px;right:22px;bottom:18px;display:grid;gap:4px}
+.yt-poster .cap small{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.yt-poster .cap b{font:400 clamp(1.15rem,2vw,1.6rem)/1.15 var(--serif)}
+
+/* COLOUR ON THE COAST */
+.colour{padding-bottom:130px}
+.colour-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:70px;align-items:center}
+.fest-logo{justify-self:end;width:min(100%,320px);aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;padding:15%;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.6),0 0 0 10px rgba(246,239,228,.08)}
+.fest-logo img{width:100%;height:auto;display:block}
+.colour-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:64px}
+.colour-grid .shot{aspect-ratio:4/5}
+.colour-grid .shot:nth-child(1) img{object-position:22% 50%}
+.colour-grid .shot:nth-child(2) img{object-position:40% 50%}
+.colour-grid .shot:nth-child(3) img{object-position:55% 50%}
+.photo-credit{margin-top:22px;font-size:.78rem;color:var(--on-dark-soft)}
+
+@media (max-width:980px){
+  .mem-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shot.wide,.shot.side{grid-column:1/-1}
+  .shot.side{aspect-ratio:3/2}
+  .colour-top{grid-template-columns:1fr;gap:40px}.fest-logo{justify-self:start;width:220px}
+}
+@media (max-width:620px){
+  .chem-nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mem-grid,.colour-grid{grid-template-columns:1fr}
+  .colour-grid .shot{aspect-ratio:4/3}
+  .yt-poster .play{width:64px;height:64px;margin:-32px 0 0 -32px}.yt-poster .play::after{left:26px;top:20px;border-width:12px 0 12px 20px}
+}
+
+/* GOLDEN REELS */
+.reels-sec{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 0%,rgba(244,181,74,.14),transparent 55%),var(--night)}
+.reels{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:22px;margin-top:56px;align-items:start}
+.stage{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(244,181,74,.25),0 40px 80px -40px rgba(232,100,30,.45)}
+.stage iframe,.stage .yt-poster{position:absolute;inset:0;width:100%;height:100%;border:0}
+.playlist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pl-item{width:100%;display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;padding:10px;border-radius:16px;border:1px solid var(--line-dark);background:rgba(246,239,228,.03);color:var(--on-dark);font:inherit;text-align:left;cursor:pointer;transition:background .3s,border-color .3s}
+.pl-item:hover{background:rgba(246,239,228,.07);border-color:rgba(244,181,74,.45)}
+.pl-item:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pl-item.on{border-color:var(--gold);background:linear-gradient(120deg,rgba(232,100,30,.18),rgba(244,181,74,.06))}
+.pl-thumb{position:relative;aspect-ratio:16/9;border-radius:10px;background:#000 center/cover no-repeat;overflow:hidden}
+.pl-thumb i{position:absolute;left:8px;bottom:6px;font:italic 400 1.15rem/1 var(--serif);color:var(--gold-soft);text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.pl-item.on .pl-thumb::after{content:"";position:absolute;inset:0;border:2px solid var(--gold);border-radius:10px}
+.pl-text{display:grid;gap:4px}
+.pl-text b{font:400 1.15rem/1.2 var(--serif)}
+.pl-item.on .pl-text b{color:var(--gold-soft)}
+.pl-text small{font-size:.78rem;color:var(--on-dark-soft);line-height:1.4}
+.reels-note{margin-top:26px;font-size:.8rem;color:var(--on-dark-soft)}
+.reels-note a{color:var(--on-dark);text-decoration-color:var(--gold);text-underline-offset:3px}
+.reels-note .file-note{display:none}
+html.from-file .reels-note .file-note{display:inline}
+@media (max-width:980px){.reels{grid-template-columns:1fr}.playlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.playlist{grid-template-columns:1fr}.pl-item{grid-template-columns:112px minmax(0,1fr)}}
+.pl-text .yr,.yt-poster .cap .yr{display:inline-block;margin-left:6px;padding:2px 8px;border:1px solid rgba(244,181,74,.5);border-radius:20px;font:500 .62em/1.3 var(--sans);letter-spacing:.12em;color:var(--gold);vertical-align:middle}
+</style>
+</head>
+<body>
+
+<nav class="top" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">Nattika<span>നാട്ടിക</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#about">The Shore</a></li>
+      <li><a href="#history">History</a></li>
+      <li><a href="#chemmeen">Chemmeen</a></li>
+      <li><a href="#reels">Videos</a></li>
+      <li><a href="#shore">Fishing</a></li>
+      <li><a href="#resorts">Stay</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-sway">
+  <div class="hero-img" role="img" aria-label="Coconut palms silhouetted against an orange sunset over the sea at Nattika Beach, with fishing boats on the sand"></div>
+  </div>
+  <canvas class="breeze" id="breeze" aria-hidden="true"></canvas>
+  <div class="birds" id="birds" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="ml">നാട്ടിക കടപ്പുറം · Thrissur, Kerala</div>
+    <h1>Nattika <i>Beach</i></h1>
+    <div class="hero-row">
+      <p>Three kilometres of quiet sand on the Arabian Sea, lined with coconut palms and fishing boats. Chemmeen was filmed here, and the sunsets are among the finest on the Malabar coast.</p>
+      <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+        <span class="coord-chip"><span class="dot"></span>10°24′ N &nbsp;·&nbsp; 76°05′ E</span>
+        <a class="btn" href="#about">Explore the coast <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</header>
+
+<!-- FACTS -->
+<div class="facts">
+  <div class="wrap">
+    <div class="facts-grid">
+      <div class="fact reveal"><b>3 km</b><span>Of white sand shoreline</span></div>
+      <div class="fact reveal"><b>~25 km</b><span>West of Thrissur town</span></div>
+      <div class="fact reveal"><b>1965</b><span>Chemmeen filmed on this shore</span></div>
+      <div class="fact reveal"><b>Jan</b><span>Nattika Beach Festival</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT / LOCATION -->
+<section id="about">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="eyebrow">The Shore</div>
+      <h2>Between the <em>Arabian Sea</em> and the Canoli Canal</h2>
+      <p class="lead">Nattika lies on the Manappuram coast, the strip of land between the sea and the Canoli Canal that runs from Chettuva to Palappetty. Fishing villages, coconut groves and old family homes line the sand.</p>
+      <p class="lead" style="margin-top:18px">The beach was once known as <strong>Attakuzhi Bandhar Kadappuram</strong>. It is still a working fishing shore: country boats lie on the sand, nets dry in the sun, and in the evening the sun goes down behind the palms.</p>
+      <div class="pills">
+        <span class="pill">Nattika Grama Panchayat</span>
+        <span class="pill">Thalikulam Block</span>
+        <span class="pill">Thrissur District</span>
+        <span class="pill">PIN 680566</span>
+      </div>
+    </div>
+    <div class="loc-card reveal">
+      <iframe title="Google Map of Nattika Beach, Thrissur" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=10.4130929,76.0848884%20(Nattika%20Beach)&amp;z=16&amp;hl=en&amp;output=embed"></iframe>
+      <div class="loc-meta">
+        <div><small>Latitude</small><strong>10.4131° N</strong><em>10° 24′ 47″ N</em></div>
+        <div><small>Longitude</small><strong>76.0849° E</strong><em>76° 05′ 06″ E</em></div>
+      </div>
+      <div class="g-links">
+        <a href="https://www.google.com/maps/place/Nattika+Beach/@10.4130929,76.0848884,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba78cb2aa734f41:0x50dc155b2508a33b!8m2!3d10.4130929!4d76.0848884!16s%2Fg%2F11c5_lx6bg" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> Reviews &amp; photos on Google ↗</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=10.4130929,76.0848884" target="_blank" rel="noopener">Directions ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="photo-band" aria-label="Fishing boats on Nattika Beach">
+  <figure class="reveal-img"><img src="assets/boats-shore.jpg?v=2" alt="A turquoise and yellow fishing boat pulled up on the sand at Nattika Beach, crows perched along its rim, with the sea and more boats behind" width="2000" height="1334" loading="lazy" decoding="async">
+    <canvas class="rain" id="rain" aria-hidden="true"></canvas>
+    <div class="birds" id="birds2" aria-hidden="true"></div>
+    <figcaption><div class="wrap"><span class="eyebrow">On the sand</span><b>Country boats <em>resting</em> between tides</b></div></figcaption>
+  </figure>
+</section>
+
+<!-- HISTORY -->
+<section class="history" id="history">
+  <div class="wrap">
+    <div class="history-head reveal">
+      <div>
+        <div class="eyebrow">History of the Manappuram coast</div>
+        <h2>Five centuries <em>between</em> sea and canal</h2>
+      </div>
+      <p class="lead">This coast was fought over by the Zamorin of Calicut and the Raja of Cochin, crossed by Tipu Sultan's army, and later shaped by schools, social reform and cinema. These are some of its milestones, gathered from local histories and panchayat records.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item reveal">
+        <div class="t-year">Early</div>
+        <h3>Buddhist and Jain roots</h3>
+        <p>Local histories trace the area's culture back to the Buddhist–Jain period. The nearby place name Vadanappally is said to come from Pali.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">c. 1500</div>
+        <h3>How Valappad got its name</h3>
+        <p>According to legend, Christian settlers asked Blahayil Mooppil Nair, the leading landlord of the area, for land to build a church. They wanted the area a cast fishing net covers, a <span class="ml">വലവട്ടപ്പാട്</span> (<em>vala-vattappadu</em>). The church became "Valappad Palli", and the name spread to the whole area.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">Zamorin era</div>
+        <h3>Battle lines of two kingdoms</h3>
+        <p>The Zamorin and the Raja of Cochin fought on this densely populated coconut coast. Thalikulam is said to be named after a pond dug by the Zamorin's Thaliyathiri soldiers. One tradition says Arayamparambu was once <em>Aniparambu</em>, the ground where the Zamorin's troops assembled.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1789</div>
+        <h3>Tipu Sultan's march</h3>
+        <p>Tipu Sultan's army passed through the region. The paths it cut for its artillery later became the main roads of the area, and some are still called Tipu Sultan Road. The fortified mansion at the Arayamparambil temple is said to have survived the invasion.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1860</div>
+        <h3>The first school on the coast</h3>
+        <p>A Church of England missionary opened Manappuram's first formal school at Thalikulam. It is known today as CMS UP School.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1902</div>
+        <h3>Sree Narayana Guru at Arayamparambil</h3>
+        <p>Sree Narayana Guru worked from the Arayamparambil Devi temple at Valappad. People of every caste still take part in its worship and festivals. Old Thiyya families such as Adipparambil supported the Guru's Advaita Ashram and the SNDP movement.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1921</div>
+        <h3>Nattika Fisheries LP School</h3>
+        <p>Nattika's government fisheries school opened in 1921 to teach the children of the fishing community. Generations studied there, and it celebrated its centenary in February 2023.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1931</div>
+        <h3>A teachers' union is born</h3>
+        <p>On 16 November 1931, the Manappuram Aided Elementary School Teachers' Union was formed at Valappad. It is recorded as the first organised teachers' movement in Kerala.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1956</div>
+        <h3>Thakazhi writes Chemmeen</h3>
+        <p>Thakazhi Sivasankara Pillai finished the novel, reportedly in just eight days. It won a Sahitya Akademi award the next year and has since been translated into about 30 languages.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1965</div>
+        <h3>A film-maker wins Nattika</h3>
+        <p>Director Ramu Kariat, from nearby Chettuva, won the Nattika assembly seat as an independent. He was the first film personality to win a Kerala assembly election. No party won a majority, so the assembly was dissolved before anyone took the oath, and he never served as an MLA.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1965</div>
+        <h3>Chemmeen comes to Nattika</h3>
+        <p>Kariat shot Chemmeen on the Nattika shore. The film was released on 19 August 1965 and made the beach famous across India.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">1974</div>
+        <h3>A temple on the sand</h3>
+        <p>Sivayogini Amma, born in Valappad in 1923, consecrated the Brahmathejomaya temple on Valappad beach for the coastal community.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">2012</div>
+        <h3>The beach festival begins</h3>
+        <p>The first Nattika Beach Festival was held. It is now a January fixture on Kerala's festival calendar.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">2026</div>
+        <h3>Chemmeen at 60</h3>
+        <p>Sixty years after the film, Manappuram Sameeksha planned celebrations at Kariat's home village of Chettuva for November 2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHEMMEEN -->
+<section class="dark chemmeen" id="chemmeen">
+  <div class="wrap chem-grid">
+    <div class="chem-story reveal">
+      <div class="eyebrow">On location · 1965</div>
+      <h2>The shore that became <em>Chemmeen</em></h2>
+      <p><strong>Chemmeen</strong> ("Prawn") is based on Thakazhi Sivasankara Pillai's novel. It tells the story of Karuthamma, a fisherman's daughter, and Pareekutty, the young trader she loves, and of the old sea-goddess belief that holds a fishing village together.</p>
+      <p><strong>Ramu Kariat</strong> was one of the first to buy the novel. He saw the sea as its real main character, and Thakazhi agreed to the film only once Kariat promised to keep the characters and story unchanged.</p>
+      <p>The novel is set on the coast between Purakkad and Thykkal in Alappuzha, and Kariat first planned to film there. After problems with locals at Purakkad, he moved the shoot to <strong>Nattika</strong>. He knew this coast well: that same year he had won the Nattika assembly seat. Some scenes were also filmed at Azhikode beach.</p>
+      <p>Nattika's fishing families lent the crew their homes and clothes. Marcus Bartley shot much of the outdoor footage before leaving for another film, and U Rajagopal finished the camera work. Sathyan's fight with a shark in churning water is still the film's best-remembered image.</p>
+      <p>Young businessman <strong>Babu Ismail Sait</strong>, known as Kanmani Babu, backed the film after a state loan fell through. It went on to screen at Cannes and Chicago. Its Certificate of Merit at Chicago is reported to be the first international festival honour for a Malayalam film.</p>
+      <div class="award">
+        <div class="medal" aria-hidden="true"></div>
+        <div><b>President's Gold Medal</b><span>The first South Indian film to win the National Award for Best Feature Film (1965)</span></div>
+      </div>
+      <div class="chem-nums" aria-label="Chemmeen by the numbers">
+        <div><b>₹8,000</b><span>Film rights</span></div>
+        <div><b>~₹8 lakh</b><span>Budget</span></div>
+        <div><b>~₹40 lakh</b><span>Earned</span></div>
+        <div><b>25 paise</b><span>A ticket</span></div>
+      </div>
+      <dl class="credits">
+        <div><dt>Director</dt><dd>Ramu Kariat</dd></div>
+        <div><dt>Producer</dt><dd>Babu Ismail Sait</dd></div>
+        <div><dt>Based on</dt><dd>Thakazhi Sivasankara Pillai</dd></div>
+        <div><dt>Screenplay</dt><dd>S L Puram Sadanandan</dd></div>
+        <div><dt>Camera</dt><dd>Marcus Bartley · U Rajagopal</dd></div>
+        <div><dt>Editor</dt><dd>Hrishikesh Mukherjee</dd></div>
+        <div><dt>Cast</dt><dd>Sheela · Madhu · Sathyan · Kottarakkara</dd></div>
+        <div><dt>Music</dt><dd>Salil Chowdhury · lyrics by Vayalar</dd></div>
+        <div><dt>Voices</dt><dd>Manna Dey · K J Yesudas · P Leela</dd></div>
+      </dl>
+    </div>
+    <div class="reel reveal">
+      <figure><img src="assets/kailas-theatre.jpg" alt="Archive photograph of a large group posed in front of Kailas Theatre, Valappad, with film posters behind them" loading="lazy"><figcaption>Kailas Theatre, Valappad, remembered as Manappuram's first cinema</figcaption></figure>
+      <figure><img src="assets/kailas-gathering.jpg" alt="Archive photograph of a crowd gathered at Kailas Theatre, Valappad" loading="lazy"><figcaption>A gathering at Kailas Theatre (archive)</figcaption></figure>
+      <figure style="background:var(--night-2);display:flex;align-items:center;padding:26px">
+        <p style="font-family:var(--serif);font-size:1.15rem;line-height:1.45;color:var(--gold-soft)">Kailas, Valappad's tent cinema, later moved to a permanent site north of the Valappad market. It brought films to the coast where Chemmeen had been made.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CHEMMEEN AT 60 -->
+<section class="memories" id="memories">
+  <div class="wrap">
+    <div class="history-head reveal" style="margin-bottom:0">
+      <div>
+        <div class="eyebrow">Chemmeen at 60</div>
+        <h2>The coast <em>remembers</em></h2>
+      </div>
+      <p class="lead">Sixty years on, people along this shore still talk about the season the film crew came. These memories were shared with reporters by people who lived here at the time.</p>
+    </div>
+    <div class="mem-grid">
+      <article class="mem reveal"><div class="k">01</div><h3>Bicycles to the beach</h3><p>Buses were rare, so young people from nearby villages hired bicycles to watch the filming. Back home, they retold every scene as if it were the film itself.</p></article>
+      <article class="mem reveal"><div class="k">02</div><h3>A house the crew called home</h3><p>In 2016, Madhavi and Balakrishnan still lived in the Nattika house where crew members stayed at night. They remembered Sheela and Sathyan sitting among everyone, sharing jokes.</p></article>
+      <article class="mem reveal"><div class="k">03</div><h3>Karuthamma's house, now sea</h3><p>Older residents say the spot where Karuthamma's thatched house stood in the film has since been swallowed by the sea.</p></article>
+      <article class="mem reveal"><div class="k">04</div><h3>Their own shore on screen</h3><p>Tickets cost 25 paise. Audiences pointed out familiar places to each other as they appeared, and families walked to the cinema carrying flaming torches, as there were no streetlights.</p></article>
+    </div>
+    <p class="src-note reveal">Sources: <a href="https://www.newindianexpress.com/kerala/2026/Oct/23/the-coast-remembers-chemmeen-turns-60" target="_blank" rel="noopener">The New Indian Express, Oct 2026</a> · <a href="https://www.theweek.in/theweek/cover/nattika-coast-kerala.html" target="_blank" rel="noopener">The Week, 2016</a></p>
+  </div>
+</section>
+
+<!-- GOLDEN REELS -->
+<section class="dark reels-sec" id="reels">
+  <div class="wrap">
+    <div class="history-head reveal" style="margin-bottom:0">
+      <div>
+        <div class="eyebrow">Golden memories</div>
+        <h2>Reels from the <em>shore</em></h2>
+      </div>
+      <p class="lead">Sixty years after Chemmeen's cameras left, the same sea still sets the rhythm here. Four short films from 2009 of Nattika's fishermen at work: boats in the surf, nets on the sand, and the catch sold straight from the boat.</p>
+    </div>
+    <div class="reels">
+      <div class="stage reveal">
+        <button class="yt-poster" type="button" data-yt="x_eXkKv9-8Y" style="background-image:url('https://i.ytimg.com/vi/x_eXkKv9-8Y/hqdefault.jpg')" aria-label="Play video: Fish to the waiting customers (2009)">
+          <span class="play" aria-hidden="true"></span>
+          <span class="cap"><small>Now showing · 01</small><b>Fish to the waiting customers <span class="yr">2009</span></b></span>
+        </button>
+      </div>
+      <ol class="playlist reveal" aria-label="Videos">
+        <li><button type="button" class="pl-item on" data-yt="x_eXkKv9-8Y" data-title="Fish to the waiting customers" data-year="2009" aria-current="true">
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/x_eXkKv9-8Y/mqdefault.jpg')"><i>01</i></span>
+          <span class="pl-text"><b>Fish to the waiting customers <span class="yr">2009</span></b><small>The boats come in and buyers crowd the sand</small></span>
+        </button></li>
+        <li><button type="button" class="pl-item" data-yt="0nV4-ATGsoo" data-title="Nattika, a fishing beach" data-year="2009">
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/0nV4-ATGsoo/mqdefault.jpg')"><i>02</i></span>
+          <span class="pl-text"><b>Nattika, a fishing beach <span class="yr">2009</span></b><small>A morning on the working shore</small></span>
+        </button></li>
+        <li><button type="button" class="pl-item" data-yt="qLEi73jmptM" data-title="Traditional fishing at Nattika" data-year="2009">
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/qLEi73jmptM/mqdefault.jpg')"><i>03</i></span>
+          <span class="pl-text"><b>Traditional fishing at Nattika <span class="yr">2009</span></b><small>Nets, hands and old ways of the sea</small></span>
+        </button></li>
+        <li><button type="button" class="pl-item" data-yt="SFghRISpCbE" data-title="Country boats at sea" data-year="2009">
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/SFghRISpCbE/mqdefault.jpg')"><i>04</i></span>
+          <span class="pl-text"><b>Country boats at sea <span class="yr">2009</span></b><small>Pushing off through the surf</small></span>
+        </button></li>
+      </ol>
+    </div>
+    <p class="reels-note reveal">Videos published on 2 March 2009 by <a href="https://www.youtube.com/@indiavideodotorg" target="_blank" rel="noopener">indiavideo.org</a> on YouTube.<span class="file-note"> This page is open as a file, so YouTube won't play videos inside it and they open in a new tab. To watch them here, double-click <b>Open Nattika page.bat</b> in the nattika-beach folder.</span></p>
+  </div>
+</section>
+
+<!-- LIFE ON THE SHORE -->
+<section class="shore" id="shore">
+  <div class="wrap">
+    <div class="history-head reveal" style="margin-bottom:0">
+      <div>
+        <div class="eyebrow">Life on the shore</div>
+        <h2>Out at <em>four</em>, back with the catch</h2>
+      </div>
+      <p class="lead">Fishermen here push off at around four in the morning, and many still pray on the sand to the sea goddess before going out, the same belief at the heart of Chemmeen. The shore has changed too: the sea has taken land, many fishing families have moved inland, and fewer boats now rest on the beach.</p>
+    </div>
+    <div class="shore-grid">
+      <figure class="shot wide reveal"><img src="assets/boat-return.jpg" alt="Two fishermen in a yellow and blue country boat coming in through the surf as a man in a white shirt and orange mundu waits at the water's edge" width="1300" height="863" loading="lazy" decoding="async"><figcaption>Coming in through the surf</figcaption></figure>
+      <figure class="shot side reveal"><img src="assets/fishermen-boat.jpg" alt="A group of fishermen gathered around their boat at the water's edge, reflected in the wet sand under a pale morning sky" width="1425" height="962" loading="lazy" decoding="async" style="object-position:42% 50%"><figcaption>A crew gathers round their boat at the water's edge</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- COLOUR ON THE COAST -->
+<section class="fest colour" id="colour">
+  <div class="wrap">
+    <div class="colour-top">
+      <div class="reveal">
+        <div class="eyebrow">Nattika Beach Festival</div>
+        <h2>Colour on the <em>coast</em></h2>
+        <p class="lead">Since 2012, the Nattika Beach Festival has drawn crowds to the sand every January. The beach has its colour on other days too: flags on bamboo poles, a bright blue beach post, and paramotors lifting off over the palms.</p>
+      </div>
+      <div class="fest-logo reveal"><img src="assets/festival-logo.png" alt="Nattika Beach Festival logo: a palm, sun, sea wave and country boat, with Nattika Beach Festival written in Malayalam" width="540" height="540" loading="lazy"></div>
+    </div>
+    <div class="colour-grid">
+      <figure class="shot reveal"><img src="assets/paramotor.jpg" alt="A paramotor pilot launching an orange wing on the beach while a crowd watches beside the coconut palms" width="1323" height="934" loading="lazy" decoding="async"><figcaption>A paramotor lifts off from the sand</figcaption></figure>
+      <figure class="shot reveal"><img src="assets/elephant-silhouette.jpg" alt="An elephant raising its trunk, silhouetted with its mahouts and onlookers against a bright sun and blue sky" width="1600" height="1063" loading="lazy" decoding="async"><figcaption>An elephant and onlookers against the sun</figcaption></figure>
+      <figure class="shot reveal"><img src="assets/beach-post.jpg" alt="A bright blue beach post with a yellow lifebuoy on a tree, colourful flags on poles and a bamboo fence on the sand" width="1400" height="1050" loading="lazy" decoding="async"><figcaption>Flags, bamboo and a bright blue beach post</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- RESORTS -->
+<section class="resorts" id="resorts">
+  <div class="wrap">
+    <div class="history-head reveal" style="margin-bottom:0">
+      <div>
+        <div class="eyebrow">Where to stay</div>
+        <h2>Ayurveda retreats <em>by the sea</em></h2>
+      </div>
+      <p class="lead">Nattika is known for its Ayurveda and wellness resorts. Most stand in coconut groves a short walk from the sand.</p>
+    </div>
+
+    <div class="resort-list">
+      <article class="resort reveal">
+        <div class="n">01</div>
+        <div><h3>The Nattika Beach Ayurveda Resort</h3><div class="type">Ayurveda &amp; yoga retreat</div></div>
+        <p>Fifty-two villas across about 16 acres of coconut groves. The resort has NABH-accredited Ayurveda treatments, makes its own herbal oils, and has a pool and an Ayurveda shop. It is about 90 minutes from Cochin International Airport.</p>
+        <div class="tags"><span>52 villas</span><span>16 acres</span><span>NABH</span></div>
+      </article>
+      <article class="resort reveal">
+        <div class="n">02</div>
+        <div><h3>Kadappuram Beach Resort</h3><div class="type">Traditional village-style resort</div></div>
+        <p>Cottages built in Kerala village style from local natural materials. The resort focuses on classical Ayurveda treatments and has an in-house restaurant and a doctor on call.</p>
+        <div class="tags"><span>Ayurveda</span><span>Beachfront</span></div>
+      </article>
+      <article class="resort reveal">
+        <div class="n">03</div>
+        <div><h3>Yantra Ayurvedic Beach Resort</h3><div class="type">Ayurvedic beach cottages</div></div>
+        <p>Cottages near Nattika beach, some with sea views. Accredited by Kerala Tourism.</p>
+        <div class="tags"><span>Sea view</span><span>Ayurveda</span></div>
+      </article>
+      <article class="resort reveal">
+        <div class="n">04</div>
+        <div><h3>Sitaram Beach Retreat</h3><div class="type">Beach retreat</div></div>
+        <p>A quiet retreat on the Nattika shore, set among the coastal palms.</p>
+        <div class="tags"><span>On the beach</span></div>
+      </article>
+    </div>
+    <p class="disclaimer">Details come from public listings. Check rates, availability and accreditation with each resort before booking.</p>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="dark" id="visit">
+  <div class="wrap">
+    <div class="reveal" style="max-width:760px">
+      <div class="eyebrow">Plan your visit</div>
+      <h2>Arrive in the late afternoon. <em>Stay for sunset.</em></h2>
+    </div>
+    <div class="visit-grid reveal">
+      <div class="v-cell">
+        <div class="k">Getting here</div>
+        <h3>By road, rail &amp; air</h3>
+        <ul>
+          <li><span>Thrissur town</span><b>~25 km</b></li>
+          <li><span>Thrissur Railway Station</span><b>~24 km</b></li>
+          <li><span>Cochin International Airport</span><b>~60 km</b></li>
+          <li><span>Triprayar temple</span><b>Next door</b></li>
+        </ul>
+      </div>
+      <div class="v-cell">
+        <div class="k">When to go</div>
+        <h3>October to March</h3>
+        <p>The dry months bring calm seas and clear sunsets, and January brings the beach festival. During the June–September monsoon the sea is rough. It is a lovely time to watch, but not to swim.</p>
+      </div>
+      <div class="v-cell">
+        <div class="k">Good to know</div>
+        <h3>Respect the working shore</h3>
+        <p>Nattika is still a fishing beach. Give boats and nets room, ask before photographing people, and swim only where locals say it is safe. Ayurveda treatments are best booked several days in advance.</p>
+      </div>
+    </div>
+
+    <div class="cta-band reveal">
+      <div class="eyebrow">10°24′ N · 76°05′ E</div>
+      <h2>Come for the <em>sunset</em></h2>
+      <div class="actions">
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=10.4130929,76.0848884" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#resorts">Find a stay</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Nattika Beach</div>
+        <p style="margin-top:14px;max-width:40ch">A guide to the Nattika coast in Thrissur district, Kerala, India, compiled from local histories and public sources.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#history">History</a></li>
+          <li><a href="#chemmeen">Chemmeen</a></li>
+          <li><a href="#memories">Chemmeen at 60</a></li>
+          <li><a href="#reels">Golden memories: videos</a></li>
+          <li><a href="#shore">Life on the shore</a></li>
+          <li><a href="#resorts">Resorts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sources</h4>
+        <ul>
+          <li><a href="https://www.keralatourism.org/destination/nattika-beach-thrissur/548" target="_blank" rel="noopener">Kerala Tourism</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Nattika" target="_blank" rel="noopener">Wikipedia: Nattika</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Chemmeen" target="_blank" rel="noopener">Wikipedia: Chemmeen</a></li>
+          <li><a href="https://keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=332" target="_blank" rel="noopener">Kerala festival listing</a></li>
+          <li><a href="https://www.newindianexpress.com/kerala/2026/Oct/23/the-coast-remembers-chemmeen-turns-60" target="_blank" rel="noopener">New Indian Express: Chemmeen at 60</a></li>
+          <li><a href="https://www.newindianexpress.com/elections/kerala-elections/2026/Mar/21/the-first-movie-personality-to-win-a-kerala-assembly-election-his-best-known-film-came-in-1966" target="_blank" rel="noopener">New Indian Express: Kariat's 1965 election</a></li>
+          <li><a href="https://www.theweek.in/theweek/cover/nattika-coast-kerala.html" target="_blank" rel="noopener">The Week: Down memory lane</a></li>
+          <li><a href="https://www.republicworld.com/entertainment/chemmeen-movies-shooting-location-know-where-this-cult-classic-romantic-movie-was-shot" target="_blank" rel="noopener">Republic World: Chemmeen's location</a></li>
+          <li>Thalikulam Block Panchayat history; local family &amp; school records</li>
+        </ul>
+      </div>
+    </div>
+    <div class="credit">
+      <span>© 2026 · Nattika Beach. Archive photographs from local collections; other photographs remain the work of their photographers.</span>
+      <a class="xs" href="#top" aria-label="Crafted by Xtract Studio">
+        <span class="xs-badge"><img src="assets/xtract-logo.png" alt="Xtract Studio"></span>
+        <span><small>Crafted by</small><strong>Xtract Studio</strong></span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  function onScroll(){nav.classList.toggle('scrolled',window.scrollY>40)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',function(){var o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+<button class="sea-btn" id="seaBtn" type="button" title="Sea wave sound" aria-pressed="false" aria-label="Sea wave sound: off. Turn on"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="state" aria-hidden="true">Off</span></button>
+<script>
+/* Golden reels: YouTube players load only when asked. YouTube refuses to play embeds on pages
+   opened straight from disk (error 153: no referrer), so there the video opens on YouTube instead. */
+(() => {
+  const stage = document.querySelector(".stage"); if (!stage) return;
+  const fromFile = location.protocol === "file:";
+  if (fromFile) document.documentElement.classList.add("from-file");
+  const items = [...document.querySelectorAll(".pl-item")];
+  const play = (id, title) => {
+    if (fromFile) { window.open("https://www.youtube.com/watch?v=" + id, "_blank", "noopener"); return; }
+    const f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+    f.title = title + " (YouTube)";
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    f.referrerPolicy = "strict-origin-when-cross-origin"; f.allowFullscreen = true;
+    stage.replaceChildren(f);
+    document.dispatchEvent(new CustomEvent("nattika:video"));          // fade the sea sound out
+  };
+  stage.addEventListener("click", e => {
+    const b = e.target.closest(".yt-poster"); if (b) play(b.dataset.yt, b.getAttribute("aria-label").replace("Play video: ", ""));
+  });
+  items.forEach((it, i) => it.addEventListener("click", () => {
+    items.forEach(x => { x.classList.toggle("on", x === it); x.toggleAttribute("aria-current", x === it); });
+    play(it.dataset.yt, it.dataset.title + " (" + it.dataset.year + ")");
+    if (fromFile) {                                                      // keep a poster on the stage
+      stage.innerHTML = '<button class="yt-poster" type="button" data-yt="' + it.dataset.yt + '" style="background-image:url(\'https://i.ytimg.com/vi/' + it.dataset.yt + '/hqdefault.jpg\')" aria-label="Play video: ' + it.dataset.title + ' (' + it.dataset.year + ')"><span class="play" aria-hidden="true"></span><span class="cap"><small>Now showing · ' + String(i + 1).padStart(2, "0") + '</small><b>' + it.dataset.title + ' <span class="yr">' + it.dataset.year + '</span></b></span></button>';
+    }
+  }));
+})();
+</script>
+<script>
+/* Monsoon rain over the boat photo: slanted streaks, a few heavier near drops, and small splashes on the sand */
+(() => {
+  const cv = document.getElementById("rain"); if (!cv) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const fig = cv.closest("figure"), cx = cv.getContext("2d");
+  fig.classList.add("rainy");
+  const WIND = .22;                                   // sideways drift per unit of fall
+  let W, H, dpr, drops = [], splashes = [], run = false, raf, last = 0;
+  const drop = init => {
+    const z = Math.random();                          // 0 far, 1 near
+    return { x: Math.random() * (W + H * WIND) - H * WIND, y: init ? Math.random() * H : -40 - Math.random() * H * .3,
+      z, v: 9 + z * 13, l: 10 + z * 22, w: .6 + z * 1.1, a: .2 + z * .36,
+      ground: H * (.62 + Math.random() * .36) };      // where it lands on the sand
+  };
+  const size = () => {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    drops = Array.from({ length: Math.round(W * H / 2600) }, () => drop(true));
+    splashes = [];
+  };
+  const draw = now => {
+    const dt = Math.min(2.5, (now - (last || now)) / 16.7); last = now;
+    cx.clearRect(0, 0, W, H);
+    cx.lineCap = "round";
+    for (const d of drops) {
+      d.y += d.v * dt; d.x += d.v * WIND * dt;
+      if (d.y > d.ground && d.z > .35) {             // nearer drops splash on the sand
+        if (splashes.length < 160) splashes.push({ x: d.x, y: d.ground, r: 0, m: 2 + d.z * 5, a: .35 * d.z });
+        Object.assign(d, drop(false));
+      } else if (d.y > H + 40) Object.assign(d, drop(false));
+      cx.strokeStyle = `rgba(226,236,246,${d.a})`; cx.lineWidth = d.w;
+      cx.beginPath(); cx.moveTo(d.x, d.y); cx.lineTo(d.x - d.l * WIND, d.y - d.l); cx.stroke();
+    }
+    for (let i = splashes.length - 1; i >= 0; i--) {
+      const s = splashes[i]; s.r += .45 * dt; const k = 1 - s.r / s.m;
+      if (k <= 0) { splashes.splice(i, 1); continue; }
+      cx.strokeStyle = `rgba(235,242,250,${s.a * k})`; cx.lineWidth = .8;
+      cx.beginPath(); cx.ellipse(s.x, s.y, s.r * 1.6, s.r * .45, 0, 0, 6.28); cx.stroke();
+    }
+    if (run) raf = requestAnimationFrame(draw);
+  };
+  size(); addEventListener("resize", size);
+  const set = on => { if (on && !run) { run = true; last = 0; raf = requestAnimationFrame(draw); } else if (!on && run) { run = false; cancelAnimationFrame(raf); } };
+  let visible = false;
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; set(visible && !document.hidden); }).observe(fig);
+  document.addEventListener("visibilitychange", () => set(visible && !document.hidden));
+})();
+</script>
+<script>
+/* gentle settle-in for the boat photo */
+(() => { const f = document.querySelector(".photo-band figure"); if (!f) return;
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { f.classList.add("in"); o.disconnect(); } }), { threshold: .2 }).observe(f); })();
+</script>
+<script>
+/* Sea wave sound: a recorded clip (assets/sea-waves.mp3) looped seamlessly by crossfading two players.
+   Off by default; the choice is remembered. Works when opened from disk or from a server. */
+(() => {
+  const btn = document.getElementById("seaBtn"), KEY = "nattika-sea-v2", SRC = "assets/sea-waves.mp3";
+  const XF = 2.5, VOL = .275;                                 // crossfade seconds, listening level
+  let players, cur = 0, on = false, level = 0, target = 0, tick, xfading = false;
+  const make = () => { const a = new Audio(SRC); a.preload = "auto"; a.volume = 0; a.preservesPitch = false; a.mozPreservesPitch = false; a.webkitPreservesPitch = false; return a; };
+  const vary = a => { a.playbackRate = .94 + Math.random() * .09; };   // each pass slightly different
+  const ease = x => Math.sin(x * Math.PI / 2);                 // equal-power crossfade curve
+  const step = () => {
+    level += (target - level) * .08;                             // smooth master fade
+    if (Math.abs(target - level) < .002) level = target;
+    const a = players[cur], b = players[1 - cur];
+    const left = (a.duration || 13) / a.playbackRate - a.currentTime / a.playbackRate;
+    if (on && !xfading && left <= XF && a.duration) {              // start the other copy and blend
+      xfading = true; b.currentTime = 0; vary(b); b.play().catch(() => {});
+    }
+    if (xfading) {
+      const x = Math.min(1, Math.max(0, 1 - left / XF));
+      a.volume = level * ease(1 - x); b.volume = level * ease(x);
+      if (x >= 1 || a.ended) { a.pause(); a.volume = 0; cur = 1 - cur; xfading = false; }
+    } else { a.volume = level; b.volume = 0; }
+    if (!on && level === 0) { clearInterval(tick); tick = null; players.forEach(p => p.pause()); }
+  };
+  const ui = () => {
+    btn.classList.toggle("on", on); btn.setAttribute("aria-pressed", on);
+    btn.querySelector(".state").textContent = on ? "On" : "Off";
+    btn.setAttribute("aria-label", on ? "Sea wave sound: on. Turn off" : "Sea wave sound: off. Turn on");
+  };
+  const start = () => {
+    if (!players) players = [make(), make()];
+    on = true; target = VOL; ui(); btn.classList.remove("hint");
+    const a = players[cur];
+    if (a.paused) { if (!xfading) vary(a); a.play().catch(() => armFirst()); }
+    if (!tick) tick = setInterval(step, 40);
+  };
+  const stop = () => { on = false; target = 0; ui(); if (!tick && players) tick = setInterval(step, 40); };
+  const save = v => { try { localStorage.setItem(KEY, v); } catch (e) {} };
+  btn.addEventListener("click", () => {
+    if (on && players && players[cur].paused) { players[cur].play().catch(() => {}); return; }   // "On" but still blocked: start it
+    if (on) { stop(); save("off"); } else { save("on"); start(); }
+  });
+  // remembered "on": browsers only allow sound after a tap or key press, so start on the first one
+  // sound is on by default. Browsers block audio until the visitor clicks, taps or presses a key,
+  // so if the first attempt is blocked we start on that first interaction (scrolling does not count).
+  let armed = false;
+  function armFirst() {
+    if (armed) return; armed = true;
+    const evs = ["pointerdown", "keydown", "touchend"];
+    const first = e => {
+      if (e.target.closest && e.target.closest("#seaBtn")) return;   // the button handles its own click
+      evs.forEach(t => removeEventListener(t, first, true)); armed = false;
+      if (on) players[cur].play().catch(() => {});
+    };
+    evs.forEach(t => addEventListener(t, first, true));
+  }
+  let pref; try { pref = localStorage.getItem(KEY); } catch (e) {}
+  btn.classList.remove("hint");
+  if (pref !== "off") start();
+  // a video started: fade the waves out (not saved, so they're back on the next visit)
+  document.addEventListener("nattika:video", () => { if (on) stop(); });
+  // fade out while the tab is hidden, come back when it returns
+  let resume = false;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && on) {                       // pause straight away (timers are throttled in background tabs)
+      resume = true; on = false; target = level = 0; xfading = false;
+      clearInterval(tick); tick = null; players.forEach(p => { p.pause(); p.volume = 0; });
+    } else if (!document.hidden && resume) { resume = false; start(); }
+  });
+})();
+</script>
+<script>
+/* Birds and breeze over the hero */
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const hero = document.getElementById("top");
+  // birds: flapping silhouettes in two loose flocks plus a few loners
+  const sky = document.getElementById("birds");
+  const wing = "M-12 0Q-6 -5 0 1Q6 -5 12 0Q6 -2 0 3Q-6 -2 -12 0Z";
+  const up = "M-12 -6Q-6 -6 0 1Q6 -6 12 -6Q6 -1 0 3Q-6 -1 -12 -6Z";
+  const down = "M-11 5Q-6 -1 0 1Q6 -1 11 5Q6 1 0 3Q-6 1 -11 5Z";
+  const birds = [
+    // [top %, size px, seconds to cross, delay s]
+    [13, 50, 30, 0], [17, 42, 30, -1.1], [11, 36, 30, -1.9], [20, 32, 30, -2.6], [15, 28, 30, -3.3],
+    [30, 36, 40, -16], [34, 30, 40, -17.2], [28, 26, 40, -18.1],
+    [8, 24, 52, -28], [42, 22, 46, -8], [24, 64, 24, -14]
+  ];
+  sky.innerHTML = birds.map(([t, s, d, l], i) => {
+    const flap = (0.45 + (i % 4) * 0.08).toFixed(2);
+    return `<div class="bird" style="top:${t}%;animation-duration:${d}s;animation-delay:${l}s"><div class="bob" style="animation-duration:${(2.4 + (i % 3) * .7).toFixed(1)}s"><svg width="${s}" height="${s * .6}" viewBox="-13 -8 26 15"><path d="${wing}"><animate attributeName="d" dur="${flap}s" repeatCount="indefinite" values="${up};${wing};${down};${wing};${up}" begin="${(-i * .13).toFixed(2)}s"/></path></svg></div></div>`;
+  }).join("");
+
+  // a second, smaller flock crossing the boat photo: some heading each way
+  const sky2 = document.getElementById("birds2");
+  if (sky2) {
+    const flock = [
+      // [top %, size px, seconds to cross, delay s, right-to-left?]
+      [14, 44, 26, -4, 0], [18, 36, 26, -4.9, 0], [11, 32, 26, -5.6, 0], [21, 28, 26, -6.2, 0], [16, 24, 26, -6.9, 0],
+      [30, 40, 34, -12, 1], [34, 32, 34, -13.1, 1], [27, 26, 34, -13.8, 1],
+      [8, 22, 44, -22, 0], [40, 56, 22, -9, 1]
+    ];
+    sky2.innerHTML = flock.map(([t, s, d, l, r], i) => {
+      const flap = (0.42 + (i % 4) * 0.09).toFixed(2);
+      return `<div class="bird${r ? " rtl" : ""}" style="top:${t}%;animation-duration:${d}s;animation-delay:${l}s"><div class="bob" style="animation-duration:${(2.2 + (i % 3) * .8).toFixed(1)}s"><svg width="${s}" height="${s * .6}" viewBox="-13 -8 26 15"><path d="${wing}"><animate attributeName="d" dur="${flap}s" repeatCount="indefinite" values="${up};${wing};${down};${wing};${up}" begin="${(-i * .17).toFixed(2)}s"/></path></svg></div></div>`;
+    }).join("");
+  }
+
+  // breeze: wind streaks and drifting salt specks on a canvas
+  const cv = document.getElementById("breeze"), cx = cv.getContext("2d");
+  let W, H, dpr, specks = [], streaks = [], run = true, raf;
+  const size = () => {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(W * H / 16000);
+    specks = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.3 + .3, v: Math.random() * .6 + .35, p: Math.random() * 6.28, a: Math.random() * .35 + .1 }));
+    streaks = Array.from({ length: 9 }, () => newStreak(true));
+  };
+  const newStreak = init => ({ x: init ? Math.random() * W : -260, y: H * (.12 + Math.random() * .7), l: 120 + Math.random() * 220, v: 1.6 + Math.random() * 1.8, a: .05 + Math.random() * .08, c: Math.random() * 6.28 });
+  let t = 0;
+  const draw = () => {
+    t += .016; cx.clearRect(0, 0, W, H);
+    const gust = .8 + .4 * Math.sin(t * .35);
+    for (const s of streaks) {
+      s.x += s.v * gust;
+      const y = s.y + Math.sin(t * .9 + s.c) * 6;
+      const g = cx.createLinearGradient(s.x, 0, s.x + s.l, 0);
+      g.addColorStop(0, "rgba(255,214,160,0)"); g.addColorStop(.5, `rgba(255,214,160,${s.a})`); g.addColorStop(1, "rgba(255,214,160,0)");
+      cx.strokeStyle = g; cx.lineWidth = 1;
+      cx.beginPath(); cx.moveTo(s.x, y); cx.quadraticCurveTo(s.x + s.l / 2, y - 5 * Math.sin(t + s.c), s.x + s.l, y); cx.stroke();
+      if (s.x > W + 20) Object.assign(s, newStreak(false));
+    }
+    for (const p of specks) {
+      p.x += p.v * gust; p.y += Math.sin(t * 1.3 + p.p) * .25;
+      if (p.x > W + 4) { p.x = -4; p.y = Math.random() * H; }
+      cx.fillStyle = `rgba(255,226,180,${p.a})`;
+      cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.28); cx.fill();
+    }
+    if (run) raf = requestAnimationFrame(draw);
+  };
+  size(); addEventListener("resize", size);
+  // pause when the hero is off screen or the tab is hidden
+  const set = on => { if (on && !run) { run = true; raf = requestAnimationFrame(draw); } else if (!on) { run = false; cancelAnimationFrame(raf); } };
+  new IntersectionObserver(([e]) => { set(e.isIntersecting && !document.hidden); sky.style.animationPlayState = e.isIntersecting ? "running" : "paused"; }).observe(hero);
+  document.addEventListener("visibilitychange", () => set(!document.hidden));
+  draw();
+})();
+</script>
+<script>
+/* Live seagull cursor: wings flap while moving, glide when still; beak tip is the click point */
+(() => {
+  if (!matchMedia("(pointer:fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const NS = "http://www.w3.org/2000/svg", S = 52 / 48; // px per viewBox unit
+  const box = document.createElement("div"); box.className = "gull"; box.setAttribute("aria-hidden", "true");
+  box.innerHTML = `<svg viewBox="0 0 48 40">
+    <defs>
+      <linearGradient id="gBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4E1DB"/></linearGradient>
+      <linearGradient id="gWing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9C6C0"/><stop offset="1" stop-color="#9FA3A6"/></linearGradient>
+    </defs>
+    <circle class="ring" cx="2.4" cy="22.2" r="5.5" fill="none" stroke="#F2C46B" stroke-width="1.4"/>
+    <g class="bob">
+      <path class="farW" fill="#8E9296"/><path class="farT" fill="#1b1b1d"/>
+      <path class="tail" fill="#F4F2EE" stroke="#2a2420" stroke-width=".7" d="M33 18.6L41.5 15.6L40.2 18.4L41.8 20.6L33.5 21.6Z"/>
+      <path class="body" fill="url(#gBody)" stroke="#2a2420" stroke-width=".8" stroke-linejoin="round" d="M6 21.4Q8.6 17.6 13 18.2L27 19.4Q31 19.6 35 18.6L36 21.4Q32 24 27 24.8Q18 26.2 11.2 25.2Q7.6 24.4 6 22.6Z"/>
+      <path class="leg" fill="none" stroke="#D9A066" stroke-width=".9" stroke-linecap="round" d="M24 24.6L27.5 26.2M25.5 24.4L29 25.8"/>
+      <path class="nearW" fill="url(#gWing)" stroke="#2a2420" stroke-width=".8" stroke-linejoin="round"/><path class="nearT" fill="#151517"/>
+      <circle class="mirror" r=".95" fill="#fff"/>
+      <path class="beak" fill="#F2B233" stroke="#2a2420" stroke-width=".55" stroke-linejoin="round" d="M2.2 22.2L6.4 20.9Q7.2 21.7 6.5 22.8Z"/>
+      <circle cx="4.3" cy="22.1" r=".55" fill="#D23A1E"/>
+      <circle cx="9.1" cy="20.6" r=".8" fill="#111"/><circle cx="9.35" cy="20.35" r=".25" fill="#fff"/>
+    </g></svg>`;
+  document.body.append(box);
+  const svg = box.querySelector("svg"), bob = box.querySelector(".bob"), $ = c => box.querySelector(c);
+  const nearW = $(".nearW"), nearT = $(".nearT"), farW = $(".farW"), farT = $(".farT"), mirror = $(".mirror");
+  // wing keyframes: shoulder, ctrl, elbow, ctrl, tip, ctrl, trailing elbow, ctrl, shoulder-back
+  const K = {
+    up:   [17,19, 18,12, 22,8, 28,2.5, 41,0.5, 34,6.5, 29,10, 25,14, 25,20],
+    mid:  [17,19, 20,15, 25,12, 33,9.5, 46,10, 37,13.5, 31,15, 27,17, 25,20],
+    down: [17,19, 20,22, 24,26, 30,31, 39,36, 35,30, 31,27, 27,23, 25,20]
+  };
+  const lerp = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+  const pose = f => f >= 0 ? lerp(K.mid, K.up, f) : lerp(K.mid, K.down, -f);
+  const qpt = (x0, y0, cx, cy, x1, y1, t) => [(1-t)*(1-t)*x0 + 2*(1-t)*t*cx + t*t*x1, (1-t)*(1-t)*y0 + 2*(1-t)*t*cy + t*t*y1];
+  const wing = (k, dx, dy, sc) => {
+    const p = k.map((v, i) => i % 2 ? 19 + (v - 19) * sc + dy : 17 + (v - 17) * sc + dx);
+    const [a0,a1,b0,b1,c0,c1,d0,d1,e0,e1,f0,f1,g0,g1,h0,h1,i0,i1] = p;
+    const shape = `M${a0} ${a1}Q${b0} ${b1} ${c0} ${c1}Q${d0} ${d1} ${e0} ${e1}Q${f0} ${f1} ${g0} ${g1}Q${h0} ${h1} ${i0} ${i1}Z`;
+    const L = qpt(c0,c1,d0,d1,e0,e1,.5), T = qpt(e0,e1,f0,f1,g0,g1,.42);       // black wingtip
+    const tip = `M${L[0]} ${L[1]}Q${d0 + (e0-d0)*.5} ${d1 + (e1-d1)*.5} ${e0} ${e1}Q${f0 + (e0-f0)*.3} ${f1 + (e1-f1)*.3} ${T[0]} ${T[1]}Z`;
+    return [shape, tip, qpt(c0,c1,d0,d1,e0,e1,.86)];
+  };
+  let mx = -100, my = -100, vx = 0, vy = 0, lx = 0, ly = 0, lt = performance.now(), phase = 0, energy = 0, face = 1, tilt = 0, hot = false, peck = 0;
+  const hotSel = "a,button,[role=button],summary,label,select,.btn,.menu-btn", textSel = "input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,[contenteditable]";
+  document.documentElement.classList.add("gull-on");
+  addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    mx = e.clientX; my = e.clientY; box.classList.add("show");
+    const t = e.target instanceof Element ? e.target : null;
+    const typing = t && t.closest(textSel);
+    box.style.visibility = typing ? "hidden" : "visible";
+    hot = !!(t && t.closest(hotSel)); box.classList.toggle("hot", hot);
+  }, { passive: true });
+  document.addEventListener("mouseleave", () => box.classList.remove("show"));
+  document.addEventListener("mouseenter", () => box.classList.add("show"));
+  addEventListener("mousedown", () => { peck = 1; });
+  const frame = now => {
+    const dt = Math.min(64, now - lt) / 1000; lt = now;
+    const ix = (mx - lx) / Math.max(dt, .001), iy = (my - ly) / Math.max(dt, .001); lx = mx; ly = my;
+    vx += (ix - vx) * Math.min(1, dt * 10); vy += (iy - vy) * Math.min(1, dt * 10);
+    const speed = Math.hypot(vx, vy);
+    energy += ((speed > 60 ? 1 : 0) - energy) * Math.min(1, dt * (speed > 60 ? 6 : 1.6));
+    // flap faster and deeper while moving; slow lazy beats with long glides when still
+    const rate = 1.6 + energy * 3.2;
+    phase += dt * rate * Math.PI * 2;
+    const idleBeat = Math.max(0, Math.sin(now / 1300)) ** 6;          // occasional flap burst while gliding
+    const amp = .22 + energy * .78 + (1 - energy) * idleBeat * .6;
+    const f = Math.sin(phase) * amp;
+    if (Math.abs(vx) > 140) face = vx > 0 ? -1 : 1;                     // face the direction of travel
+    tilt += ((Math.max(-1, Math.min(1, vy / 900)) * 14 * face) - tilt) * Math.min(1, dt * 6);
+    peck = Math.max(0, peck - dt * 5);
+    const [nw, nt, mp] = wing(pose(f), 0, 0, 1), [fw, ft] = wing(pose(f * .9 - .05), -3.2, -.6, .82);
+    nearW.setAttribute("d", nw); nearT.setAttribute("d", nt); farW.setAttribute("d", fw); farT.setAttribute("d", ft);
+    mirror.setAttribute("cx", mp[0]); mirror.setAttribute("cy", mp[1]);
+    bob.setAttribute("transform", `translate(0 ${(-f * 1.1).toFixed(2)})`);
+    svg.style.transform = `scaleX(${face}) rotate(${(tilt + peck * 18).toFixed(2)}deg) scale(${hot ? 1.12 : 1})`;
+    box.style.transform = `translate3d(${mx - 2.4 * S}px,${my - 22.2 * S}px,0)`;
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>കഥകളി · അരങ്ങിലെ രാത്രി</title>
+<meta name="description" content="കേരളത്തിന്റെ ക്ലാസിക്കൽ നൃത്തനാടകമായ കഥകളിയെക്കുറിച്ച്: ചരിത്രം, വേഷങ്ങൾ, മുദ്രകൾ, മേളം, ആട്ടക്കഥകൾ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700;900&display=swap">
+<style>
+/* VOICE: hushed and ceremonial; the stage after dark, lit by one brass lamp.
+   IDEA: the programme notice (arangu notice) handed out on a night of Kathakali, read by kalivilakku light.
+   PICTURE: the green Pacha vesham rising out of black, its lamp glowing and flickering at its feet.
+   COLOUR and TYPE: true black, kireedam gold, costume vermilion, Pacha green only as a trace; Noto Serif Malayalam + Manjari.
+   LAYOUT: black bands throughout; gold hairlines; a lit vertical timeline for the night, chip grid for mudras. */
+:root{
+  color-scheme:dark;
+  --black:#000; --night:#0A0807; --ember:#140E0A; --gold:#D9A441; --gold2:#F2CF7A; --red:#C8281E;
+  --green:#8DBE3C; --ink:#F4EBDD; --soft:rgba(244,235,221,.72); --faint:rgba(244,235,221,.48);
+  --line:rgba(217,164,65,.26); --line2:rgba(244,235,221,.1);
+  --disp:"Noto Serif Malayalam","Manjari",Georgia,serif; --body:"Manjari","Noto Sans Malayalam",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--black);color:var(--ink);font:17px/1.85 var(--body);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance;line-height:1.3;font-weight:700}
+h2{font-size:clamp(28px,3.6vw,46px);color:var(--gold2)}
+h3{font-size:21px;line-height:1.45}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(72px,10vw,130px);border-top:1px solid var(--line2)}
+.head{display:grid;gap:14px;max-width:760px;margin-bottom:clamp(40px,5vw,68px)}
+.kick{font-size:15px;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:12px}
+.kick::before{content:"";width:28px;height:1px;background:var(--gold)}
+.lede{font-size:19px;color:var(--soft);max-width:36em}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+.nav .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
+.logo{font:900 22px/1 var(--disp);color:var(--gold2);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:24px;height:30px}
+.links{display:flex;gap:6px 24px;overflow-x:auto;scrollbar-width:none;margin-left:auto;font-size:16px}
+.links a{flex:none;text-decoration:none;color:var(--soft);padding:6px 0}
+.links a:hover{color:var(--gold2)}
+@media(max-width:640px){.nav .wrap{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--black)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(32px,5vw,64px) 0}
+.hero h1{display:inline-block;max-width:100%;padding:.04em .08em .04em 0;font:900 clamp(52px,8vw,104px)/1.12 var(--disp);color:var(--gold2);letter-spacing:-.01em;background:linear-gradient(180deg,#F7DB92 10%,#C88E2E 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .sub{font:500 clamp(22px,2.4vw,30px)/1.55 var(--disp);color:var(--ink);margin-block:18px 22px;max-width:22em}
+.hero .lede{font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px 6px;border-radius:999px;font:700 16px/1 var(--body);text-decoration:none;transition:transform .25s,border-color .25s,color .25s}
+.btn.main{background:var(--gold);color:#140C02}
+.btn.main:hover{transform:translateY(-2px)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.stage{position:relative;justify-self:center;width:min(100%,560px)}
+.stage img{width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
+.glow{position:absolute;left:56%;top:93%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(255,170,60,.34),rgba(255,120,30,.12) 45%,transparent);mix-blend-mode:screen;animation:flicker 3.2s ease-in-out infinite}
+@keyframes flicker{0%,100%{opacity:.85;transform:translate(-50%,-50%) scale(1)}35%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}60%{opacity:.75}80%{opacity:.95;transform:translate(-50%,-50%) scale(.98)}}
+.stage .cap{position:absolute;right:0;top:14%;display:grid;gap:2px;text-align:right;font-size:14px;color:var(--faint)}
+.stage .cap b{font:700 18px/1.3 var(--disp);color:var(--green)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{width:min(100%,420px);order:-1}.stage .cap{display:none}}
+
+/* facts */
+.facts{border-block:1px solid var(--line);background:var(--night)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:34px 20px;display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:6px;justify-items:center;align-items:start;text-align:center}
+.fact+.fact{border-left:1px solid var(--line)}
+.fact b{font:700 clamp(30px,3.4vw,46px)/1.15 var(--disp);color:var(--gold2);white-space:nowrap}
+.fact i{font:600 clamp(16px,1.5vw,19px)/1.4 var(--disp);font-style:normal;white-space:nowrap;color:var(--gold)}
+.fact span{font-size:14.5px;line-height:1.7;color:var(--soft);max-width:22ch}
+@media(max-width:820px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-left:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:420px){.fact{padding:22px 12px}.fact b{font-size:28px}.fact i{font-size:15px}}
+
+/* history */
+.hist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.hist::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 12%,var(--gold) 88%,transparent)}
+.era{padding:44px 24px 0 0;position:relative;display:grid;gap:10px;align-content:start}
+.era::before{content:"";position:absolute;left:0;top:2px;width:15px;height:15px;border-radius:50%;background:var(--black);border:2px solid var(--gold)}
+.era .yr{font-size:15px;color:var(--gold);font-weight:700}
+.era p{color:var(--soft);font-size:16px}
+.fine{margin-top:36px;font-size:14px;color:var(--faint);max-width:52em}
+@media(max-width:900px){.hist{grid-template-columns:minmax(0,1fr)}.hist::before{left:7px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,var(--gold),var(--gold) 90%,transparent)}.era{padding:0 0 36px 44px}.era::before{top:6px}}
+
+/* veshams */
+.vesh{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.v{border:1px solid var(--line2);border-radius:22px;padding:26px 22px 24px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:12px;align-items:start;background:linear-gradient(180deg,var(--ember),var(--black));transition:border-color .3s,transform .3s}
+.v:hover{border-color:var(--line);transform:translateY(-3px)}
+.v svg{width:72px;height:86px}
+.v h3{font-size:26px;align-self:center}
+.v .tone{align-self:end;font-size:14px;color:var(--gold);font-weight:700}
+.v p{font-size:15.5px;color:var(--soft)}
+.v .who{font-size:15px;color:var(--ink);border-top:1px solid var(--line2);padding-top:10px}
+.v.on{border-color:var(--gold)}
+@media(max-width:960px){.vesh{grid-template-columns:repeat(2,minmax(0,1fr))}.v.on{grid-column:1/-1}}
+@media(max-width:460px){.vesh{grid-template-columns:minmax(0,1fr)}}
+
+/* makeup */
+.mk{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.big{font:500 clamp(24px,2.8vw,34px)/1.6 var(--disp);color:var(--ink)}
+.big em{font-style:normal;color:var(--gold2)}
+.layers{display:grid;border-top:1px solid var(--line)}
+.layer{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding-block:22px;border-bottom:1px solid var(--line2)}
+.sw{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);margin-top:4px}
+.layer h3{font-size:19px;color:var(--gold2)}
+.layer p{font-size:16px;color:var(--soft)}
+
+/* mudra + rasa */
+.mud{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,80px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line2);border-radius:999px;padding:7px 16px 3px;font-size:16px;color:var(--ink);transition:border-color .2s,color .2s}
+.chips span:hover{border-color:var(--gold);color:var(--gold2)}
+.chips span i{font-style:normal;color:var(--faint);font-size:13px;margin-right:6px;font-variant-numeric:tabular-nums}
+.rasa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line2)}
+.rasa div{padding:16px 14px 12px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);display:grid;gap:2px}
+.rasa b{font:700 19px/1.4 var(--disp);color:var(--gold2)}
+.rasa span{font-size:14px;color:var(--faint)}
+.sub2{font:700 20px/1.4 var(--disp);color:var(--ink);margin-bottom:18px}
+@media(max-width:860px){.mud{grid-template-columns:minmax(0,1fr)}}
+
+/* night timeline */
+.night{background:radial-gradient(80% 60% at 50% 0%,#1A1008,var(--black) 70%)}
+.order{list-style:none;margin:0;padding:0;display:grid;max-width:860px;position:relative}
+.order::before{content:"";position:absolute;left:104px;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,var(--gold),rgba(217,164,65,.15))}
+.order li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:40px;padding-block:18px;position:relative}
+.order li::after{content:"";position:absolute;left:99px;top:28px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px rgba(255,170,60,.7)}
+.order .t{font-size:15px;color:var(--gold);font-weight:700;text-align:right;padding-top:4px;white-space:nowrap}
+.order h3{color:var(--ink)}
+.order p{font-size:16px;color:var(--soft)}
+@media(max-width:520px){.order::before{left:7px}.order li{grid-template-columns:minmax(0,1fr);gap:2px;padding-left:34px}.order li::after{left:2px}.order .t{text-align:left;padding-top:0}}
+
+/* music */
+.inst{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.ins{display:grid;gap:8px;align-content:start;padding:22px 20px;border:1px solid var(--line2);border-radius:20px}
+.ins svg{width:46px;height:46px;color:var(--gold)}
+.ins h3{font-size:20px}
+.ins p{font-size:15px;color:var(--soft)}
+.sing{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.sing p{font-size:16px;color:var(--soft)}
+.sing b{color:var(--gold2)}
+@media(max-width:980px){.inst{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.inst{grid-template-columns:repeat(2,minmax(0,1fr))}.sing{grid-template-columns:minmax(0,1fr)}}
+
+/* plays */
+.plays{width:100%;border-collapse:collapse;font-size:16px}
+.plays th{font:700 14px/1.4 var(--body);color:var(--gold);text-align:left;padding:0 16px 12px 0;border-bottom:1px solid var(--line)}
+.plays td{padding:16px 16px 12px 0;border-bottom:1px solid var(--line2);vertical-align:top}
+.plays td:first-child{font:700 19px/1.5 var(--disp);color:var(--ink)}
+.plays td:nth-child(2){color:var(--soft)}
+.plays td:last-child{color:var(--faint)}
+@media(max-width:600px){.plays thead{display:none}.plays tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line2)}.plays td{border:0;padding:2px 0}}
+
+/* masters */
+.kala{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.names{display:grid;border-top:1px solid var(--line)}
+.names div{display:flex;justify-content:space-between;gap:16px;padding-block:16px 12px;border-bottom:1px solid var(--line2);flex-wrap:wrap}
+.names b{font:700 18px/1.5 var(--disp)}
+.names span{font-size:15px;color:var(--faint)}
+
+footer{background:var(--night);border-top:1px solid var(--line);padding-block:56px 40px;font-size:15px;color:var(--soft)}
+footer .wrap{display:grid;gap:26px}
+.srcs{display:flex;flex-wrap:wrap;gap:8px 22px}
+.srcs a{color:var(--gold2);text-underline-offset:4px}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line2);padding-top:22px;font-size:14px;color:var(--faint)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2c3 5 6 8 6 13a6 6 0 0 1-12 0c0-5 3-8 6-13z" fill="#F2A33A"/><path d="M12 10c1.6 3 3 4.6 3 7a3 3 0 0 1-6 0c0-2.4 1.4-4 3-7z" fill="#FFE29A"/></svg>കഥകളി</a>
+    <nav class="links" aria-label="ഭാഗങ്ങൾ">
+      <a href="#charithram">ചരിത്രം</a>
+      <a href="#veshangal">വേഷങ്ങൾ</a>
+      <a href="#mudra">മുദ്രകൾ</a>
+      <a href="#rathri">അരങ്ങ്</a>
+      <a href="#melam">മേളം</a>
+      <a href="#attakatha">ആട്ടക്കഥകൾ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>കഥകളി</h1>
+        <p class="sub">കളിവിളക്കിന്റെ വെളിച്ചത്തിൽ ദേവന്മാരും അസുരന്മാരും ആടിത്തിമിർക്കുന്ന രാത്രി.</p>
+        <p class="lede">പാട്ടും മേളവും മുദ്രയും മുഖഭാവവും ഒന്നിക്കുന്ന കേരളത്തിന്റെ ക്ലാസിക്കൽ നൃത്തനാടകം. നടൻ ഒരു വാക്കും ഉച്ചരിക്കുന്നില്ല; കഥ മുഴുവൻ കൈകളും കണ്ണുകളും പറയുന്നു.</p>
+        <div class="cta">
+          <a class="btn main" href="#veshangal">വേഷങ്ങൾ കാണാം</a>
+          <a class="btn ghost" href="#rathri">ഒരു രാത്രിയുടെ ക്രമം</a>
+        </div>
+      </div>
+      <div class="stage">
+        <img src="assets/kathakali.jpg" alt="പച്ച വേഷത്തിൽ കിരീടവും ഉടുത്തുകെട്ടുമണിഞ്ഞ കഥകളി നടൻ, മുന്നിൽ കത്തുന്ന കളിവിളക്ക്" width="1000" height="1334">
+        <span class="glow" aria-hidden="true"></span>
+        <span class="cap"><b>പച്ച വേഷം</b>ധീരോദാത്ത നായകൻ</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="കഥകളി ഒറ്റനോട്ടത്തിൽ">
+    <div class="wrap">
+      <div class="fact"><b>17-ാം</b><i>നൂറ്റാണ്ട്</i><span>രാമനാട്ടത്തിൽ നിന്ന് രൂപംകൊണ്ടു</span></div>
+      <div class="fact"><b>5</b><i>വേഷങ്ങൾ</i><span>പച്ച, കത്തി, താടി, കരി, മിനുക്ക്</span></div>
+      <div class="fact"><b>24</b><i>മുദ്രകൾ</i><span>ഹസ്തലക്ഷണദീപിക പ്രകാരം അടിസ്ഥാന മുദ്രകൾ</span></div>
+      <div class="fact"><b>1930</b><i>കലാമണ്ഡലം</i><span>വള്ളത്തോൾ കേരള കലാമണ്ഡലം സ്ഥാപിച്ചു</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="charithram" aria-labelledby="ch-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">ചരിത്രം</span>
+        <h2 id="ch-h">ഒരു രാജാവിന്റെ മറുപടിയിൽ നിന്ന് പിറന്ന കല</h2>
+        <p class="lede">കോഴിക്കോട് സാമൂതിരി തന്റെ കൃഷ്ണനാട്ടം സംഘത്തെ അയച്ചുകൊടുക്കാൻ വിസമ്മതിച്ചപ്പോൾ കൊട്ടാരക്കര തമ്പുരാൻ സ്വന്തമായൊരു കല ചിട്ടപ്പെടുത്തി എന്നാണ് ഐതിഹ്യം.</p>
+      </div>
+      <div class="hist">
+        <div class="era"><span class="yr">17-ാം നൂറ്റാണ്ട്</span><h3>കൃഷ്ണനാട്ടം</h3><p>സാമൂതിരി മാനവേദന്റെ കൃഷ്ണഗീതിയെ ആധാരമാക്കി കൃഷ്ണകഥ എട്ടു രാത്രികളിൽ.</p></div>
+        <div class="era"><span class="yr">ഏകദേശം 1653–1694</span><h3>രാമനാട്ടം</h3><p>കൊട്ടാരക്കര തമ്പുരാൻ രാമായണകഥ എട്ട് ആട്ടക്കഥകളാക്കി; മലയാളത്തിൽ പാടി, മുദ്രകളിലൂടെ അഭിനയിച്ചു.</p></div>
+        <div class="era"><span class="yr">17–18 നൂറ്റാണ്ട്</span><h3>കോട്ടയത്തു തമ്പുരാൻ</h3><p>മഹാഭാരതകഥകളായ നാല് ആട്ടക്കഥകൾ. രാമനാട്ടം കഥകളിയായി വളർന്നത് ഈ കാലത്ത്.</p></div>
+        <div class="era"><span class="yr">1930</span><h3>കേരള കലാമണ്ഡലം</h3><p>ക്ഷയിച്ചു തുടങ്ങിയ കലയെ മഹാകവി വള്ളത്തോൾ നാരായണമേനോൻ പുതുജീവനിലേക്ക് നയിച്ചു. ഇന്ന് ചെറുതുരുത്തിയിൽ.</p></div>
+      </div>
+      <p class="fine">കൃഷ്ണനാട്ടവും രാമനാട്ടവും ഏതാണ് ആദ്യം എന്നതിനെക്കുറിച്ച് ഗവേഷകർക്കിടയിൽ അഭിപ്രായഭേദമുണ്ട്. മുകളിലെ വർഷങ്ങൾ ഏകദേശ കണക്കുകളാണ്.</p>
+    </div>
+  </section>
+
+  <section class="band" id="veshangal" aria-labelledby="ve-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">വേഷങ്ങൾ</span>
+        <h2 id="ve-h">മുഖത്തെ നിറം കണ്ടാൽ കഥാപാത്രത്തിന്റെ സ്വഭാവമറിയാം</h2>
+        <p class="lede">കഥാപാത്രത്തിന്റെ ഗുണമനുസരിച്ച് അഞ്ച് അടിസ്ഥാന വേഷങ്ങൾ. സാത്വികം, രാജസം, താമസം എന്ന ഗുണങ്ങളാണ് നിറം നിശ്ചയിക്കുന്നത്.</p>
+      </div>
+      <div class="vesh" id="vesh"></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="mk-h" style="background:var(--night)">
+    <div class="wrap mk">
+      <div>
+        <span class="kick">ചുട്ടിയും ആഹാര്യവും</span>
+        <h2 id="mk-h" style="margin-block:14px 26px">ഒരു വേഷമൊരുങ്ങാൻ മണിക്കൂറുകൾ</h2>
+        <p class="big">അണിയറയിൽ ചുട്ടിക്കാരന്റെ മുന്നിൽ മലർന്നു കിടക്കുന്ന നടൻ, <em>എഴുന്നേൽക്കുന്നത് മറ്റൊരാളായാണ്.</em></p>
+      </div>
+      <div class="layers">
+        <div class="layer"><span class="sw" style="background:#8DBE3C"></span><div><h3>മനയോല</h3><p>മനയോല എന്ന മഞ്ഞച്ചായം നീലവുമായി ചേർത്ത് പച്ചയാക്കുന്നു. വെളിച്ചെണ്ണയിൽ ചാലിച്ച് മുഖത്ത് തേക്കുന്നു.</p></div></div>
+        <div class="layer"><span class="sw" style="background:#F4EBDD"></span><div><h3>ചുട്ടി</h3><p>അരിമാവും ചുണ്ണാമ്പും ചേർത്ത കൂട്ട് പാളികളായി വെച്ച് താടിയെല്ലിനു മുകളിൽ ഉയർന്നുനിൽക്കുന്ന വെളുത്ത ചട്ടം. ഇപ്പോൾ കടലാസും ഉപയോഗിക്കുന്നു.</p></div></div>
+        <div class="layer"><span class="sw" style="background:#C8281E"></span><div><h3>ചുണ്ടപ്പൂവ്</h3><p>ചുണ്ടച്ചെടിയുടെ വിത്ത് കണ്ണിലിട്ട് കൺവെള്ള ചുവപ്പിക്കുന്നു. അരങ്ങിൽ കണ്ണുകൾ ദൂരെ നിന്നും തെളിയാൻ.</p></div></div>
+        <div class="layer"><span class="sw" style="background:linear-gradient(135deg,#F2CF7A,#B8822A)"></span><div><h3>കിരീടവും ഉടുത്തുകെട്ടും</h3><p>മരത്തിൽ കൊത്തി സ്വർണനിറം പൂശിയ കിരീടം, തോൾവള, കൊരലാരം, ഞൊറിഞ്ഞുടുത്ത വെള്ള ഉടുത്തുകെട്ട്.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="mudra" aria-labelledby="mu-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">മുദ്രയും രസവും</span>
+        <h2 id="mu-h">ഇരുപത്തിനാല് മുദ്രകൾ കൊണ്ട് ഒരു ഭാഷ</h2>
+        <p class="lede">ഹസ്തലക്ഷണദീപികയിലെ 24 അടിസ്ഥാന മുദ്രകൾ ഒറ്റക്കയ്യായും ഇരുകയ്യായും ചേർത്ത് നൂറുകണക്കിന് വാക്കുകൾ ഉണ്ടാക്കുന്നു. കണ്ണും പുരികവും കവിളും നവരസങ്ങൾ പകരുന്നു.</p>
+      </div>
+      <div class="mud">
+        <div><p class="sub2">24 അടിസ്ഥാന മുദ്രകൾ</p><div class="chips" id="chips"></div></div>
+        <div><p class="sub2">നവരസങ്ങൾ</p><div class="rasa" id="rasa"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band night" id="rathri" aria-labelledby="ra-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">അരങ്ങിലെ ഒരു രാത്രി</span>
+        <h2 id="ra-h">സന്ധ്യയിലെ കേളികൊട്ടു മുതൽ പുലരിയിലെ ധനാശി വരെ</h2>
+        <p class="lede">പരമ്പരാഗതമായി കഥകളി രാത്രി മുഴുവൻ നീളുന്നു. അരങ്ങിനു മുന്നിലെ കളിവിളക്കാണ് ഏക വെളിച്ചം.</p>
+      </div>
+      <ol class="order" id="order"></ol>
+    </div>
+  </section>
+
+  <section class="band" id="melam" aria-labelledby="me-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">പാട്ടും മേളവും</span>
+        <h2 id="me-h">നടൻ മൗനം പാലിക്കുന്നു, പിന്നണി കഥ പാടുന്നു</h2>
+        <p class="lede">സോപാനസംഗീതത്തിൽ വേരുകളുള്ള കഥകളിസംഗീതം രാഗവും താളവും ചിട്ടപ്പെടുത്തിയ പദങ്ങളായി പാടുന്നു.</p>
+      </div>
+      <div class="inst" id="inst"></div>
+      <div class="sing">
+        <p><b>പൊന്നാനി</b> · പ്രധാന ഗായകൻ. ചേങ്ങിലയിൽ താളമിട്ട് പദം നയിക്കുന്നു.</p>
+        <p><b>ശിങ്കിടി</b> · രണ്ടാം ഗായകൻ. ഇലത്താളവുമായി പൊന്നാനിയെ ഏറ്റുപാടുന്നു.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="attakatha" aria-labelledby="at-h" style="background:var(--night)">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">ആട്ടക്കഥകൾ</span>
+        <h2 id="at-h">അരങ്ങിൽ ഇന്നും നിറഞ്ഞാടുന്ന കഥകൾ</h2>
+        <p class="lede">മണിപ്രവാളത്തിൽ എഴുതിയ നാടകസാഹിത്യമാണ് ആട്ടക്കഥ: പദങ്ങൾ പാടാനും ശ്ലോകങ്ങൾ കഥ മുന്നോട്ടു കൊണ്ടുപോകാനും.</p>
+      </div>
+      <table class="plays">
+        <thead><tr><th>ആട്ടക്കഥ</th><th>രചയിതാവ്</th><th>പ്രമേയം</th></tr></thead>
+        <tbody id="plays"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="ka-h">
+    <div class="wrap kala">
+      <div>
+        <span class="kick">കലാമണ്ഡലം</span>
+        <h2 id="ka-h" style="margin-block:14px 22px">ഒരു കളരി, തലമുറകളുടെ ആചാര്യന്മാർ</h2>
+        <p class="lede">എട്ടു വർഷത്തോളം നീളുന്ന കളരിപരിശീലനം: മെയ്യുറപ്പിക്കാൻ ഉഴിച്ചിൽ, കണ്ണുസാധകം, ചൊല്ലിയാട്ടം. 2006-ൽ കേരള കലാമണ്ഡലം കല്പിത സർവകലാശാലയായി.</p>
+      </div>
+      <div class="names">
+        <div><b>കലാമണ്ഡലം കൃഷ്ണൻ നായർ</b><span>പച്ച, മിനുക്ക് വേഷങ്ങൾ</span></div>
+        <div><b>കലാമണ്ഡലം രാമൻകുട്ടി നായർ</b><span>കത്തി വേഷങ്ങൾ</span></div>
+        <div><b>കലാമണ്ഡലം ഗോപി</b><span>പച്ച വേഷങ്ങൾ, നളൻ</span></div>
+        <div><b>കോട്ടയ്ക്കൽ ശിവരാമൻ</b><span>സ്ത്രീവേഷങ്ങൾ, ദമയന്തി</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="font:900 24px/1.4 var(--disp);color:var(--gold2)">കഥകളി · അരങ്ങിലെ രാത്രി</p>
+      <p>വിവരങ്ങൾ താഴെയുള്ള ഉറവിടങ്ങളിൽ നിന്ന് സമാഹരിച്ചത്.</p>
+    </div>
+    <div class="srcs">
+      <a href="https://www.keralatourism.org/artforms/kathakali-kerala-theatre/15/" target="_blank" rel="noopener">Kerala Tourism: കഥകളി</a>
+      <a href="https://keralatourism.org/kerala-article/kathakali-vesham-costume/149" target="_blank" rel="noopener">Kerala Tourism: വേഷം</a>
+      <a href="https://indianculture.gov.in/classical-dances-of-india/title=Kathakali/nid=3001157" target="_blank" rel="noopener">Indian Culture Portal</a>
+      <a href="https://en.wikipedia.org/wiki/Ramanattam" target="_blank" rel="noopener">Wikipedia: രാമനാട്ടം</a>
+      <a href="https://Www.Wikipedia.org/wiki/Kathakali" target="_blank" rel="noopener">Wikipedia: Kathakali</a>
+    </div>
+    <div class="end">
+      <span>ഒരു മാതൃകാ ലാൻഡിങ് പേജ്</span>
+      <span>രൂപകൽപ്പന: Xtract Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const face = (skin, extra = "") => `<svg viewBox="0 0 72 86" aria-hidden="true"><path d="M8 12h56l-6-10H14z" fill="#D9A441"/><ellipse cx="36" cy="46" rx="26" ry="32" fill="#F4EBDD"/><ellipse cx="36" cy="44" rx="18" ry="24" fill="${skin}"/><path d="M24 36q5-4 10 0M38 36q5-4 10 0" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 56q6 4 12 0" stroke="#C8281E" stroke-width="3" fill="none" stroke-linecap="round"/>${extra}</svg>`;
+  const vesh = [
+    ["പച്ച", "പച്ച നിറം · സാത്വികം", "ധീരരും ഉദാത്തരുമായ നായകന്മാർ, ദേവന്മാർ, രാജാക്കന്മാർ.", "കൃഷ്ണൻ, അർജുനൻ, നളൻ, ഭീമൻ", face("#8DBE3C"), true],
+    ["കത്തി", "പച്ചയിൽ ചുവന്ന കത്തി · രാജസം", "അഹങ്കാരികളെങ്കിലും വീരന്മാരായ പ്രതിനായകർ. കവിളിൽ കത്തിയുടെ ആകൃതിയിൽ ചുവപ്പ്, മൂക്കിൻതുമ്പിലും നെറ്റിയിലും വെളുത്ത ചുട്ടിപ്പൂവ്.", "രാവണൻ, ദുര്യോധനൻ, കീചകൻ", face("#8DBE3C", `<path d="M20 44q8-10 14-2M52 44q-8-10-14-2" stroke="#C8281E" stroke-width="5" fill="none"/><circle cx="36" cy="49" r="2.6" fill="#fff"/>`)],
+    ["താടി", "ചുവപ്പ്, വെള്ള, കറുപ്പ് താടികൾ", "ചുവന്ന താടി ക്രൂരരായ കഥാപാത്രങ്ങൾക്ക്, വെള്ളത്താടി ഉദാത്തരായവർക്ക്, കറുത്ത താടി കാട്ടാളന്മാർക്ക്.", "ദുശ്ശാസനൻ, ബാലി, ഹനുമാൻ", face("#C8281E", `<path d="M14 58q22 30 44 0" fill="#C8281E" opacity=".9"/>`)],
+    ["കരി", "കറുപ്പ് · താമസം", "കാട്ടിൽ വസിക്കുന്നവരും രാക്ഷസികളും. കറുത്ത മുഖത്ത് ചുവപ്പും വെള്ളയും വരകൾ.", "സിംഹിക, നക്രതുണ്ഡി, കാട്ടാളസ്ത്രീ", face("#1C1A18", `<path d="M22 50h6M44 50h6" stroke="#C8281E" stroke-width="3"/>`)],
+    ["മിനുക്ക്", "മഞ്ഞ കലർന്ന ഓറഞ്ച്", "സ്ത്രീകഥാപാത്രങ്ങൾ, മഹർഷിമാർ, ബ്രാഹ്മണർ, ദൂതന്മാർ. ശാന്തമായ ചമയം, ചുട്ടിയില്ല.", "ദമയന്തി, പാഞ്ചാലി, സീത, നാരദൻ", `<svg viewBox="0 0 72 86" aria-hidden="true"><path d="M14 18q22-22 44 0v10H14z" fill="#3A2A1C"/><ellipse cx="36" cy="46" rx="20" ry="26" fill="#E9A85C"/><path d="M26 40q4-3 8 0M38 40q4-3 8 0" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M31 58q5 3 10 0" stroke="#C8281E" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="36" cy="30" r="2" fill="#C8281E"/></svg>`]
+  ];
+  document.getElementById("vesh").innerHTML = vesh.map(([n, t, d, w, svg, on]) =>
+    `<article class="v${on ? " on" : ""}">${svg}<span class="tone">${t}</span><h3>${n}</h3><p>${d}</p><span class="who">${w}</span></article>`).join("");
+
+  const mudras = ["പതാക","മുദ്രാഖ്യം","കടകം","മുഷ്ടി","കർത്തരീമുഖം","ശുകതുണ്ഡം","കപിത്ഥം","ഹംസപക്ഷം","ശിഖരം","ഹംസാസ്യം","അഞ്ജലി","അർധചന്ദ്രം","മുകുരം","ഭ്രമരം","സൂചീമുഖം","പല്ലവം","ത്രിപതാക","മൃഗശീർഷം","സർപ്പശിരസ്സ്","വർധമാനകം","അരാളം","ഊർണനാഭം","മുകുളം","കടകാമുഖം"];
+  document.getElementById("chips").innerHTML = mudras.map((m, i) => `<span><i>${i + 1}</i>${m}</span>`).join("");
+
+  const rasa = [["ശൃംഗാരം","പ്രണയം"],["ഹാസ്യം","ചിരി"],["കരുണം","ദുഃഖം"],["രൗദ്രം","കോപം"],["വീരം","ധൈര്യം"],["ഭയാനകം","ഭയം"],["ബീഭത്സം","വെറുപ്പ്"],["അത്ഭുതം","വിസ്മയം"],["ശാന്തം","സമാധാനം"]];
+  document.getElementById("rasa").innerHTML = rasa.map(([r, m]) => `<div><b>${r}</b><span>${m}</span></div>`).join("");
+
+  const order = [
+    ["സന്ധ്യ", "കേളികൊട്ട്", "ചെണ്ടയും മദ്ദളവും ചേങ്ങിലയും ഇലത്താളവും ചേർന്ന് ഉറക്കെ കൊട്ടി, രാത്രി കളിയുണ്ടെന്ന് നാടിനെ അറിയിക്കുന്നു."],
+    ["രാവിൽ", "അരങ്ങുകേളി", "കളിവിളക്ക് കൊളുത്തിയ ശേഷം അരങ്ങിൽ മദ്ദളം കൊണ്ടുള്ള ശുദ്ധമായ മേളം."],
+    ["", "തോടയം", "തിരശ്ശീലയ്ക്കു പിന്നിൽ ദേവതകളെ വന്ദിച്ചുകൊണ്ട് വേഷക്കാരുടെ നൃത്തം."],
+    ["", "വന്ദനശ്ലോകം", "ഗായകർ ഇഷ്ടദേവതയെ സ്തുതിച്ച് പാടുന്നു."],
+    ["", "പുറപ്പാട്", "തിരശ്ശീല മാറ്റി പ്രധാന വേഷങ്ങൾ ആദ്യമായി അരങ്ങിലെത്തുന്ന നൃത്തരംഗം."],
+    ["", "മേളപ്പദം", "ഗീതഗോവിന്ദത്തിലെ അഷ്ടപദിയോടൊപ്പം മേളക്കാർ കഴിവ് തെളിയിക്കുന്ന മേളം."],
+    ["അർധരാത്രി", "കഥ", "ആട്ടക്കഥ അരങ്ങേറുന്നു. കത്തി, താടി വേഷങ്ങളുടെ തിരനോട്ടം കാണികളെ വിസ്മയിപ്പിക്കുന്നു."],
+    ["പുലരി", "ധനാശി", "കഥ അവസാനിക്കുമ്പോൾ മംഗളശ്ലോകത്തോടെ കളി അവസാനിപ്പിക്കുന്നു."]
+  ];
+  document.getElementById("order").innerHTML = order.map(([t, n, d]) => `<li><span class="t">${t}</span><div><h3>${n}</h3><p>${d}</p></div></li>`).join("");
+
+  const ic = {
+    chenda: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="12" y="8" width="24" height="32" rx="4"/><ellipse cx="24" cy="8" rx="12" ry="3"/><path d="M12 16h24M12 32h24M38 4l-8 10"/></svg>`,
+    maddalam: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 16q18-8 36 0v16q-18 8-36 0z"/><ellipse cx="6" cy="24" rx="2.5" ry="8"/><ellipse cx="42" cy="24" rx="2.5" ry="8"/><path d="M14 14v20M24 12v24M34 14v20"/></svg>`,
+    chengila: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="26" r="14"/><circle cx="24" cy="26" r="4"/><path d="M24 12V4M36 6l-6 8"/></svg>`,
+    ilathalam: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="16" cy="26" rx="10" ry="4"/><ellipse cx="32" cy="22" rx="10" ry="4"/><path d="M16 22v-6M32 18v-6"/></svg>`,
+    idakka: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 10h20l-6 14 6 14H14l6-14z"/><path d="M34 24h8M38 20v16"/></svg>`
+  };
+  const inst = [
+    ["chenda", "ചെണ്ട", "തിരനോട്ടത്തിനും യുദ്ധരംഗങ്ങൾക്കും ഗാംഭീര്യം പകരുന്ന ഉച്ചസ്ഥായിയിലുള്ള തുകൽവാദ്യം."],
+    ["maddalam", "മദ്ദളം", "ഇരുവശവും കൊട്ടുന്ന വാദ്യം; മേളത്തിന് ആഴവും ഗാംഭീര്യവും."],
+    ["chengila", "ചേങ്ങില", "ഓടുകൊണ്ടുള്ള ഗോങ്ങ്. പൊന്നാനി ഇതിൽ താളം പിടിക്കുന്നു."],
+    ["ilathalam", "ഇലത്താളം", "ഓടിൽ തീർത്ത ചെറു കൈമണികൾ; ശിങ്കിടിയുടെ താളം."],
+    ["idakka", "ഇടയ്ക്ക", "സ്ത്രീവേഷങ്ങളുടെ ലാസ്യരംഗങ്ങളിൽ ചെണ്ടയ്ക്കു പകരം വരുന്ന മൃദുസ്വരമുള്ള വാദ്യം."]
+  ];
+  document.getElementById("inst").innerHTML = inst.map(([k, n, d]) => `<div class="ins">${ic[k].replace("<svg", '<svg aria-hidden="true"')}<h3>${n}</h3><p>${d}</p></div>`).join("");
+
+  const plays = [
+    ["നളചരിതം", "ഉണ്ണായി വാരിയർ", "നളന്റെയും ദമയന്തിയുടെയും കഥ, നാലു ദിവസങ്ങളിലായി"],
+    ["കല്യാണസൗഗന്ധികം", "കോട്ടയത്തു തമ്പുരാൻ", "പാഞ്ചാലിക്കായി സൗഗന്ധികപുഷ്പം തേടുന്ന ഭീമൻ"],
+    ["ബകവധം", "കോട്ടയത്തു തമ്പുരാൻ", "ഭീമൻ ബകാസുരനെ വധിക്കുന്നു"],
+    ["കീചകവധം", "ഇരയിമ്മൻ തമ്പി", "വിരാടനഗരിയിൽ സൈരന്ധ്രിയെ അപമാനിക്കുന്ന കീചകൻ"],
+    ["ഉത്തരാസ്വയംവരം", "ഇരയിമ്മൻ തമ്പി", "ദുര്യോധനന്റെ പ്രൗഢിയും വിരാടയുദ്ധവും"],
+    ["ദുര്യോധനവധം", "വയസ്കര ആര്യനാരായണൻ മൂസ്സ്", "ചൂതുകളി മുതൽ കുരുക്ഷേത്രം വരെ"],
+    ["രാവണോത്ഭവം", "കല്ലൂർ നമ്പൂതിരിപ്പാട്", "രാവണന്റെ തപസ്സും വരലബ്ധിയും"]
+  ];
+  document.getElementById("plays").innerHTML = plays.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("");
+}
+</script>
+</body>
+</html>

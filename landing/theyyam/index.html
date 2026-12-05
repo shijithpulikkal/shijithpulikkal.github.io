@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>തെയ്യം · കാവിലെ ദൈവം</title>
+<meta name="description" content="വടക്കേ മലബാറിലെ അനുഷ്ഠാനകലയായ തെയ്യത്തെക്കുറിച്ച്: ചടങ്ങുകൾ, കോലങ്ങൾ, ചമയം, കാലം, കാണാൻ പോകുമ്പോൾ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700;900&display=swap">
+<style>
+/* VOICE: reverent and fierce; the kavu at 3 a.m., drums, heat and smoke.
+   IDEA: a night of kaliyattam in a sacred grove, read by torchlight; kuruthola (tender coconut frond) fringes mark each turn.
+   PICTURE: the fire theyyam in a glowing ember field, with sparks drifting upward from the bottom of the screen.
+   COLOUR and TYPE: black ground, chayilyam red, ember orange, manayola yellow, frond cream; Noto Serif Malayalam + Manjari.
+   LAYOUT: black bands; a lit ritual sequence; a fire band; a grid of named kolams; a calm etiquette list to close. */
+:root{
+  color-scheme:dark;
+  --black:#050302; --soot:#0E0805; --ember:#E8622A; --red:#C3201B; --yellow:#F2B22E; --frond:#E9DCA8;
+  --ink:#F6EBDD; --soft:rgba(246,235,221,.74); --faint:rgba(246,235,221,.48);
+  --line:rgba(232,98,42,.3); --line2:rgba(246,235,221,.1);
+  --disp:"Noto Serif Malayalam","Manjari",Georgia,serif; --body:"Manjari","Noto Sans Malayalam",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--black);color:var(--ink);font:17px/1.85 var(--body);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance;line-height:1.3;font-weight:700}
+h2{font-size:clamp(28px,3.6vw,46px);color:var(--frond)}
+h3{font-size:21px;line-height:1.45}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(72px,10vw,130px)}
+.head{display:grid;gap:14px;max-width:760px;margin-bottom:clamp(40px,5vw,68px)}
+.kick{font-size:15px;color:var(--ember);font-weight:700}
+.lede{font-size:19px;color:var(--soft);max-width:36em}
+.frond{height:30px;background:repeating-linear-gradient(90deg,var(--frond) 0 2px,transparent 2px 8px);
+  -webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent);opacity:.55}
+.frond.up{-webkit-mask-image:linear-gradient(0deg,#000,transparent);mask-image:linear-gradient(0deg,#000,transparent)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(5,3,2,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+.nav .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
+.logo{font:900 22px/1 var(--disp);color:var(--yellow);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:24px;height:30px}
+.links{display:flex;gap:6px 24px;overflow-x:auto;scrollbar-width:none;margin-left:auto;font-size:16px}
+.links a{flex:none;text-decoration:none;color:var(--soft);padding:6px 0}
+.links a:hover{color:var(--yellow)}
+@media(max-width:640px){.nav .wrap{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(70% 80% at 72% 60%,#3A1405 0%,#160803 45%,var(--black) 80%)}
+#embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,72px);align-items:center;padding-block:clamp(40px,6vw,84px)}
+.hero h1{display:inline-block;max-width:100%;padding:.04em .08em .04em 0;font:900 clamp(64px,9.4vw,136px)/1.12 var(--disp);background:linear-gradient(180deg,#FFD36B 0%,#E8622A 55%,#B3170F 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .sub{font:500 clamp(22px,2.4vw,30px)/1.55 var(--disp);color:var(--ink);margin-block:16px 22px;max-width:20em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px 6px;border-radius:999px;font:700 16px/1 var(--body);text-decoration:none;transition:transform .25s,border-color .25s,color .25s}
+.btn.main{background:var(--ember);color:#160602}
+.btn.main:hover{transform:translateY(-2px)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ember);color:var(--yellow)}
+.fig{position:relative;justify-self:center;width:min(100%,440px)}
+.fig img{width:100%;height:auto;border-radius:220px 220px 18px 18px;box-shadow:0 0 0 1px rgba(242,178,46,.35),0 0 90px 10px rgba(232,98,42,.28)}
+.fig figcaption{margin-top:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--faint)}
+.fig figcaption b{font:700 16px/1.4 var(--disp);color:var(--yellow)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fig{width:min(100%,360px);order:-1}}
+
+/* facts */
+.facts{border-block:1px solid var(--line);background:var(--soot)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:34px 20px;display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:6px;justify-items:center;align-items:start;text-align:center}
+.fact+.fact{border-left:1px solid var(--line2)}
+.fact b{font:700 clamp(30px,3.4vw,46px)/1.15 var(--disp);color:var(--yellow);white-space:nowrap}
+.fact i{font:600 clamp(16px,1.5vw,19px)/1.4 var(--disp);font-style:normal;white-space:nowrap;color:var(--ember)}
+.fact span{font-size:14.5px;line-height:1.7;color:var(--soft);max-width:24ch}
+@media(max-width:820px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-left:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line2)}}
+@media(max-width:420px){.fact{padding:22px 12px}.fact b{font-size:28px}.fact i{font-size:15px}}
+
+/* meaning */
+.mean{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.big{font:500 clamp(24px,2.8vw,34px)/1.6 var(--disp)}
+.big em{font-style:normal;color:var(--yellow)}
+.pts{display:grid;border-top:1px solid var(--line)}
+.pt{padding-block:20px;border-bottom:1px solid var(--line2);display:grid;gap:4px}
+.pt h3{font-size:19px;color:var(--yellow)}
+.pt p{font-size:16px;color:var(--soft)}
+.comm{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.comm span{border:1px solid var(--line2);border-radius:999px;padding:5px 14px 2px;font-size:15px}
+@media(max-width:860px){.mean{grid-template-columns:minmax(0,1fr)}}
+
+/* ritual sequence */
+.rite{background:var(--soot)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{position:relative;border:1px solid var(--line2);border-radius:22px;padding:26px 24px 22px;display:grid;gap:10px;align-content:start;background:linear-gradient(180deg,#140A05,var(--black))}
+.steps .n{font:700 15px/1 var(--body);color:var(--ember)}
+.steps h3{color:var(--ink)}
+.steps p{font-size:16px;color:var(--soft)}
+.steps li:last-child{border-color:var(--line)}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* fire band */
+.fire{position:relative;overflow:hidden;background:radial-gradient(90% 120% at 50% 110%,#7A1E06 0%,#2A0A03 45%,var(--black) 75%)}
+.fire .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:end}
+.fire h2{font-size:clamp(34px,4.6vw,58px);color:var(--yellow)}
+.fire .lede{color:rgba(246,235,221,.85)}
+.heat{display:grid;gap:18px}
+.heat div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding-bottom:16px;border-bottom:1px solid rgba(242,178,46,.2)}
+.heat b{font:700 18px/1.5 var(--disp);color:var(--ember)}
+.heat p{font-size:16px;color:var(--soft)}
+@media(max-width:860px){.fire .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.heat div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* kolams */
+.kolams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.k{border:1px solid var(--line2);border-radius:20px;padding:24px 22px 20px;display:grid;gap:8px;align-content:start;transition:border-color .3s,transform .3s}
+.k:hover{border-color:var(--ember);transform:translateY(-3px)}
+.k .t{font-size:14px;color:var(--ember);font-weight:700}
+.k h3{font-size:22px}
+.k p{font-size:15.5px;color:var(--soft)}
+@media(max-width:1000px){.kolams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.kolams{grid-template-columns:minmax(0,1fr)}}
+
+/* colours + instruments */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,88px)}
+.sub2{font:700 20px/1.4 var(--disp);margin-bottom:18px}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sw>div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line2);border-radius:16px}
+.sw>div>div{min-width:0}
+.sw i{width:52px;height:52px;border-radius:50%;border:1px solid var(--line2)}
+.sw b{font:700 18px/1.4 var(--disp);display:block}
+.sw span{display:block;font-size:14.5px;line-height:1.6;color:var(--soft)}
+.ins{display:grid;border-top:1px solid var(--line)}
+.ins div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:16px 12px;border-bottom:1px solid var(--line2)}
+.ins b{font:700 18px/1.5 var(--disp)}
+.ins span{font-size:15px;color:var(--faint)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.sw{grid-template-columns:minmax(0,1fr)}}
+
+/* season + places */
+.season{background:var(--soot)}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-bottom:12px}
+.months div{display:grid;gap:8px;text-align:center;font-size:13px;color:var(--faint)}
+.months i{height:44px;border-radius:8px;background:rgba(246,235,221,.06)}
+.months .on i{background:linear-gradient(180deg,var(--yellow),var(--ember))}
+.months .edge i{background:linear-gradient(180deg,rgba(242,178,46,.5),rgba(232,98,42,.35))}
+.months .on{color:var(--ink)}
+.legend{font-size:14px;color:var(--faint);margin-bottom:44px}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pl{padding:20px 22px;border-left:2px solid var(--ember);background:rgba(232,98,42,.05);border-radius:0 16px 16px 0}
+.pl h3{font-size:19px}
+.pl p{font-size:15.5px;color:var(--soft)}
+@media(max-width:860px){.places{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.months{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:12px}}
+
+/* etiquette */
+.etq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,88px);border-top:1px solid var(--line)}
+.etq li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;padding-block:18px;border-bottom:1px solid var(--line2);font-size:16.5px;color:var(--soft)}
+.etq li::before{content:"";width:10px;height:10px;margin-top:10px;border-radius:50%;background:var(--ember);box-shadow:0 0 12px rgba(232,98,42,.8)}
+.etq b{color:var(--ink)}
+.cal{margin-top:36px}
+@media(max-width:760px){.etq{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--soot);border-top:1px solid var(--line);padding-block:56px 40px;font-size:15px;color:var(--soft)}
+footer .wrap{display:grid;gap:26px}
+.srcs{display:flex;flex-wrap:wrap;gap:8px 22px}
+.srcs a{color:var(--yellow);text-underline-offset:4px}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line2);padding-top:22px;font-size:14px;color:var(--faint)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}#embers{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1c4 6 8 9 8 15a8 8 0 0 1-16 0c0-3 1.5-5 3-7 0 3 1.5 4 2.5 4C9 9 10 5 12 1z" fill="#E8622A"/><path d="M12 13c2 3 4 4.5 4 7.5a4 4 0 0 1-8 0c0-3 2-4.5 4-7.5z" fill="#F2B22E"/></svg>തെയ്യം</a>
+    <nav class="links" aria-label="ഭാഗങ്ങൾ">
+      <a href="#porul">പൊരുൾ</a>
+      <a href="#chadangu">ചടങ്ങുകൾ</a>
+      <a href="#agni">അഗ്നി</a>
+      <a href="#kolangal">കോലങ്ങൾ</a>
+      <a href="#chamayam">ചമയം</a>
+      <a href="#kaalam">കാലം</a>
+      <a href="#kaanan">കാണാൻ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="embers" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div>
+        <h1>തെയ്യം</h1>
+        <p class="sub">കാവിലെ ഇരുട്ടിൽ, ചെണ്ടയുടെ മുഴക്കത്തിൽ, ദൈവം മനുഷ്യരൂപത്തിൽ ഇറങ്ങിവരുന്ന രാത്രി.</p>
+        <p class="lede">വടക്കേ മലബാറിലെ കാവുകളിലും തറവാടുകളിലും നൂറ്റാണ്ടുകളായി തുടരുന്ന അനുഷ്ഠാനകല. തെയ്യക്കാരൻ കോലമണിഞ്ഞ് കണ്ണാടിയിൽ നോക്കുന്നതോടെ ദേവതയായി മാറുന്നുവെന്നാണ് വിശ്വാസം. ഭക്തർ ദൈവത്തോട് നേരിട്ട് സങ്കടം പറയുന്നു, ദൈവം അനുഗ്രഹിക്കുന്നു.</p>
+        <div class="cta">
+          <a class="btn main" href="#chadangu">ചടങ്ങുകൾ അറിയാം</a>
+          <a class="btn ghost" href="#kaanan">തെയ്യം കാണാൻ പോകുമ്പോൾ</a>
+        </div>
+      </div>
+      <figure class="fig" style="margin:0">
+        <img src="assets/theyyam.jpg" alt="ചുവന്ന മുടിയും ചമയവുമണിഞ്ഞ തെയ്യക്കോലം, ചുറ്റും ആളിക്കത്തുന്ന തീ" width="387" height="516">
+        <figcaption><b>അഗ്നിക്കോലം</b><span>ചിത്രം: vitaragetaways.com</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="തെയ്യം ഒറ്റനോട്ടത്തിൽ">
+    <div class="wrap">
+      <div class="fact"><b>400+</b><i>തെയ്യക്കോലങ്ങൾ</i><span>ചില പഠനങ്ങളിൽ 456 എണ്ണം വരെ</span></div>
+      <div class="fact"><b>തുലാം 10</b><i>കാലം തുടങ്ങുന്നു</i><span>കളിയാട്ടക്കാലം ആരംഭം, ഏകദേശം ഒക്ടോബർ പകുതി</span></div>
+      <div class="fact"><b>ഇടവം</b><i>കാലം സമാപനം</i><span>വളപട്ടണം കളരിവാതുക്കലിൽ കളിയാട്ടം അവസാനിക്കുന്നു</span></div>
+      <div class="fact"><b>2</b><i>ജില്ലകൾ</i><span>കണ്ണൂരും കാസർഗോഡും, തെയ്യത്തിന്റെ ഹൃദയഭൂമി</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="porul" aria-labelledby="po-h">
+    <div class="wrap mean">
+      <div>
+        <span class="kick">പൊരുൾ</span>
+        <h2 id="po-h" style="margin-block:14px 26px">ദൈവം എന്ന വാക്കിൽ നിന്ന് തെയ്യം</h2>
+        <p class="big">അണിയറയിൽ കയറുന്നത് ഒരു സാധാരണ മനുഷ്യൻ. <em>ഇറങ്ങിവരുന്നത് നാട് മുഴുവൻ തൊഴുതുനിൽക്കുന്ന ദൈവം.</em></p>
+      </div>
+      <div class="pts">
+        <div class="pt"><h3>കാവും കളിയാട്ടവും</h3><p>മരങ്ങൾ തിങ്ങിയ കാവുകളിലും തറവാട്ടുമുറ്റങ്ങളിലുമാണ് തെയ്യം. ക്ഷേത്രങ്ങളിലോ പ്രമുഖ തറവാടുകളിലോ നടത്തുന്ന വലിയ ഉത്സവമാണ് കളിയാട്ടം.</p></div>
+        <div class="pt"><h3>ഐതിഹ്യവും ചരിത്രവും</h3><p>ഭഗവതിമാരും ഭൈരവനും വിഷ്ണുമൂർത്തിയും മാത്രമല്ല, നാടിനുവേണ്ടി ജീവൻ നൽകിയ വീരന്മാരും അനീതിക്കിരയായ സ്ത്രീകളും തെയ്യങ്ങളായി ആരാധിക്കപ്പെടുന്നു.</p></div>
+        <div class="pt"><h3>കോലം കെട്ടുന്നവർ</h3><p>പരമ്പരാഗതമായി തെയ്യം കെട്ടുന്നത് പ്രധാനമായും മലയൻ, വണ്ണാൻ സമുദായങ്ങൾ. സമൂഹം അകറ്റിനിർത്തിയവർ ദൈവമായി ആദരിക്കപ്പെടുന്ന അപൂർവ മുഹൂർത്തം.</p>
+          <div class="comm"><span>മലയൻ</span><span>വണ്ണാൻ</span><span>വേലൻ</span><span>മാവിലൻ</span><span>കോപ്പാളൻ</span><span>പുലയർ</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="frond" aria-hidden="true"></div>
+  <section class="band rite" id="chadangu" aria-labelledby="ch-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">ചടങ്ങുകൾ</span>
+        <h2 id="ch-h">തോറ്റം മുതൽ അരുളപ്പാട് വരെ</h2>
+        <p class="lede">ഒരു തെയ്യം അരങ്ങിലെത്തുന്നത് ഘട്ടം ഘട്ടമായാണ്. ഓരോ ഘട്ടത്തിലും കോലക്കാരൻ ദേവതയോട് കൂടുതൽ അടുക്കുന്നു.</p>
+      </div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+  <div class="frond up" aria-hidden="true"></div>
+
+  <section class="band fire" id="agni" aria-labelledby="ag-h">
+    <div class="wrap">
+      <div>
+        <span class="kick" style="color:var(--yellow)">അഗ്നിയും തെയ്യവും</span>
+        <h2 id="ag-h" style="margin-block:14px 22px">കനലിലേക്ക് ചാടുന്ന ദൈവങ്ങൾ</h2>
+        <p class="lede">ചില തെയ്യങ്ങളുടെ ചടങ്ങുകൾ തീയുമായി ബന്ധപ്പെട്ടതാണ്. കത്തിച്ച വിറകുകൂനയായ മേലേരിയും ചുറ്റും കെട്ടിയ പന്തങ്ങളും രാത്രിയെ ചുവപ്പിക്കുന്നു.</p>
+      </div>
+      <div class="heat">
+        <div><b>മേലേരി</b><p>രാത്രി മുഴുവൻ കത്തിച്ച് കനലാക്കിയ വിറകുകൂന. ചില തെയ്യങ്ങൾ ഇതിലേക്ക് വീണ്ടും വീണ്ടും ചാടുന്നു.</p></div>
+        <div><b>ഒറ്റക്കോലം</b><p>വിഷ്ണുമൂർത്തി തെയ്യത്തിന്റെ അഗ്നിചടങ്ങ്. തീച്ചാമുണ്ഡി എന്നും അറിയപ്പെടുന്നു.</p></div>
+        <div><b>പൊട്ടൻ തെയ്യം</b><p>ജാതിയുടെ അർഥശൂന്യതയെ ചോദ്യം ചെയ്യുന്ന തെയ്യം; കനൽക്കൂനയിൽ ഇരുന്നും കിടന്നും ആടുന്നു.</p></div>
+        <div><b>കുരുത്തോല</b><p>തീയിനോട് ചേർന്ന് ആടുന്ന കോലങ്ങളുടെ ഉടയാട കുരുത്തോല കൊണ്ട്, നനച്ചുവെച്ച്.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="kolangal" aria-labelledby="ko-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">കോലങ്ങൾ</span>
+        <h2 id="ko-h">നാനൂറിലധികം ദൈവങ്ങളിൽ ചിലർ</h2>
+        <p class="lede">ഓരോ തെയ്യത്തിനും സ്വന്തം കഥയും, സ്വന്തം മുഖത്തെഴുത്തും, സ്വന്തം ചുവടുകളുമുണ്ട്.</p>
+      </div>
+      <div class="kolams" id="kolams"></div>
+    </div>
+  </section>
+
+  <div class="frond" aria-hidden="true"></div>
+  <section class="band" id="chamayam" aria-labelledby="cm-h" style="background:var(--soot)">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">ചമയം · മുഖത്തെഴുത്ത് · വാദ്യം</span>
+        <h2 id="cm-h">പ്രകൃതിയിൽ നിന്നുള്ള നിറങ്ങൾ, മണിക്കൂറുകൾ നീളുന്ന വര</h2>
+        <p class="lede">അണിയറയിൽ മലർന്നുകിടക്കുന്ന കോലക്കാരന്റെ മുഖത്ത് നേർത്ത തെങ്ങോലക്കമ്പു കൊണ്ട് ഓരോ തെയ്യത്തിനും നിശ്ചിതമായ രൂപങ്ങൾ എഴുതുന്നു.</p>
+      </div>
+      <div class="two">
+        <div>
+          <p class="sub2">ചായക്കൂട്ടുകൾ</p>
+          <div class="sw">
+            <div><i style="background:#F3EEE0"></i><div><b>അരിച്ചാന്ത്</b><span>അരി അരച്ചെടുത്ത വെള്ള</span></div></div>
+            <div><i style="background:#F2B22E"></i><div><b>മനയോല</b><span>മുഖത്തെഴുത്തിന്റെ മഞ്ഞ</span></div></div>
+            <div><i style="background:#C3201B"></i><div><b>ചായില്യം</b><span>തീവ്രമായ ചുവപ്പ്</span></div></div>
+            <div><i style="background:#161210"></i><div><b>കരിമഷി</b><span>കണ്ണെഴുതാനും വരയ്ക്കാനും</span></div></div>
+          </div>
+          <p class="sub2" style="margin-top:36px">ഉടയാടയും മുടിയും</p>
+          <p style="color:var(--soft);font-size:16px">കുരുത്തോല, പാള, മുള, മരം, തുണി എന്നിവ കൊണ്ട് അണിയറയിൽ തന്നെ ഒരുക്കുന്ന ഉടയാടകൾ. തലയിൽ ഉയർന്നുനിൽക്കുന്ന മുടി ഓരോ തെയ്യത്തിനും വേറിട്ടത്; ചിലത് ആളുയരത്തേക്കാൾ വലുത്.</p>
+        </div>
+        <div>
+          <p class="sub2">വാദ്യങ്ങൾ</p>
+          <div class="ins">
+            <div><b>ചെണ്ട</b><span>തെയ്യത്തിന്റെ ഹൃദയമിടിപ്പ്</span></div>
+            <div><b>വീക്കുചെണ്ട</b><span>താളത്തിന് അടിസ്ഥാനം</span></div>
+            <div><b>ഇലത്താളം</b><span>ഓടിൽ തീർത്ത കൈമണി</span></div>
+            <div><b>കുറുങ്കുഴൽ</b><span>ഉയർന്ന സ്വരമുള്ള കുഴൽ</span></div>
+          </div>
+          <p style="margin-top:22px;color:var(--soft);font-size:16px">തോറ്റംപാട്ടുകൾ ഓരോ ദേവതയുടെയും ഉത്ഭവകഥ പാടുന്നു; നാടൻ ഭാഷയുടെ ഒരു വാമൊഴി ശേഖരം കൂടിയാണ് അവ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band season" id="kaalam" aria-labelledby="ka-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">കാലം</span>
+        <h2 id="ka-h">തുലാം പത്തിന് തുടങ്ങി ഇടവപ്പാതിയിൽ ഒടുങ്ങുന്ന കളിയാട്ടക്കാലം</h2>
+        <p class="lede">മഴ മാറി വിളവെടുപ്പ് കഴിയുന്നതോടെ കാവുകൾ ഉണരുന്നു. ഡിസംബർ മുതൽ മാർച്ച് വരെയാണ് ഏറ്റവും കൂടുതൽ കളിയാട്ടങ്ങൾ.</p>
+      </div>
+      <div class="months" id="months" role="img" aria-label="തെയ്യക്കാലം: ഒക്ടോബർ പകുതി മുതൽ മെയ്-ജൂൺ വരെ"></div>
+      <p class="legend">നിറം കൂടിയ മാസങ്ങൾ പ്രധാന കാലം. അവസാന തീയതി വർഷം തോറും അല്പം മാറാം.</p>
+      <div class="places">
+        <div class="pl"><h3>പറശ്ശിനിക്കടവ് മുത്തപ്പൻ</h3><p>കണ്ണൂർ. വർഷം മുഴുവൻ എല്ലാ ദിവസവും മുത്തപ്പൻ തെയ്യം കെട്ടിയാടുന്ന അപൂർവ മടപ്പുര.</p></div>
+        <div class="pl"><h3>കളരിവാതുക്കൽ ഭഗവതി</h3><p>വളപട്ടണം. കോലത്തിരി രാജവംശത്തിന്റെ കുലക്ഷേത്രം; കാലത്തിലെ അവസാന കളിയാട്ടങ്ങളിലൊന്ന്.</p></div>
+        <div class="pl"><h3>മുച്ചിലോട്ട് കാവുകൾ</h3><p>വടക്കേ മലബാറിലുടനീളം. വർഷങ്ങളുടെ ഇടവേളയിൽ നടക്കുന്ന പെരുങ്കളിയാട്ടങ്ങൾക്ക് ആയിരങ്ങൾ എത്തുന്നു.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="kaanan" aria-labelledby="kn-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">കാണാൻ പോകുമ്പോൾ</span>
+        <h2 id="kn-h">ഇതൊരു പ്രകടനമല്ല, ആരാധനയാണ്</h2>
+        <p class="lede">കാണികളല്ല, ഭക്തരാണ് കാവിലുള്ളത്. ചില കാര്യങ്ങൾ ശ്രദ്ധിച്ചാൽ ആ രാത്രി എല്ലാവർക്കും നല്ല അനുഭവമാകും.</p>
+      </div>
+      <ul class="etq">
+        <li><span><b>കലണ്ടർ നോക്കുക.</b> തീയതിയും സമയവും ഓരോ കാവിനും വേറെയാണ്; കേരള ടൂറിസത്തിന്റെ തെയ്യം കലണ്ടർ സഹായിക്കും.</span></li>
+        <li><span><b>രാത്രി ഉറക്കമൊഴിയാൻ തയ്യാറാവുക.</b> പല തെയ്യങ്ങളും പുലർച്ചെയാണ് അരങ്ങിലെത്തുക.</span></li>
+        <li><span><b>വഴിമാറി നിൽക്കുക.</b> തെയ്യം നീങ്ങുന്ന വഴിയിലും മേലേരിയുടെ അടുത്തും നിൽക്കരുത്.</span></li>
+        <li><span><b>ഫ്ലാഷ് വേണ്ട.</b> ഫോട്ടോ എടുക്കുമ്പോൾ ഫ്ലാഷ് ഒഴിവാക്കുക, കോലക്കാരന്റെ മുഖത്തിനു തൊട്ടുമുന്നിൽ കയറി നിൽക്കരുത്.</span></li>
+        <li><span><b>മാന്യമായ വസ്ത്രം.</b> ചെരുപ്പ് പുറത്തിടുക; കാവിലെ ആചാരങ്ങൾ മുതിർന്നവരോട് ചോദിച്ചറിയുക.</span></li>
+        <li><span><b>അനുഗ്രഹം വാങ്ങാം.</b> തെയ്യം നൽകുന്ന മഞ്ഞക്കുറി പ്രസാദമായി സ്വീകരിക്കാം; ദക്ഷിണ നൽകുന്നത് പതിവാണ്.</span></li>
+      </ul>
+      <div class="cal"><a class="btn main" href="https://www.keralatourism.org/theyyamcalendar/" target="_blank" rel="noopener">തെയ്യം കലണ്ടർ കാണുക</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="font:900 24px/1.4 var(--disp);color:var(--yellow)">തെയ്യം · കാവിലെ ദൈവം</p>
+      <p>വിവരങ്ങൾ താഴെയുള്ള ഉറവിടങ്ങളിൽ നിന്ന് സമാഹരിച്ചത്. എണ്ണവും തീയതികളും ഉറവിടങ്ങൾക്കനുസരിച്ച് വ്യത്യാസപ്പെടാം.</p>
+    </div>
+    <div class="srcs">
+      <a href="https://www.keralatourism.org/artforms/theyyam-ritual/1" target="_blank" rel="noopener">Kerala Tourism: തെയ്യം</a>
+      <a href="https://keralatourism.org/bekal/theyyam-various-types.php" target="_blank" rel="noopener">Kerala Tourism: തെയ്യങ്ങൾ</a>
+      <a href="https://www.onmanorama.com/travel/kerala/2018/11/15/muchilottu-bhagavathy-fell-into-a-trap-but-turned-into-a-goddess.html" target="_blank" rel="noopener">Onmanorama: മുച്ചിലോട്ട് ഭഗവതി</a>
+      <a href="https://wikipedia.com/wiki/Theyyam" target="_blank" rel="noopener">Wikipedia: Theyyam</a>
+    </div>
+    <div class="end">
+      <span>ഒരു മാതൃകാ ലാൻഡിങ് പേജ് · ചിത്രം: vitaragetaways.com</span>
+      <span>രൂപകൽപ്പന: Xtract Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const steps = [
+    ["തോറ്റം", "ലളിതമായ വേഷത്തിൽ, ചെണ്ടയുടെ അകമ്പടിയോടെ ദേവതയുടെ കഥ പാടി ആവാഹിക്കുന്നു. ഭഗവതിമാർക്ക് തോറ്റം."],
+    ["വെള്ളാട്ടം", "പുരുഷദേവതകൾക്ക് തോറ്റത്തിന് സമാനമായ, കുറച്ചുകൂടി ഊർജസ്വലമായ ആദ്യരൂപം."],
+    ["മുഖത്തെഴുത്ത്", "അണിയറയിൽ മണിക്കൂറുകളെടുത്ത് ഓരോ തെയ്യത്തിനും നിശ്ചിതമായ രൂപങ്ങൾ മുഖത്ത് എഴുതുന്നു."],
+    ["മുടിയണിയൽ", "ഉടയാടയും ആഭരണങ്ങളും അണിഞ്ഞ ശേഷം ഭാരമേറിയ മുടി തലയിൽ ഉറപ്പിക്കുന്നു."],
+    ["കണ്ണാടിനോട്ടം", "കയ്യിലെ കണ്ണാടിയിൽ സ്വന്തം രൂപം നോക്കുന്നതോടെ കോലക്കാരൻ ദേവതയായി മാറുന്നു."],
+    ["ഉറഞ്ഞാട്ടവും അരുളപ്പാടും", "ചെണ്ടയുടെ താളത്തിൽ ഉറഞ്ഞാടി, ഭക്തരുടെ സങ്കടം കേട്ട് മഞ്ഞക്കുറി നൽകി അനുഗ്രഹിക്കുന്നു."]
+  ];
+  document.getElementById("steps").innerHTML = steps.map(([n, d], i) =>
+    `<li><span class="n">ഘട്ടം ${i + 1}</span><h3>${n}</h3><p>${d}</p></li>`).join("");
+
+  const kolams = [
+    ["ഭഗവതി", "മുച്ചിലോട്ട് ഭഗവതി", "ജ്ഞാനിയായ ഒരു കന്യക അപമാനിക്കപ്പെട്ട് അഗ്നിയിൽ പ്രവേശിച്ച് ദേവിയായി എന്നാണ് കഥ. വാണിയ സമുദായത്തിന്റെ കുലദേവത."],
+    ["വീരൻ", "കതിവനൂർ വീരൻ", "മന്ദപ്പൻ ചേകവർ എന്ന വീരയോദ്ധാവിന്റെ ഓർമ. യുദ്ധത്തിൽ വീണ വീരനെ തെയ്യമായി ആരാധിക്കുന്നു."],
+    ["വൈഷ്ണവം", "വിഷ്ണുമൂർത്തി", "വൈഷ്ണവ തെയ്യങ്ങളിൽ പ്രധാനി. ഒറ്റക്കോലമായി മേലേരിയിലേക്ക് ചാടുന്ന അഗ്നിക്കോലം."],
+    ["സാമൂഹികം", "പൊട്ടൻ തെയ്യം", "ശിവൻ ചണ്ഡാളവേഷത്തിൽ ശങ്കരാചാര്യരെ ചോദ്യം ചെയ്ത കഥ. ജാതിക്കെതിരായ ശക്തമായ ചോദ്യങ്ങൾ തോറ്റത്തിൽ."],
+    ["മൃത്യു", "ഗുളികൻ", "യമനുമായി ബന്ധപ്പെട്ട ദേവത. കവുങ്ങിൻപാളയും കുരുത്തോലയും കൊണ്ടുള്ള മുടി. ഗുളികൻ വെള്ളാട്ടം മുന്നോടി."],
+    ["ശാക്തേയം", "രക്തചാമുണ്ഡി", "ചാമുണ്ഡിയുടെ ഉഗ്രരൂപം; ചുവന്ന ചമയവും ഉയർന്ന മുടിയും."],
+    ["ജനകീയം", "മുത്തപ്പൻ", "പറശ്ശിനിക്കടവിൽ ദിവസവും കെട്ടിയാടുന്ന, ജാതിമതഭേദമില്ലാതെ എല്ലാവരെയും സ്വീകരിക്കുന്ന ദൈവം."],
+    ["അഗ്നി", "കണ്ടനാർ കേളൻ", "തീയിൽ നിന്ന് രക്ഷപ്പെട്ട കേളന്റെ കഥ; ആളുന്ന തീയ്ക്ക് നടുവിലൂടെ ആടുന്ന കോലം."]
+  ];
+  document.getElementById("kolams").innerHTML = kolams.map(([t, n, d]) =>
+    `<article class="k"><span class="t">${t}</span><h3>${n}</h3><p>${d}</p></article>`).join("");
+
+  const m = [["ജനു","on"],["ഫെബ്രു","on"],["മാർച്ച്","on"],["ഏപ്രിൽ","on"],["മെയ്","edge"],["ജൂൺ",""],["ജൂലൈ",""],["ആഗ","" ],["സെപ്റ്റം",""],["ഒക്ടോ","edge"],["നവം","on"],["ഡിസം","on"]];
+  document.getElementById("months").innerHTML = m.map(([n, c]) => `<div class="${c}"><i></i>${n}</div>`).join("");
+
+  const cv = document.getElementById("embers");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (cv && !still) {
+    const cx = cv.getContext("2d");
+    let W = 0, H = 0, parts = [];
+    const size = () => { const r = cv.getBoundingClientRect(); W = cv.width = r.width; H = cv.height = r.height; };
+    const spawn = (y) => ({ x: Math.random() * W, y: y ?? H + 10, r: Math.random() * 1.8 + .6, vy: Math.random() * .7 + .35, vx: (Math.random() - .5) * .3, life: Math.random() * .6 + .4 });
+    const ro = new ResizeObserver(size); ro.observe(cv); size();
+    for (let i = 0; i < 70; i++) parts.push(spawn(Math.random() * H));
+    const tick = () => {
+      cx.clearRect(0, 0, W, H);
+      for (const p of parts) {
+        p.y -= p.vy; p.x += p.vx + Math.sin(p.y / 40) * .2;
+        const a = Math.max(0, Math.min(1, p.y / H)) * p.life;
+        cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.283);
+        cx.fillStyle = `rgba(255,${150 + Math.round(p.r * 30)},60,${a.toFixed(2)})`; cx.fill();
+        if (p.y < -10) Object.assign(p, spawn());
+      }
+      requestAnimationFrame(tick);
+    };
+    tick();
+  }
+}
+</script>
+</body>
+</html>

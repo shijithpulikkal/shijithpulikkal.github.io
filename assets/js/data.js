@@ -84,6 +84,15 @@ window.CATEGORIES = [
   "count": 2
  },
  {
+  "id": "landing",
+  "title": "Landing Pages",
+  "kind": "landing",
+  "url": "dashboards.html?tool=landing",
+  "cover": "assets/covers/landing.webp",
+  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes of Kerala, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
+  "count": 7
+ },
+ {
   "id": "illustrations",
   "title": "Illustrations & Wallpaper",
   "kind": "album",
@@ -1716,6 +1725,83 @@ window.DASHBOARDS = [
   "cat": "Agency website",
   "img": "assets/dashboards/web-xtract-studio.webp",
   "url": "https://www.xtractstudio.com/",
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Nattika Beach",
+  "cat": "Travel & heritage",
+  "img": "assets/dashboards/landing-nattika-beach.webp",
+  "url": "landing/nattika-beach/",
+  "embed": "landing/nattika-beach/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Snakes of Kerala · കേരളത്തിലെ പാമ്പുകൾ",
+  "cat": "Nature · Malayalam",
+  "img": "assets/dashboards/landing-pambukal.webp",
+  "url": "landing/pambukal/",
+  "embed": "landing/pambukal/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Kathakali · കഥകളി",
+  "cat": "Art form · Malayalam",
+  "img": "assets/dashboards/landing-kathakali.webp",
+  "url": "landing/kathakali/",
+  "embed": "landing/kathakali/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Theyyam · തെയ്യം",
+  "cat": "Ritual art · Malayalam",
+  "img": "assets/dashboards/landing-theyyam.webp",
+  "url": "landing/theyyam/",
+  "embed": "landing/theyyam/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Mango Season · മാമ്പഴക്കാലം",
+  "cat": "Food & culture · Malayalam",
+  "img": "assets/dashboards/landing-mambazham.webp",
+  "url": "landing/mambazham/",
+  "embed": "landing/mambazham/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Jackfruit · ചക്ക",
+  "cat": "Food & culture · Malayalam",
+  "img": "assets/dashboards/landing-chakka.webp",
+  "url": "landing/chakka/",
+  "embed": "landing/chakka/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Xtract Studio Signature",
+  "cat": "Agency landing page",
+  "img": "assets/dashboards/landing-xtract-studio-premium.webp",
+  "url": "landing/xtract-studio-premium/",
+  "embed": "landing/xtract-studio-premium/",
+  "embedH": 860,
   "w": 1440,
   "h": 900
  }

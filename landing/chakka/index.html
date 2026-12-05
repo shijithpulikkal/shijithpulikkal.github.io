@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ചക്ക · കേരളത്തിന്റെ ഫലം</title>
+<meta name="description" content="കേരളത്തിന്റെ ഔദ്യോഗിക ഫലമായ ചക്കയെക്കുറിച്ച്: ഇനങ്ങൾ, പോഷകം, രുചികൾ, പ്ലാവിന്റെ കഥ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700&display=swap">
+<style>
+/* VOICE: unhurried, warm, a grandmother's courtyard in Vishu season; few hues, much air.
+   IDEA: a kasavu-bordered festival keepsake booklet for the chakka mahotsavam.
+   PICTURE: the jackfruit photograph in a temple-arch frame, framed by drawn plavila sprigs.
+   COLOUR and TYPE: deep plavila green ground, rind lime support, kasavu gold accent; Noto Serif Malayalam + Manjari.
+   LAYOUT: full-width green bands broken by one cream "leaf-plate" band; gold kasavu stripes mark each turn. */
+:root{
+  color-scheme:dark;
+  --forest:#0F2E1C; --deep:#143A24; --leaf:#2E6A3B; --rind:#A9C64C; --flesh:#EEDFA2;
+  --gold:#CDA645; --cream:#F5EBD9; --ink:#F3EEDC; --soft:rgba(243,238,220,.74); --faint:rgba(243,238,220,.5);
+  --line:rgba(205,166,69,.32); --plate-ink:#173823;
+  --disp:"Noto Serif Malayalam","Manjari",Georgia,serif; --body:"Manjari","Noto Sans Malayalam",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--forest);color:var(--ink);font:17px/1.85 var(--body);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;text-wrap:balance;line-height:1.3}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:21px;line-height:1.45}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,120px)}
+.kasavu{height:14px;background:
+  linear-gradient(var(--gold),var(--gold)) 0 2px/100% 2px no-repeat,
+  linear-gradient(var(--gold),var(--gold)) 0 10px/100% 2px no-repeat,
+  repeating-linear-gradient(90deg,var(--gold) 0 6px,transparent 6px 12px) 0 5px/100% 3px no-repeat}
+.lede{font-size:19px;color:var(--soft);max-width:36em}
+.head{display:grid;gap:14px;max-width:760px;margin-bottom:clamp(36px,5vw,64px)}
+.kick{font-size:15px;color:var(--gold);font-weight:700}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(15,46,28,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px/1 var(--disp);color:var(--flesh)}
+.logo svg{width:28px;height:28px}
+.links{display:flex;gap:6px 24px;overflow-x:auto;scrollbar-width:none;margin-left:auto;font-size:16px}
+.links a{flex:none;text-decoration:none;color:var(--soft);padding:6px 0}
+.links a:hover{color:var(--flesh)}
+@media(max-width:600px){.nav .wrap{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 80% 30%,#1E4A2E 0%,var(--forest) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,80px);align-items:center;padding-block:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.18;color:var(--cream);margin-block:18px 26px}
+.badge{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--flesh);border:1px solid var(--line);border-radius:999px;padding:6px 16px 4px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--rind);flex:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px 6px;border-radius:999px;font:700 16px/1 var(--body);text-decoration:none;transition:transform .25s,background .25s}
+.btn.main{background:var(--rind);color:var(--forest)}
+.btn.main:hover{transform:translateY(-2px)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--gold)}
+.frame{position:relative;justify-self:center;width:min(100%,480px)}
+.arch{position:relative;border-radius:240px 240px 26px 26px;overflow:hidden;aspect-ratio:4/5;background:var(--cream);
+  box-shadow:0 0 0 6px var(--forest),0 0 0 8px var(--gold),0 40px 80px -30px rgba(0,0,0,.6)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.frame .cap{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);background:var(--gold);color:var(--forest);font:700 15px/1 var(--body);padding:12px 22px 8px;border-radius:999px;white-space:nowrap}
+.sprig{position:absolute;pointer-events:none;color:var(--leaf)}
+.sprig.a{width:200px;left:-70px;top:-30px;transform:rotate(-24deg)}
+.sprig.b{width:170px;right:-56px;bottom:40px;transform:rotate(150deg);color:#3C7D47}
+.sway{transform-origin:10% 50%;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(4deg)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.frame{width:min(100%,360px);order:-1;margin-bottom:24px}}
+
+/* facts ledger */
+.facts{border-block:1px solid var(--line);background:var(--deep)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:34px 20px;display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:6px;justify-items:center;align-items:start;text-align:center}
+.fact+.fact{border-left:1px solid var(--line)}
+.fact b{font:700 clamp(30px,3.4vw,46px)/1.15 var(--disp);color:var(--flesh);white-space:nowrap}
+.fact i{font:600 clamp(16px,1.5vw,19px)/1.4 var(--disp);font-style:normal;white-space:nowrap;color:var(--gold)}
+.fact span{font-size:14.5px;line-height:1.7;color:var(--soft);max-width:24ch}
+.fact em{font-style:italic;font-family:Georgia,serif}
+@media(max-width:820px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-left:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:420px){.fact{padding:22px 12px}.fact b{font-size:28px}.fact i{font-size:15px}}
+
+/* varieties */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.kind{position:relative;border-radius:28px;padding:clamp(28px,4vw,44px);overflow:hidden;display:grid;gap:14px;align-content:start}
+.kind.v{background:linear-gradient(160deg,#E9C766,#D9A93C);color:#2B2410}
+.kind.k{background:linear-gradient(160deg,#EFE3B4,#DCC98A);color:#2B2410}
+.kind h3{font-size:clamp(30px,3.4vw,42px)}
+.kind .tagline{font-size:17px;font-weight:700;opacity:.8}
+.kind ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.kind li{display:flex;gap:12px;align-items:baseline}
+.kind li::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.55;flex:none;transform:translateY(-2px)}
+.bulb{position:absolute;right:-20px;bottom:-24px;width:150px;opacity:.22}
+.named{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px}
+.named span{border:1px solid var(--line);border-radius:999px;padding:8px 18px 4px;font-size:16px;color:var(--flesh)}
+.named span b{color:var(--gold)}
+.note{margin-top:16px;font-size:14px;color:var(--faint)}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}}
+
+/* stages: a true sequence */
+.stages{background:var(--deep)}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:46px;height:2px;background:linear-gradient(90deg,var(--rind),var(--gold))}
+.stage{display:grid;gap:12px;align-content:start;padding-right:24px;position:relative}
+.dot{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--forest);border:2px solid var(--line);position:relative;z-index:1}
+.dot svg{width:54px;height:54px}
+.stage h3{color:var(--cream);margin-top:6px}
+.stage .when{font-size:15px;color:var(--gold);font-weight:700}
+.stage p{color:var(--soft);font-size:16px}
+@media(max-width:900px){.track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}.track::before{display:none}}
+@media(max-width:480px){.track{grid-template-columns:minmax(0,1fr)}.stage{grid-template-columns:76px minmax(0,1fr);column-gap:18px;padding-right:0}.stage .dot{width:76px;height:76px;grid-row:span 4}.dot svg{width:44px;height:44px}.stage h3{margin-top:0}}
+
+/* nutrition: cream leaf-plate band */
+.plate{background:var(--cream);color:var(--plate-ink)}
+.plate .kick{color:#7A5A14}
+.plate .lede{color:#3D5A44}
+.nut{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
+.cal{border-radius:28px;background:var(--forest);color:var(--cream);padding:36px;display:grid;gap:10px}
+.cal b{font:700 clamp(64px,8vw,96px)/1 var(--disp);color:var(--flesh)}
+.cal small{font-size:15px;color:var(--soft)}
+.cal dl{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin:18px 0 0;font-size:16px;border-top:1px solid var(--line);padding-top:18px}
+.cal dt{color:var(--soft)}
+.cal dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars{display:grid;gap:22px}
+.row{display:grid;gap:6px}
+.row .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.row .top b{font-size:18px}
+.row .top span{font-size:15px;color:#3D5A44;white-space:nowrap;font-variant-numeric:tabular-nums}
+.meter{height:12px;border-radius:999px;background:#E4D8BE;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#2E6A3B,#8DB043);width:var(--w)}
+.src{margin-top:26px;font-size:14px;color:#55705B}
+.care{margin-top:26px;padding:18px 22px 14px;border-left:3px solid #CDA645;background:#EFE3C8;border-radius:0 14px 14px 0;font-size:16px}
+
+/* recipes */
+.dishes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.dish{border:1px solid var(--line);border-radius:22px;padding:26px 24px 22px;display:grid;gap:10px;align-content:start;background:rgba(20,58,36,.6);transition:border-color .3s,transform .3s}
+.dish:hover{border-color:var(--gold);transform:translateY(-3px)}
+.dish .from{font-size:14px;color:var(--rind);font-weight:700}
+.dish h3{color:var(--cream)}
+.dish p{font-size:16px;color:var(--soft)}
+@media(max-width:1000px){.dishes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.dishes{grid-template-columns:minmax(0,1fr)}}
+
+/* tree */
+.tree{background:linear-gradient(180deg,var(--deep),var(--forest))}
+.tree .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.uses{display:grid;gap:0;border-top:1px solid var(--line)}
+.use{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding-block:22px;border-bottom:1px solid var(--line)}
+.use svg{width:40px;height:40px;color:var(--rind);margin-top:4px}
+.use h3{font-size:19px;color:var(--cream)}
+.use p{font-size:16px;color:var(--soft)}
+.quote{font:500 clamp(24px,2.8vw,34px)/1.6 var(--disp);color:var(--flesh)}
+.quote small{display:block;margin-top:18px;font:400 16px/1.7 var(--body);color:var(--soft)}
+@media(max-width:820px){.tree .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+footer{background:#0B2416;padding-block:56px 40px;font-size:15px;color:var(--soft)}
+footer .wrap{display:grid;gap:28px}
+.srcs{display:flex;flex-wrap:wrap;gap:8px 22px}
+.srcs a{color:var(--flesh);text-underline-offset:4px}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:22px;font-size:14px;color:var(--faint)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C8F52"/><stop offset="1" stop-color="#1F5230"/></linearGradient>
+    <symbol id="leaf" viewBox="0 0 120 50">
+      <path d="M2 25C30 2 82 0 118 25 82 50 30 48 2 25Z" fill="url(#lf)"/>
+      <path d="M2 25C40 22 80 22 118 25" stroke="#CFE39A" stroke-opacity=".55" stroke-width="1.4" fill="none"/>
+      <path d="M30 24l14-9M50 24l16-11M72 24l14-8M40 26l14 9M62 26l14 10" stroke="#CFE39A" stroke-opacity=".25" stroke-width="1" fill="none"/>
+    </symbol>
+    <symbol id="sprig" viewBox="0 0 220 160">
+      <path d="M6 150C60 110 120 70 214 12" stroke="#5B4026" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <use href="#leaf" x="40" y="70" width="96" height="40" transform="rotate(-62 88 90)"/>
+      <use href="#leaf" x="60" y="100" width="96" height="40" transform="rotate(18 108 120)"/>
+      <use href="#leaf" x="104" y="34" width="90" height="38" transform="rotate(-70 149 53)"/>
+      <use href="#leaf" x="118" y="58" width="90" height="38" transform="rotate(12 163 77)"/>
+      <use href="#leaf" x="150" y="4" width="70" height="30" transform="rotate(-30 185 19)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="22" rx="12" ry="15" fill="#A9C64C"/><path d="M20 7V2" stroke="#5B4026" stroke-width="3" stroke-linecap="round"/><g fill="#7E9A2E"><circle cx="15" cy="16" r="1.4"/><circle cx="21" cy="14" r="1.4"/><circle cx="25" cy="20" r="1.4"/><circle cx="17" cy="23" r="1.4"/><circle cx="23" cy="27" r="1.4"/><circle cx="16" cy="30" r="1.4"/></g></svg>ചക്ക</a>
+    <nav class="links" aria-label="ഭാഗങ്ങൾ">
+      <a href="#inangal">ഇനങ്ങൾ</a>
+      <a href="#ghattangal">ഘട്ടങ്ങൾ</a>
+      <a href="#poshakam">പോഷകം</a>
+      <a href="#ruchikal">രുചികൾ</a>
+      <a href="#plavu">പ്ലാവ്</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge"><i></i>കേരളത്തിന്റെ ഔദ്യോഗിക ഫലം · 2018 മുതൽ</span>
+        <h1>പ്ലാവിന്റെ മധുരം, കേരളത്തിന്റെ അഭിമാനം</h1>
+        <p class="lede">മുറ്റത്തെ പ്ലാവിൽ നിന്ന് അടുക്കളയിലേക്കും, അവിടെ നിന്ന് ലോകത്തിന്റെ തീൻമേശയിലേക്കും വളർന്ന ഫലം. ഇടിച്ചക്കത്തോരൻ മുതൽ ചക്കപ്രഥമൻ വരെ, ഒരു ചക്കയിൽ ഒരു നാടിന്റെ മുഴുവൻ രുചിയുണ്ട്.</p>
+        <div class="cta">
+          <a class="btn main" href="#inangal">ചക്കയെ അറിയാം</a>
+          <a class="btn ghost" href="#ruchikal">നാടൻ രുചികൾ</a>
+        </div>
+      </div>
+      <div class="frame">
+        <svg class="sprig a" viewBox="0 0 220 160" aria-hidden="true"><g class="sway"><use href="#sprig"/></g></svg>
+        <div class="arch"><img src="assets/jackfruit.jpg" alt="പച്ച നിറത്തിലുള്ള ഇളം ചക്കയും മുറിച്ച ഒരു കഷണവും" width="500" height="500"></div>
+        <svg class="sprig b" viewBox="0 0 220 160" aria-hidden="true"><use href="#sprig"/></svg>
+        <span class="cap">ഇളം പച്ചച്ചക്ക</span>
+      </div>
+    </div>
+  </section>
+  <div class="kasavu" aria-hidden="true"></div>
+
+  <section class="facts" aria-label="ചക്ക ഒറ്റനോട്ടത്തിൽ">
+    <div class="wrap">
+      <div class="fact"><b>50 കിലോ</b><i>വരെ ഭാരം</i><span>മരത്തിൽ കായ്ക്കുന്ന ഏറ്റവും വലിയ ഫലം</span></div>
+      <div class="fact"><b>2018</b><i>സംസ്ഥാന ഫലം</i><span>21 മാർച്ച് 2018-ന് കേരളം ചക്കയെ സംസ്ഥാന ഫലമായി പ്രഖ്യാപിച്ചു</span></div>
+      <div class="fact"><b>ജന്മനാട്</b><i>പശ്ചിമഘട്ടം</i><span>ചക്കയുടെ ജന്മദേശമായി പൊതുവേ കരുതപ്പെടുന്നു</span></div>
+      <div class="fact"><b>മൊറേസി</b><i>കുടുംബം</i><span><em>Artocarpus heterophyllus</em> · ആഞ്ഞിലിയുടെ ബന്ധു</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="inangal" aria-labelledby="inangal-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">ഇനങ്ങൾ</span>
+        <h2 id="inangal-h">വരിക്കയോ കൂഴയോ? ഓരോ മലയാളിക്കും ഒരു പക്ഷമുണ്ട്</h2>
+        <p class="lede">കേരളത്തിലെ ചക്കകളെ ചുളയുടെ സ്വഭാവം അനുസരിച്ച് രണ്ടായി തിരിക്കുന്നു.</p>
+      </div>
+      <div class="pair">
+        <article class="kind v">
+          <span class="tagline">ഉറച്ച ചുള, തേൻമധുരം</span>
+          <h3>വരിക്ക</h3>
+          <ul>
+            <li>കടിക്കുമ്പോൾ മൊരിയുന്ന കട്ടിയുള്ള ചുളകൾ</li>
+            <li>പഴുത്തു കഴിഞ്ഞാലും രൂപം കളയില്ല, മുറിച്ചെടുക്കാൻ എളുപ്പം</li>
+            <li>ചക്കവരട്ടി, ഉപ്പേരി, ഹൽവ എന്നിവയ്ക്ക് ഏറ്റവും നല്ലത്</li>
+            <li>രുചിയും ഗുണവും കാരണം വിപണിയിൽ കൂടുതൽ വില</li>
+          </ul>
+          <svg class="bulb" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4C80 14 92 46 82 74 74 94 26 94 18 74 8 46 20 14 50 4Z" fill="currentColor"/></svg>
+        </article>
+        <article class="kind k">
+          <span class="tagline">മൃദുവായ ചുള, നിറയെ നീര്</span>
+          <h3>കൂഴ</h3>
+          <ul>
+            <li>പഴുത്താൽ അലിയുന്ന, നാരുള്ള മൃദുവായ ചുളകൾ</li>
+            <li>മണം കൂടുതൽ; ചുള കയ്യിൽ എടുക്കുമ്പോൾ ഒഴുകിപ്പോകും</li>
+            <li>ചക്കയട, പായസം, ജ്യൂസ് എന്നിവയ്ക്ക് യോജിച്ചത്</li>
+            <li>പച്ചയ്ക്ക് പുഴുക്കിനും കറികൾക്കും നന്ന്</li>
+          </ul>
+          <svg class="bulb" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6C76 18 90 44 80 70 72 92 28 92 20 70 10 44 24 18 50 6Z" fill="currentColor"/></svg>
+        </article>
+      </div>
+      <div class="named" aria-label="പേരുകേട്ട ഇനങ്ങൾ">
+        <span><b>മുട്ടം വരിക്ക</b> · കേരള കാർഷിക സർവകലാശാല</span>
+        <span>തേൻവരിക്ക</span>
+        <span>ചുവന്ന ചുളയൻ വരിക്ക</span>
+        <span>വെള്ള ചുളയൻ വരിക്ക</span>
+        <span>സിംഗപ്പൂർ വരിക്ക</span>
+        <span>രുദ്രാക്ഷി</span>
+        <span>താമരച്ചക്ക</span>
+      </div>
+      <p class="note">ഓരോ നാട്ടിലും ഓരോ പ്ലാവിനും സ്വന്തം പേരുകളുണ്ട്; മുകളിൽ ഉള്ളത് പരക്കെ അറിയപ്പെടുന്നവ മാത്രം.</p>
+    </div>
+  </section>
+
+  <div class="kasavu" aria-hidden="true"></div>
+  <section class="band stages" id="ghattangal" aria-labelledby="gh-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">ഒരു ചക്ക, നാല് അടുക്കളകൾ</span>
+        <h2 id="gh-h">പൂവിട്ടതു മുതൽ കുരു വരെ, ഒന്നും പാഴാവില്ല</h2>
+        <p class="lede">വളർച്ചയുടെ ഓരോ ഘട്ടത്തിലും ചക്ക വേറൊരു ഭക്ഷണമാണ്. പ്രധാന കാലം ഏകദേശം മാർച്ച് മുതൽ ജൂലൈ വരെ.</p>
+      </div>
+      <div class="track">
+        <div class="stage">
+          <div class="dot"><svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="34" rx="11" ry="16" fill="#8DB043"/><path d="M30 18v-8" stroke="#5B4026" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <span class="when">ഇളം പ്രായം</span>
+          <h3>ഇടിച്ചക്ക</h3>
+          <p>കുരു ഉറയ്ക്കും മുമ്പുള്ള ഇളം കായ. തൊലി ചെത്തി ഇടിച്ചരിഞ്ഞ് തോരനും തീയലും.</p>
+        </div>
+        <div class="stage">
+          <div class="dot"><svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="33" rx="16" ry="21" fill="#A9C64C"/><path d="M30 12V5" stroke="#5B4026" stroke-width="3" stroke-linecap="round"/><g fill="#6E8A28"><circle cx="24" cy="26" r="1.6"/><circle cx="33" cy="22" r="1.6"/><circle cx="37" cy="32" r="1.6"/><circle cx="26" cy="38" r="1.6"/><circle cx="34" cy="44" r="1.6"/></g></svg></div>
+          <span class="when">മൂത്ത പച്ചച്ചക്ക</span>
+          <h3>പച്ചച്ചക്ക</h3>
+          <p>മൂത്തുറച്ച ചുളകൾ പുഴുക്കിനും എരിശ്ശേരിക്കും, വറുത്ത് ഉപ്പേരിക്കും.</p>
+        </div>
+        <div class="stage">
+          <div class="dot"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 8C46 14 52 32 46 46 41 56 19 56 14 46 8 32 14 14 30 8Z" fill="#E9C766"/><path d="M30 14C38 20 40 34 36 44" stroke="#B88A22" stroke-width="2" fill="none"/></svg></div>
+          <span class="when">പഴുത്തത്</span>
+          <h3>ചക്കപ്പഴം</h3>
+          <p>മണം കൊണ്ട് വീടറിയുന്ന കാലം. ചുളയായും, വരട്ടിയും, അടയായും, പ്രഥമനായും.</p>
+        </div>
+        <div class="stage">
+          <div class="dot"><svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="24" cy="32" rx="9" ry="13" fill="#C79A6A" transform="rotate(-18 24 32)"/><ellipse cx="38" cy="30" rx="9" ry="13" fill="#B5865A" transform="rotate(16 38 30)"/></svg></div>
+          <span class="when">ബാക്കിയാവുന്നത്</span>
+          <h3>ചക്കക്കുരു</h3>
+          <p>ചുട്ടും പുഴുങ്ങിയും മെഴുക്കുപുരട്ടിയായും. ഉണക്കി സൂക്ഷിച്ചാൽ മഴക്കാലത്തും കറിക്ക് കൂട്ട്.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="kasavu" aria-hidden="true"></div>
+
+  <section class="band plate" id="poshakam" aria-labelledby="po-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">പോഷകം</span>
+        <h2 id="po-h">ഒരു പിടി ചുളയിൽ ഊർജവും വിറ്റാമിനുകളും</h2>
+        <p class="lede">100 ഗ്രാം പഴുത്ത ചക്കച്ചുളയിലെ ഏകദേശ പോഷകമൂല്യം. വരകൾ ഒരു മുതിർന്നയാളുടെ ദൈനംദിന ആവശ്യത്തിന്റെ എത്ര ശതമാനം എന്ന് കാണിക്കുന്നു.</p>
+      </div>
+      <div class="nut">
+        <div class="cal">
+          <small>100 ഗ്രാം ചുളയിൽ</small>
+          <b>95</b>
+          <span>കിലോ കലോറി ഊർജം</span>
+          <dl>
+            <dt>അന്നജം</dt><dd>23 ഗ്രാം</dd>
+            <dt>അതിൽ പഞ്ചസാര</dt><dd>19 ഗ്രാം</dd>
+            <dt>മാംസ്യം</dt><dd>1.7 ഗ്രാം</dd>
+            <dt>കൊഴുപ്പ്</dt><dd>0.6 ഗ്രാം</dd>
+          </dl>
+        </div>
+        <div>
+          <div class="bars" id="bars"></div>
+          <div class="care">പഴുത്ത ചക്കയിൽ പഞ്ചസാര കൂടുതലുണ്ട്. പ്രമേഹമുള്ളവർ അളവ് ഡോക്ടറുമായി ആലോചിച്ച് തീരുമാനിക്കുക.</div>
+          <p class="src">ഉറവിടം: USDA FoodData Central, “Jackfruit, raw”. ഇനവും പാകവും അനുസരിച്ച് മൂല്യങ്ങൾ മാറാം.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="kasavu" aria-hidden="true"></div>
+
+  <section class="band" id="ruchikal" aria-labelledby="ru-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">നാടൻ രുചികൾ</span>
+        <h2 id="ru-h">ചക്കക്കാലത്തെ കേരളത്തിന്റെ അടുക്കള</h2>
+        <p class="lede">ഓരോ വീട്ടിലും ഓരോ കൈപ്പുണ്യം. എങ്കിലും ഈ എട്ടെണ്ണം ഇല്ലാതെ ഒരു ചക്കക്കാലവും കടന്നുപോകില്ല.</p>
+      </div>
+      <div class="dishes" id="dishes"></div>
+    </div>
+  </section>
+
+  <div class="kasavu" aria-hidden="true"></div>
+  <section class="band tree" id="plavu" aria-labelledby="pl-h">
+    <div class="wrap">
+      <div>
+        <span class="kick">പ്ലാവ്</span>
+        <h2 id="pl-h" style="margin-block:14px 26px">ഫലം മാത്രമല്ല, ഒരു മരം മുഴുവൻ വീടിന്റെ ഭാഗം</h2>
+        <p class="quote">പ്ലാവില കുമ്പിളാക്കി കഞ്ഞി കോരിക്കുടിച്ച ബാല്യം ഇല്ലാത്ത മലയാളി കുറവാണ്.
+          <small>ചക്കയിൽ നിന്നുള്ള മൂല്യവർധിത ഉൽപ്പന്നങ്ങൾ ഇന്ന് കേരളത്തിൽ വലിയൊരു വ്യവസായമാണ്: ചിപ്സ്, ചക്കപ്പൊടി, ജാം, ഹൽവ, ഉണക്കിയ ചുള, ഫ്രോസൺ ചക്ക.</small>
+        </p>
+      </div>
+      <div class="uses">
+        <div class="use">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 30C12 14 26 8 34 8 32 22 22 32 8 30Z"/><path d="M8 30L24 16"/></svg>
+          <div><h3>പ്ലാവില</h3><p>കഞ്ഞി കുടിക്കാൻ കുമ്പിൾ, ആടിനും പശുവിനും തീറ്റ, ഇലയട പൊതിയാനും.</p></div>
+        </div>
+        <div class="use">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="10" width="28" height="20" rx="2"/><path d="M6 16h28M6 24h28M14 10v20M26 10v20"/></svg>
+          <div><h3>പ്ലാവിൻ തടി</h3><p>ചിതൽ എളുപ്പം തിന്നാത്ത മഞ്ഞ നിറമുള്ള കാതൽ. വാതിലും കട്ടിലും പത്തായവും പണിയാൻ പ്രിയം.</p></div>
+        </div>
+        <div class="use">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 34V18"/><circle cx="20" cy="12" r="7"/><path d="M12 34h16"/></svg>
+          <div><h3>തണലും തലമുറയും</h3><p>ഒരിക്കൽ നട്ടാൽ പതിറ്റാണ്ടുകൾ കായ്ക്കുന്ന മരം. തായ്ത്തടിയിലും വലിയ കൊമ്പുകളിലുമാണ് ചക്ക വിരിയുന്നത്.</p></div>
+        </div>
+        <div class="use">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 14h20l-2 18H12z"/><path d="M15 14c0-4 2-7 5-7s5 3 5 7"/></svg>
+          <div><h3>കേരള ചക്ക ബ്രാൻഡ്</h3><p>സംസ്ഥാന ഫല പ്രഖ്യാപനത്തോടൊപ്പം ചക്കയെ ഒരു ബ്രാൻഡായി ദേശീയ, അന്തർദേശീയ വിപണിയിലെത്തിക്കാനും ലക്ഷ്യമിട്ടു.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="kasavu" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="font:700 22px/1.4 var(--disp);color:var(--flesh)">ചക്ക · കേരളത്തിന്റെ ഫലം</p>
+      <p>വിവരങ്ങൾ താഴെയുള്ള ഉറവിടങ്ങളിൽ നിന്ന് സമാഹരിച്ചത്.</p>
+    </div>
+    <div class="srcs">
+      <a href="https://www.onmanorama.com/news/kerala/2018/03/21/jackfruit-kerala-official-fruit.html" target="_blank" rel="noopener">Onmanorama: സംസ്ഥാന ഫലം</a>
+      <a href="https://www.celkau.in/Crops/fruits/jackfruit/varieties.php" target="_blank" rel="noopener">കേരള കാർഷിക സർവകലാശാല: ഇനങ്ങൾ</a>
+      <a href="https://www.keralatourism.org/shopping-options/jackfruit-in-kerala-a-culinary-symbol-and-cultural-mainstay/36/" target="_blank" rel="noopener">Kerala Tourism</a>
+      <a href="https://www.britannica.com/plant/jackfruit" target="_blank" rel="noopener">Britannica</a>
+      <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA FoodData Central</a>
+    </div>
+    <div class="end">
+      <span>ഒരു മാതൃകാ ലാൻഡിങ് പേജ്</span>
+      <span>രൂപകൽപ്പന: Xtract Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const nut = [
+    ["വിറ്റാമിൻ B6", "0.33 മി.ഗ്രാം", 19],
+    ["വിറ്റാമിൻ C", "13.7 മി.ഗ്രാം", 15],
+    ["പൊട്ടാസ്യം", "448 മി.ഗ്രാം", 10],
+    ["അന്നജം", "23 ഗ്രാം", 8],
+    ["മഗ്നീഷ്യം", "29 മി.ഗ്രാം", 7],
+    ["നാരുകൾ", "1.5 ഗ്രാം", 5],
+    ["മാംസ്യം", "1.7 ഗ്രാം", 3]
+  ];
+  document.getElementById("bars").innerHTML = nut.map(([n, v, p]) =>
+    `<div class="row"><div class="top"><b>${n}</b><span>${v} · ${p}%</span></div><div class="meter" role="img" aria-label="${n}: ദൈനംദിന ആവശ്യത്തിന്റെ ${p}%"><i style="--w:${p * 4}%"></i></div></div>`
+  ).join("");
+
+  const dishes = [
+    ["പച്ചച്ചക്ക", "ചക്കപ്പുഴുക്ക്", "വേവിച്ച ചുളയിൽ തേങ്ങയും പച്ചമുളകും ജീരകവും അരച്ചു ചേർത്ത്, മുകളിൽ വെളിച്ചെണ്ണ. കൂടെ കാന്താരിച്ചമ്മന്തി."],
+    ["പച്ചച്ചക്ക", "ചക്ക ഉപ്പേരി", "നേർത്തരിഞ്ഞ് വെളിച്ചെണ്ണയിൽ വറുത്ത് ഉപ്പുവെള്ളം തളിച്ച മൊരിഞ്ഞ ചിപ്സ്. ഓണസദ്യയിലും സ്ഥാനം."],
+    ["ഇടിച്ചക്ക", "ഇടിച്ചക്കത്തോരൻ", "ഇളം ചക്ക ചെറുതായി ഇടിച്ചരിഞ്ഞ് തേങ്ങ ചിരകിയിട്ട് ഉലർത്തിയെടുക്കുന്ന തോരൻ."],
+    ["പച്ചച്ചക്ക", "ചക്ക എരിശ്ശേരി", "ചക്കയും ചക്കക്കുരുവും ചേർത്ത്, വറുത്ത തേങ്ങ മുകളിലിട്ട കുറുകിയ കറി."],
+    ["പഴുത്തത്", "ചക്കവരട്ടി", "വരിക്കച്ചുള ശർക്കരയും നെയ്യും ചേർത്ത് മണിക്കൂറുകൾ ഇളക്കി വരട്ടിയെടുക്കുന്നത്. മാസങ്ങൾ കേടാവില്ല."],
+    ["പഴുത്തത്", "ചക്കയട", "ചക്കവരട്ടിയും അരിമാവും തേങ്ങയും വാഴയിലയിലോ വയണയിലയിലോ പൊതിഞ്ഞ് ആവിയിൽ."],
+    ["പഴുത്തത്", "ചക്കപ്രഥമൻ", "ചക്കവരട്ടി, ശർക്കര, തേങ്ങാപ്പാൽ, നെയ്യിൽ വറുത്ത തേങ്ങാക്കൊത്ത്. സദ്യയുടെ മധുരമായ സമാപനം."],
+    ["ചക്കക്കുരു", "കുരു മെഴുക്കുപുരട്ടി", "തൊലി കളഞ്ഞ കുരു വേവിച്ച് മുളകും ഉള്ളിയും ചേർത്ത് എണ്ണയിൽ മൊരിച്ചെടുക്കുന്നത്."]
+  ];
+  document.getElementById("dishes").innerHTML = dishes.map(([f, n, d]) =>
+    `<article class="dish"><span class="from">${f}</span><h3>${n}</h3><p>${d}</p></article>`
+  ).join("");
+}
+</script>
+</body>
+</html>

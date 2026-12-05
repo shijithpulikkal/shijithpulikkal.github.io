@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>മാമ്പഴക്കാലം</title>
+<meta name="description" content="ഫലങ്ങളുടെ രാജാവായ മാമ്പഴത്തെക്കുറിച്ച്: കേരളത്തിലെ ഇനങ്ങൾ, കാലം, പോഷകം, നാടൻ രുചികൾ, മാവിന്റെ കഥ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700&display=swap">
+<style>
+/* VOICE: slow summer afternoon under the mango tree, wind in the leaves; calm and generous.
+   IDEA: a Vishu-season keepsake strung with a maavila thoranam (mango-leaf festoon) across every doorway.
+   PICTURE: a drawn mango branch heavy with two ripening mangoes and a flower panicle, swaying gently.
+   COLOUR and TYPE: soft sage-ivory ground, deep mango-leaf green, ripe mango gold, a blush of red; night is the same grove after dark. Noto Serif Malayalam + Manjari.
+   LAYOUT: light bands with one deep green band and one golden band; thoranam garlands mark each turn. */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#F3F2E6,#0E1F15);
+  --bg2:light-dark(#E8EAD6,#132A1C);
+  --ink:light-dark(#173622,#EEF0DF);
+  --soft:light-dark(#46604D,#B9C6AE);
+  --faint:light-dark(#6D8170,#8A9C88);
+  --leaf:light-dark(#1F5A33,#2E7344);
+  --deep:light-dark(#123321,#091710);
+  --gold:light-dark(#E9A21C,#F2B53A);
+  --gold-ink:light-dark(#8A5A00,#F2C25A);
+  --blush:light-dark(#D9572B,#EF7A4C);
+  --line:light-dark(rgba(23,54,34,.14),rgba(238,240,223,.12));
+  --card:light-dark(#FBFAF1,#15301F);
+  --disp:"Noto Serif Malayalam","Manjari",Georgia,serif; --body:"Manjari","Noto Sans Malayalam",system-ui,sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 var(--body);overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;text-wrap:balance;line-height:1.3}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:21px;line-height:1.45}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,120px)}
+.head{display:grid;gap:14px;max-width:760px;margin-bottom:clamp(36px,5vw,64px)}
+.kick{font-size:15px;color:var(--gold-ink);font-weight:700}
+.lede{font-size:19px;color:var(--soft);max-width:36em}
+.thoranam{display:block;width:100%;height:64px;overflow:visible;color:var(--leaf)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px/1 var(--disp);color:var(--leaf)}
+.logo svg{width:28px;height:28px}
+.links{display:flex;gap:6px 24px;overflow-x:auto;scrollbar-width:none;margin-left:auto;font-size:16px}
+.links a{flex:none;text-decoration:none;color:var(--soft);padding:6px 0}
+.links a:hover{color:var(--leaf)}
+@media(max-width:640px){.nav .wrap{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 90% at 78% 35%,light-dark(#FFF6D6,#1B3A25) 0%,var(--bg) 62%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(40px,6vw,88px)}
+.badge{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--gold-ink);border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:999px;padding:6px 16px 4px;background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+.hero h1{font-size:clamp(40px,5.8vw,72px);line-height:1.2;color:var(--leaf);margin-block:18px 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px 6px;border-radius:999px;font:700 16px/1 var(--body);text-decoration:none;transition:transform .25s,border-color .25s}
+.btn.main{background:var(--leaf);color:#F7F5E6}
+.btn.main:hover{transform:translateY(-2px)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--gold)}
+.branch{width:100%;max-width:560px;justify-self:center;aspect-ratio:1;overflow:visible}
+.swing{transform-origin:62% 4%;animation:swing 8s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-1.6deg)}to{transform:rotate(1.8deg)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.branch{max-width:340px;order:-1;margin-bottom:-12px}}
+
+/* facts */
+.facts{background:var(--deep);color:#EEF0DF}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:34px 20px;display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:6px;justify-items:center;align-items:start;text-align:center}
+.fact+.fact{border-left:1px solid rgba(238,240,223,.14)}
+.fact b{font:700 clamp(30px,3.4vw,46px)/1.15 var(--disp);color:#F2C25A;white-space:nowrap}
+.fact i{font:600 clamp(16px,1.5vw,19px)/1.4 var(--disp);font-style:normal;white-space:nowrap;color:#EEF0DF}
+.fact span{font-size:14.5px;line-height:1.7;color:rgba(238,240,223,.74);max-width:24ch}
+.fact em{font-style:italic;font-family:Georgia,serif}
+@media(max-width:820px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-left:0}.fact:nth-child(-n+2){border-bottom:1px solid rgba(238,240,223,.14)}}
+@media(max-width:420px){.fact{padding:22px 12px}.fact b{font-size:28px}.fact i{font-size:15px}}
+
+/* varieties */
+.vars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.var{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 24px 22px;display:grid;gap:10px;align-content:start;overflow:hidden;transition:transform .3s,border-color .3s}
+.var:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--gold) 60%,transparent)}
+.var svg{width:58px;height:58px}
+.var .where{font-size:14px;color:var(--gold-ink);font-weight:700}
+.var p{font-size:16px;color:var(--soft)}
+.var.gi{grid-column:span 2;grid-template-columns:auto minmax(0,1fr);column-gap:24px;background:linear-gradient(135deg,light-dark(#FFF3CF,#2A3A1E),var(--card))}
+.var.gi > *:not(svg){grid-column:2}
+.var.gi svg{grid-row:span 4;width:96px;height:96px}
+.gi-tag{justify-self:start;font-size:13px;font-weight:700;color:#FFF;background:var(--blush);border-radius:999px;padding:5px 12px 2px}
+.more{margin-top:36px;display:grid;gap:12px}
+.more p{font-size:15px;color:var(--faint)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:7px 16px 3px;font-size:15.5px;background:var(--card)}
+@media(max-width:960px){.vars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vars{grid-template-columns:minmax(0,1fr)}.var.gi{grid-column:auto;grid-template-columns:minmax(0,1fr)}.var.gi > *:not(svg){grid-column:auto}.var.gi svg{grid-row:auto;width:64px;height:64px}}
+
+/* stages */
+.stages{background:var(--bg2)}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.track::before{content:"";position:absolute;left:46px;right:46px;top:46px;height:2px;background:linear-gradient(90deg,#6FA040,var(--gold),var(--blush))}
+.stage{display:grid;gap:10px;align-content:start;padding-right:24px}
+.dot{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);position:relative;z-index:1}
+.dot svg{width:56px;height:56px}
+.stage .when{font-size:15px;color:var(--gold-ink);font-weight:700;margin-top:6px}
+.stage p{color:var(--soft);font-size:16px}
+@media(max-width:900px){.track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}.track::before{display:none}}
+@media(max-width:480px){.track{grid-template-columns:minmax(0,1fr)}.stage{grid-template-columns:76px minmax(0,1fr);column-gap:18px;padding-right:0}.stage .dot{width:76px;height:76px;grid-row:span 4}.dot svg{width:46px;height:46px}.stage .when{margin-top:0}}
+
+/* season */
+.season-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,80px);align-items:start}
+.cal{display:grid;gap:10px}
+.mrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.mrow i{height:34px;border-radius:8px;background:var(--line)}
+.mrow i.f{background:light-dark(#F4E7B0,#5A5524)}
+.mrow i.fr{background:linear-gradient(180deg,var(--gold),var(--blush))}
+.mrow i.early{background:repeating-linear-gradient(135deg,var(--gold) 0 5px,color-mix(in srgb,var(--gold) 40%,transparent) 5px 10px)}
+.mnames{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;font-size:13px;color:var(--faint);text-align:center}
+.rowlab{font-size:14px;font-weight:700;color:var(--soft);margin-top:8px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--soft);margin-top:12px}
+.key span{display:flex;align-items:center;gap:8px}
+.key i{width:18px;height:12px;border-radius:4px;display:inline-block}
+.proverb{background:var(--deep);color:#EEF0DF;border-radius:28px;padding:34px 32px;display:grid;gap:14px}
+.proverb q{font:500 clamp(22px,2.4vw,28px)/1.6 var(--disp);color:#F2C25A;quotes:"“" "”"}
+.proverb p{font-size:16px;color:rgba(238,240,223,.78)}
+@media(max-width:860px){.season-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.mnames{font-size:11px}}
+
+/* nutrition: golden band */
+.plate{background:light-dark(linear-gradient(170deg,#FCE6A6,#F6CF6A),linear-gradient(170deg,#3A2D0C,#231B08));color:light-dark(#2D2306,#FBEFC8)}
+.plate .kick{color:light-dark(#7A4B00,#F2C25A)}
+.plate .lede{color:light-dark(#5A4710,#E9D9A6)}
+.nut{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
+.kcal{border-radius:28px;background:var(--deep);color:#EEF0DF;padding:36px;display:grid;gap:8px}
+.kcal b{font:700 clamp(64px,8vw,96px)/1 var(--disp);color:#F2C25A}
+.kcal small{font-size:15px;color:rgba(238,240,223,.72)}
+.kcal dl{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin:18px 0 0;font-size:16px;border-top:1px solid rgba(238,240,223,.16);padding-top:18px}
+.kcal dt{color:rgba(238,240,223,.72)}
+.kcal dd{margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:20px}
+.row{display:grid;gap:6px}
+.row .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.row .top b{font-size:18px}
+.row .top span{font-size:15px;opacity:.8;white-space:nowrap;font-variant-numeric:tabular-nums}
+.meter{height:12px;border-radius:999px;background:light-dark(rgba(45,35,6,.12),rgba(251,239,200,.12));overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#2E7344,#8DB043);width:var(--w)}
+.src{margin-top:24px;font-size:14px;opacity:.75}
+
+/* kitchen */
+.dishes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 22px 20px;display:grid;gap:8px;align-content:start}
+.dish .from{font-size:14px;font-weight:700;color:var(--leaf);display:flex;align-items:center;gap:8px}
+.dish .from i{width:10px;height:10px;border-radius:50%;flex:none}
+.dish p{font-size:15.5px;color:var(--soft)}
+@media(max-width:1000px){.dishes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.dishes{grid-template-columns:minmax(0,1fr)}}
+
+/* tree */
+.tree{background:var(--deep);color:#EEF0DF}
+.tree .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.tree h2{color:#F7F5E6}
+.tree .kick{color:#F2C25A}
+.tree .lede{color:rgba(238,240,223,.78)}
+.uses{display:grid;border-top:1px solid rgba(242,194,90,.3)}
+.use{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding-block:22px;border-bottom:1px solid rgba(238,240,223,.12)}
+.use svg{width:40px;height:40px;color:#B8D77A;margin-top:4px}
+.use h3{font-size:19px;color:#F7F5E6}
+.use p{font-size:16px;color:rgba(238,240,223,.74)}
+@media(max-width:820px){.tree .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--bg2);padding-block:56px 40px;font-size:15px;color:var(--soft)}
+footer .wrap{display:grid;gap:26px}
+.srcs{display:flex;flex-wrap:wrap;gap:8px 22px}
+.srcs a{color:var(--leaf);text-underline-offset:4px}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:22px;font-size:14px;color:var(--faint)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F9150"/><stop offset="1" stop-color="#1E5430"/></linearGradient>
+    <linearGradient id="young" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C98A5A"/><stop offset="1" stop-color="#8E4E2E"/></linearGradient>
+    <radialGradient id="ripe" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#FFE07A"/><stop offset=".5" stop-color="#F3B22A"/><stop offset=".85" stop-color="#E7742E"/><stop offset="1" stop-color="#C9461F"/></radialGradient>
+    <radialGradient id="turning" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#D9E58A"/><stop offset=".55" stop-color="#9CBF45"/><stop offset=".9" stop-color="#E7A43A"/><stop offset="1" stop-color="#D96A2C"/></radialGradient>
+    <symbol id="leaf" viewBox="0 0 160 40"><path d="M2 20C40 2 110 0 158 20 110 40 40 38 2 20Z" fill="url(#lf)"/><path d="M2 20C55 18 110 18 158 20" stroke="#D8EAA8" stroke-opacity=".5" stroke-width="1.3" fill="none"/></symbol>
+    <symbol id="mango" viewBox="0 0 100 130"><path d="M52 4C82 8 98 40 94 74 90 106 66 128 42 124 14 120 2 92 8 66 14 40 22 2 52 4Z"/><path d="M30 26C24 44 22 64 26 84" stroke="#fff" stroke-opacity=".35" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M21 9c9 1 14 10 13 19-1 8-8 12-15 11C11 38 7 30 9 22c2-7 5-14 12-13z" fill="url(#ripe)"/><path d="M21 9c2-4 6-6 10-6-2 4-5 6-10 6z" fill="#2E7344"/></svg>മാമ്പഴം</a>
+    <nav class="links" aria-label="ഭാഗങ്ങൾ">
+      <a href="#inangal">ഇനങ്ങൾ</a>
+      <a href="#ghattangal">ഘട്ടങ്ങൾ</a>
+      <a href="#kaalam">കാലം</a>
+      <a href="#poshakam">പോഷകം</a>
+      <a href="#ruchikal">രുചികൾ</a>
+      <a href="#maavu">മാവ്</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge"><i></i>ഫലങ്ങളുടെ രാജാവ് · ഇന്ത്യയുടെ ദേശീയ ഫലം</span>
+        <h1>മാവിൻ ചോട്ടിലെ മധുരക്കാലം</h1>
+        <p class="lede">വേനലവധിയിൽ കാറ്റത്ത് വീഴുന്ന മാങ്ങ പെറുക്കാൻ ഓടിയ ബാല്യം, ഭരണിയിൽ ഉപ്പിലിട്ട കണ്ണിമാങ്ങ, വിഷുക്കണിയിലെ പൊന്നിൻനിറമുള്ള മാമ്പഴം. ഓരോ മലയാളിയുടെയും ഓർമയിൽ ഒരു മാവുണ്ട്.</p>
+        <div class="cta">
+          <a class="btn main" href="#inangal">നാടൻ ഇനങ്ങൾ</a>
+          <a class="btn ghost" href="#ruchikal">മാങ്ങാരുചികൾ</a>
+        </div>
+      </div>
+      <svg class="branch" viewBox="0 0 520 520" role="img" aria-label="രണ്ട് മാങ്ങകളും മാമ്പൂവും ഇലകളുമുള്ള മാവിൻകൊമ്പ്">
+        <circle cx="300" cy="300" r="210" fill="var(--gold)" opacity=".1"/>
+        <circle cx="300" cy="300" r="150" fill="var(--gold)" opacity=".08"/>
+        <g class="swing">
+          <path d="M520 20C430 40 360 70 300 120 250 160 210 200 170 230" stroke="#5B4026" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M330 100C330 150 320 190 300 230" stroke="#5B4026" stroke-width="4" fill="none"/>
+          <path d="M250 165C230 210 228 250 236 300" stroke="#5B4026" stroke-width="4" fill="none"/>
+          <!-- flower panicle -->
+          <g transform="translate(150 230)">
+            <path d="M20 0C10 40 0 80 -10 130" stroke="#8A6A3A" stroke-width="2.5" fill="none"/>
+            <g fill="#F4E7B0"><circle cx="18" cy="14" r="5"/><circle cx="8" cy="30" r="6"/><circle cx="24" cy="38" r="4.5"/><circle cx="2" cy="52" r="6"/><circle cx="18" cy="60" r="5"/><circle cx="-4" cy="74" r="5.5"/><circle cx="12" cy="82" r="4.5"/><circle cx="-8" cy="96" r="5"/><circle cx="4" cy="104" r="4"/><circle cx="-10" cy="118" r="4"/></g>
+            <g fill="#E58A5A" opacity=".8"><circle cx="10" cy="22" r="2.4"/><circle cx="20" cy="48" r="2.4"/><circle cx="2" cy="66" r="2.4"/><circle cx="-2" cy="88" r="2.4"/></g>
+          </g>
+          <!-- leaves -->
+          <use href="#leaf" x="350" y="20" width="150" height="38" transform="rotate(-18 425 39)"/>
+          <use href="#leaf" x="360" y="70" width="140" height="36" transform="rotate(22 430 88)"/>
+          <use href="#leaf" x="250" y="60" width="150" height="38" transform="rotate(-48 325 79)"/>
+          <use href="#leaf" x="190" y="110" width="150" height="38" transform="rotate(-150 265 129)"/>
+          <use href="#leaf" x="250" y="130" width="140" height="36" transform="rotate(70 320 148)"/>
+          <use href="#leaf" x="120" y="180" width="140" height="36" transform="rotate(-168 190 198)"/>
+          <use href="#leaf" x="160" y="200" width="130" height="34" transform="rotate(110 225 217)"/>
+          <use href="#leaf" x="380" y="110" width="120" height="30" transform="rotate(58 440 125)" opacity=".9"/>
+          <!-- mangoes -->
+          <use href="#mango" x="242" y="222" width="120" height="156" fill="url(#ripe)" transform="rotate(-12 302 300)"/>
+          <use href="#mango" x="186" y="292" width="96" height="125" fill="url(#turning)" transform="rotate(14 234 354)"/>
+          <use href="#leaf" x="430" y="40" width="90" height="24" transform="rotate(-80 475 52)" opacity=".85"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="മാമ്പഴം ഒറ്റനോട്ടത്തിൽ">
+    <div class="wrap">
+      <div class="fact"><b>~40%</b><i>ലോക ഉൽപാദനം</i><span>ലോകത്തെ മാങ്ങയുടെ അഞ്ചിൽ രണ്ടും വിളയുന്നത് ഇന്ത്യയിൽ</span></div>
+      <div class="fact"><b>3</b><i>ദേശീയ ഫലം</i><span>ഇന്ത്യ, പാകിസ്താൻ, ഫിലിപ്പീൻസ് എന്നീ മൂന്ന് രാജ്യങ്ങളുടെ</span></div>
+      <div class="fact"><b>2021</b><i>ഭൗമസൂചിക</i><span>കുറ്റ്യാട്ടൂർ മാങ്ങ, ഭൗമസൂചിക കിട്ടിയ കേരളത്തിലെ ആദ്യ മാങ്ങ</span></div>
+      <div class="fact"><b><em>M. indica</em></b><i>ശാസ്ത്രനാമം</i><span><em>Mangifera indica</em> · അനാകാർഡിയേസി കുടുംബം, കശുമാവിന്റെ ബന്ധു</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="inangal" aria-labelledby="in-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">കേരളത്തിന്റെ ഇനങ്ങൾ</span>
+        <h2 id="in-h">ഓരോ നാട്ടിലും ഓരോ മാവിനും ഓരോ പേര്</h2>
+        <p class="lede">വിപണിയിലെ പേരുകേട്ട ഇനങ്ങൾക്കപ്പുറം, കേരളത്തിന്റെ തൊടികളിൽ നൂറുകണക്കിന് നാടൻ മാവുകളുണ്ട്.</p>
+      </div>
+      <div class="vars" id="vars"></div>
+      <div class="more">
+        <p>തൊടികളിൽ ഇപ്പോഴും കാണുന്ന ചില നാടൻ ഇനങ്ങൾ</p>
+        <div class="chips"><span>കർപ്പൂരം</span><span>കപ്പ</span><span>കസ്തൂരി</span><span>ചെറിയ കിളിച്ചുണ്ടൻ</span><span>വലിയ മുതലമൂപ്പൻ</span><span>പഞ്ചാര വരിക്ക</span><span>കൽക്കണ്ട വെള്ളരി</span></div>
+        <p style="margin-top:10px">ഇന്ത്യയിലെ പ്രശസ്തർ</p>
+        <div class="chips"><span>അൽഫോൺസോ</span><span>ബംഗനപ്പള്ളി</span><span>നീലം</span><span>മൽഗോവ</span><span>സിന്ദൂരം</span><span>ദശേരി</span></div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="thoranam" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true" id="th1"></svg>
+  <section class="band stages" id="ghattangal" aria-labelledby="gh-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">കണ്ണിമാങ്ങ മുതൽ മാമ്പഴം വരെ</span>
+        <h2 id="gh-h">ഓരോ പ്രായത്തിലും ഓരോ രുചി</h2>
+        <p class="lede">പഴുക്കും മുമ്പേ അടുക്കളയിലെത്തുന്ന ഫലമാണ് മാങ്ങ. ഉപ്പും മുളകും പുളിയും മധുരവും ഒരേ മരത്തിൽ.</p>
+      </div>
+      <div class="track" id="track"></div>
+    </div>
+  </section>
+  <svg class="thoranam" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true" id="th2"></svg>
+
+  <section class="band" id="kaalam" aria-labelledby="ka-h">
+    <div class="wrap season-grid">
+      <div>
+        <div class="head" style="margin-bottom:32px">
+          <span class="kick">കാലം</span>
+          <h2 id="ka-h">മാമ്പൂ മഞ്ഞിൽ, മാമ്പഴം വിഷുവിന്</h2>
+          <p class="lede">ഡിസംബർ-ജനുവരിയിലെ തണുപ്പിൽ മാവ് പൂക്കുന്നു. മാർച്ച് മുതൽ മെയ് വരെ മാമ്പഴക്കാലം. പാലക്കാട്ടെ മുതലമടയിൽ മാങ്ങ വിളവെടുപ്പ് ഇതിനും മുമ്പേ തുടങ്ങും.</p>
+        </div>
+        <div class="cal" role="img" aria-label="മാവിന്റെ കാലം: ഡിസംബർ മുതൽ ഫെബ്രുവരി വരെ പൂക്കാലം, മാർച്ച് മുതൽ മെയ് വരെ മാമ്പഴക്കാലം">
+          <span class="rowlab">പൂക്കാലം</span><div class="mrow" id="r1"></div>
+          <span class="rowlab">മാമ്പഴക്കാലം</span><div class="mrow" id="r2"></div>
+          <div class="mnames" id="mn"></div>
+          <div class="key"><span><i style="background:light-dark(#F4E7B0,#5A5524)"></i>മാമ്പൂ</span><span><i style="background:repeating-linear-gradient(135deg,#E9A21C 0 4px,#F5DA94 4px 8px)"></i>മുതലമടയിലെ നേരത്തെയുള്ള വിളവ്</span><span><i style="background:linear-gradient(90deg,#E9A21C,#D9572B)"></i>കേരളമൊട്ടാകെ</span></div>
+        </div>
+      </div>
+      <div class="proverb">
+        <q>മാമ്പൂ കണ്ടും മക്കളെ കണ്ടും കൊതിക്കരുത്</q>
+        <p>പൂത്തുനിൽക്കുന്ന മാവ് കണ്ട് വിളവ് ഉറപ്പിക്കരുതെന്ന് പഴമക്കാർ. പൂവിൽ നല്ലൊരു പങ്കും കാറ്റിലും മഞ്ഞിലും കൊഴിഞ്ഞുപോകും; മാങ്ങയാകുന്നത് കുറച്ചു മാത്രം.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band plate" id="poshakam" aria-labelledby="po-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">പോഷകം</span>
+        <h2 id="po-h">ഒരു കഷണം മാമ്പഴത്തിൽ ദിവസത്തെ വിറ്റാമിൻ C-യുടെ അഞ്ചിൽ രണ്ട്</h2>
+        <p class="lede">100 ഗ്രാം പഴുത്ത മാമ്പഴത്തിലെ ഏകദേശ പോഷകമൂല്യം. വരകൾ മുതിർന്നയാളുടെ ദൈനംദിന ആവശ്യത്തിന്റെ എത്ര ശതമാനം എന്ന് കാണിക്കുന്നു.</p>
+      </div>
+      <div class="nut">
+        <div class="kcal">
+          <small>100 ഗ്രാം മാമ്പഴത്തിൽ</small>
+          <b>60</b>
+          <span>കിലോ കലോറി ഊർജം</span>
+          <dl>
+            <dt>അന്നജം</dt><dd>15 ഗ്രാം</dd>
+            <dt>അതിൽ പഞ്ചസാര</dt><dd>13.7 ഗ്രാം</dd>
+            <dt>മാംസ്യം</dt><dd>0.8 ഗ്രാം</dd>
+            <dt>കൊഴുപ്പ്</dt><dd>0.4 ഗ്രാം</dd>
+          </dl>
+        </div>
+        <div>
+          <div class="bars" id="bars"></div>
+          <p class="src">ഉറവിടം: USDA FoodData Central, “Mangos, raw”. ഇനവും പാകവും അനുസരിച്ച് മൂല്യങ്ങൾ മാറാം. പ്രമേഹമുള്ളവർ അളവ് ഡോക്ടറുമായി ആലോചിക്കുക.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="ruchikal" aria-labelledby="ru-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="kick">നാടൻ രുചികൾ</span>
+        <h2 id="ru-h">ഭരണി മുതൽ സദ്യവരെ മാങ്ങ</h2>
+        <p class="lede">മഴക്കാലത്തേക്ക് ഉപ്പിലിട്ട് സൂക്ഷിക്കുന്നതു മുതൽ ഉച്ചയൂണിലെ പുളിശ്ശേരി വരെ.</p>
+      </div>
+      <div class="dishes" id="dishes"></div>
+    </div>
+  </section>
+
+  <svg class="thoranam" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true" id="th3" style="background:var(--bg)"></svg>
+  <section class="band tree" id="maavu" aria-labelledby="ma-h">
+    <div class="wrap">
+      <div>
+        <span class="kick">മാവ്</span>
+        <h2 id="ma-h" style="margin-block:14px 22px">തണലും തോരണവും തലമുറകളുടെ കൂട്ടും</h2>
+        <p class="lede">നൂറു വർഷത്തിലധികം ജീവിക്കുന്ന മാവുകളുണ്ട്. മുത്തശ്ശൻ നട്ട മാവിൽ നിന്ന് പേരക്കുട്ടികൾ മാങ്ങ പറിക്കുന്നത് കേരളത്തിലെ പതിവുകാഴ്ച.</p>
+      </div>
+      <div class="uses">
+        <div class="use"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8q18 8 36 0"/><path d="M8 10l-2 14M16 12l-1 16M24 12l1 16M32 10l2 14"/></svg><div><h3>മാവില തോരണം</h3><p>കല്യാണത്തിനും ഗൃഹപ്രവേശത്തിനും ഉത്സവത്തിനും വാതിലിൽ കെട്ടുന്ന മംഗളചിഹ്നം.</p></div></div>
+        <div class="use"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="20" cy="22" r="12"/><path d="M14 22h12M20 16v12"/></svg><div><h3>വിഷുക്കണി</h3><p>കൊന്നപ്പൂവിനും കണിവെള്ളരിക്കും ചക്കയ്ക്കുമൊപ്പം ഓട്ടുരുളിയിൽ പൊന്നിൻനിറമുള്ള മാമ്പഴവും.</p></div></div>
+        <div class="use"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 30C12 14 26 8 34 8 32 22 22 32 8 30Z"/><path d="M8 30L24 16"/></svg><div><h3>മാവില</h3><p>പണ്ട് പല്ലു തേക്കാൻ മാവില ചുരുട്ടി ഉപയോഗിച്ചിരുന്നു. ഇളം തളിരിന് ചെമ്പുനിറം.</p></div></div>
+        <div class="use"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 36V20"/><circle cx="20" cy="13" r="9"/><path d="M10 36h20"/></svg><div><h3>കുറ്റ്യാട്ടൂരിന്റെ പാരമ്പര്യം</h3><p>കണ്ണൂരിലെ കുറ്റ്യാട്ടൂരിൽ വൈക്കോലും കാഞ്ഞിരയിലയും ഉപയോഗിച്ചാണ് പരമ്പരാഗതമായി മാങ്ങ പഴുപ്പിക്കുന്നത്.</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="font:700 22px/1.4 var(--disp);color:var(--leaf)">മാമ്പഴക്കാലം</p>
+      <p>വിവരങ്ങൾ താഴെയുള്ള ഉറവിടങ്ങളിൽ നിന്ന് സമാഹരിച്ചത്. ഉത്പാദനക്കണക്കുകൾ വർഷം തോറും മാറാം.</p>
+    </div>
+    <div class="srcs">
+      <a href="https://en.wikipedia.org/wiki/Kuttiattoor_Mango" target="_blank" rel="noopener">കുറ്റ്യാട്ടൂർ മാങ്ങ</a>
+      <a href="https://www.onmanorama.com/food/features/2023/05/09/kuttiattoor-mango-ripen-hay-kaanjiram-kannur.amp.html" target="_blank" rel="noopener">Onmanorama</a>
+      <a href="https://EN.wikipedia.com/wiki/Mango" target="_blank" rel="noopener">Wikipedia: Mango</a>
+      <a href="https://www.jircas.go.jp/themes/custom/mango/e-minisynop/synopsis05-001.html" target="_blank" rel="noopener">JIRCAS: ലോക ഉത്പാദനം</a>
+      <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA FoodData Central</a>
+    </div>
+    <div class="end">
+      <span>ഒരു മാതൃകാ ലാൻഡിങ് പേജ്</span>
+      <span>രൂപകൽപ്പന: Xtract Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const mangoIcon = (fill, w = 1) => `<svg viewBox="0 0 60 60" aria-hidden="true"><g transform="translate(30 32) scale(${w}) translate(-30 -32)"><path d="M32 10c14 2 20 16 18 28-2 12-12 18-22 16C16 52 10 42 12 32c2-10 8-23 20-22z" fill="${fill}"/><path d="M32 10c2-4 7-7 12-7-2 5-6 7-12 7z" fill="#2E7344"/></g></svg>`;
+
+  const vars = [
+    ["കണ്ണൂർ", "കുറ്റ്യാട്ടൂർ മാങ്ങ", "നമ്പ്യാർ മാങ്ങ, കണ്ണപുരം മാങ്ങ എന്നും പേരുകൾ. 2021-ൽ ഭൗമസൂചിക (GI) ലഭിച്ച കേരളത്തിലെ ആദ്യ മാങ്ങ. പഴുത്താൽ ഇളം മഞ്ഞനിറവും നല്ല മധുരവും.", "url(#ripe)", true],
+    ["കേരളമൊട്ടാകെ", "മൂവാണ്ടൻ", "മിക്ക വീട്ടുമുറ്റത്തും കാണുന്ന ഇനം. പച്ചയ്ക്ക് കറിക്കും പഴുത്താൽ തിന്നാനും ഒരുപോലെ നല്ലത്.", "url(#turning)"],
+    ["കേരളമൊട്ടാകെ", "പ്രിയൂർ", "നീരും മധുരവും നിറഞ്ഞ, നാരു കുറഞ്ഞ ചുവപ്പുരാശിയുള്ള മാമ്പഴം.", "url(#ripe)"],
+    ["കേരളമൊട്ടാകെ", "കിളിച്ചുണ്ടൻ", "തത്തയുടെ ചുണ്ടുപോലെ വളഞ്ഞ അറ്റം. പച്ചമാങ്ങയുടെ പുളിയും പഴുത്താൽ മധുരവും.", "#9CBF45"],
+    ["കേരളമൊട്ടാകെ", "ചന്ദ്രക്കാരൻ", "ചെറുതും നാരുള്ളതും അതിമധുരവുമായ നാടൻ ഇനം; ചപ്പിക്കുടിക്കാൻ ഉത്തമം.", "#F3B22A"],
+    ["തിരുവനന്തപുരം", "കോട്ടൂർക്കോണം", "തെക്കൻ കേരളത്തിന്റെ പ്രിയപ്പെട്ട നാടൻ മാങ്ങ. ഭൗമസൂചികയ്ക്ക് സാധ്യതയുള്ള ഇനങ്ങളിലൊന്ന്.", "url(#turning)"]
+  ];
+  document.getElementById("vars").innerHTML = vars.map(([w, n, d, f, gi]) =>
+    `<article class="var${gi ? " gi" : ""}">${mangoIcon(f)}<span class="where">${w}</span><h3>${n}</h3><p>${d}</p>${gi ? '<span class="gi-tag">ഭൗമസൂചിക · 2021</span>' : ""}</article>`).join("");
+
+  const stages = [
+    ["#6FA040", .55, "കണ്ണിമാങ്ങ", "പൂവിട്ട് ആഴ്ചകൾക്കകം വിരൽത്തുമ്പോളം വലുപ്പമുള്ള ഇളം മാങ്ങ. കടുകും മുളകും ചേർത്ത് കണ്ണിമാങ്ങ അച്ചാറായി ഭരണിയിലേക്ക്."],
+    ["#7FB043", .8, "പച്ചമാങ്ങ", "പുളിയുള്ള ഉറച്ച മാങ്ങ. ചമ്മന്തി, ഉപ്പിലിട്ടത്, മീൻകറിയിൽ പുളിക്ക് പകരം."],
+    ["url(#turning)", .95, "മൂത്ത മാങ്ങ", "കുരു ഉറച്ച, പഴുക്കാറായ മാങ്ങ. കടുമാങ്ങയ്ക്കും മാങ്ങാക്കറിക്കും; വൈക്കോലിൽ വെച്ചാൽ പഴുക്കും."],
+    ["url(#ripe)", 1.05, "മാമ്പഴം", "മണവും മധുരവും നിറഞ്ഞ പൊന്നിൻനിറം. നേരിട്ട് തിന്നാനും പുളിശ്ശേരിക്കും പ്രഥമനും ജ്യൂസിനും."]
+  ];
+  document.getElementById("track").innerHTML = stages.map(([f, s, n, d]) =>
+    `<div class="stage"><div class="dot">${mangoIcon(f, s)}</div><span class="when">${n}</span><p>${d}</p></div>`).join("");
+
+  const names = ["ജനു","ഫെബ്രു","മാർ","ഏപ്രി","മെയ്","ജൂൺ","ജൂലൈ","ആഗ","സെപ്","ഒക്ടോ","നവം","ഡിസം"];
+  const flower = [1,1,0,0,0,0,0,0,0,0,0,1], fruit = [2,2,1,1,1,0,0,0,0,0,0,0];
+  document.getElementById("r1").innerHTML = flower.map(v => `<i class="${v ? "f" : ""}"></i>`).join("");
+  document.getElementById("r2").innerHTML = fruit.map(v => `<i class="${v === 2 ? "early" : v ? "fr" : ""}"></i>`).join("");
+  document.getElementById("mn").innerHTML = names.map(n => `<span>${n}</span>`).join("");
+
+  const nut = [
+    ["വിറ്റാമിൻ C", "36.4 മി.ഗ്രാം", 40],
+    ["ചെമ്പ് (കോപ്പർ)", "0.11 മി.ഗ്രാം", 12],
+    ["ഫോളേറ്റ്", "43 മൈക്രോഗ്രാം", 11],
+    ["വിറ്റാമിൻ B6", "0.12 മി.ഗ്രാം", 7],
+    ["വിറ്റാമിൻ A", "54 മൈക്രോഗ്രാം", 6],
+    ["വിറ്റാമിൻ E", "0.9 മി.ഗ്രാം", 6],
+    ["നാരുകൾ", "1.6 ഗ്രാം", 6],
+    ["പൊട്ടാസ്യം", "168 മി.ഗ്രാം", 4]
+  ];
+  document.getElementById("bars").innerHTML = nut.map(([n, v, p]) =>
+    `<div class="row"><div class="top"><b>${n}</b><span>${v} · ${p}%</span></div><div class="meter" role="img" aria-label="${n}: ദൈനംദിന ആവശ്യത്തിന്റെ ${p}%"><i style="--w:${p * 2.4}%"></i></div></div>`).join("");
+
+  const dishes = [
+    ["#6FA040", "കണ്ണിമാങ്ങ", "കണ്ണിമാങ്ങ അച്ചാർ", "ഞെട്ടോടെ ഉപ്പിലിട്ട് ചുളുങ്ങിയ കണ്ണിമാങ്ങ കടുകും മുളകുപൊടിയും ചേർത്ത് മാസങ്ങളോളം ഭരണിയിൽ."],
+    ["#7FB043", "മൂത്ത മാങ്ങ", "കടുമാങ്ങ", "മാങ്ങ കഷണങ്ങളാക്കി നല്ലെണ്ണയും കടുകും മുളകും ചേർത്ത എരിവുള്ള അച്ചാർ. സദ്യയിലെ സ്ഥിരാംഗം."],
+    ["#7FB043", "പച്ചമാങ്ങ", "ഉപ്പുമാങ്ങ", "മുഴുവൻ മാങ്ങ ഉപ്പുവെള്ളത്തിൽ ഇട്ടുവെക്കുന്നത്. മഴക്കാലത്ത് കഞ്ഞിക്കൊപ്പം."],
+    ["#7FB043", "പച്ചമാങ്ങ", "മാങ്ങാച്ചമ്മന്തി", "പച്ചമാങ്ങയും തേങ്ങയും ചെറിയുള്ളിയും കാന്താരിയും അരച്ച പുളിയുള്ള ചമ്മന്തി."],
+    ["#7FB043", "പച്ചമാങ്ങ", "മാങ്ങയിട്ട മീൻകറി", "തേങ്ങയരച്ച മീൻകറിയിൽ പുളിക്കായി പച്ചമാങ്ങ. മാങ്ങയുടെ കാലത്തെ കേരളത്തിന്റെ ഊണ്."],
+    ["#F3B22A", "മാമ്പഴം", "മാമ്പഴപ്പുളിശ്ശേരി", "ചെറിയ നാടൻ മാമ്പഴം തൈരും തേങ്ങയും ചേർത്ത് വേവിച്ച മധുരവും പുളിയുമുള്ള കറി."],
+    ["#F3B22A", "മാമ്പഴം", "മാമ്പഴ പ്രഥമൻ", "മാമ്പഴച്ചാറ്, ശർക്കര, തേങ്ങാപ്പാൽ, നെയ്യിൽ വറുത്ത അണ്ടിപ്പരിപ്പ്."],
+    ["#F3B22A", "മാമ്പഴം", "മാങ്ങാ ജ്യൂസ്", "വേനൽച്ചൂടിൽ തണുപ്പിച്ചെടുക്കുന്ന പഴുത്ത മാമ്പഴച്ചാറ്; ഇന്ന് ഷേക്കായും."]
+  ];
+  document.getElementById("dishes").innerHTML = dishes.map(([c, f, n, d]) =>
+    `<article class="dish"><span class="from"><i style="background:${c}"></i>${f}</span><h3>${n}</h3><p>${d}</p></article>`).join("");
+
+  const thoranam = id => {
+    const s = document.getElementById(id); if (!s) return;
+    let g = '<path d="M0 6Q600 26 1200 6" stroke="#8A6A3A" stroke-width="2" fill="none"/>';
+    for (let i = 0; i < 40; i++) {
+      const x = 15 + i * 30, y = 6 + 20 * (1 - Math.pow((x - 600) / 600, 2)) * .95;
+      const r = (i % 2 ? 6 : -6);
+      g += `<path d="M${x} ${y}c-5 6-6 18-1 28 2 3 4 3 6 0 5-10 4-22-1-28z" fill="${i % 3 === 1 ? "#3C8048" : "#2A6638"}" transform="rotate(${r} ${x} ${y})"/>`;
+    }
+    s.innerHTML = g;
+  };
+  ["th1", "th2", "th3"].forEach(thoranam);
+}
+</script>
+</body>
+</html>
