@@ -52,8 +52,8 @@ window.CATEGORIES = [
   "kind": "dashboards",
   "url": "dashboards.html?tool=excel",
   "cover": "assets/covers/excel.webp",
-  "blurb": "Interactive workbooks running live in Excel for the web: SaaS, fleet, energy, finance, HR and supply chain.",
-  "count": 9
+  "blurb": "Interactive workbooks running live in Excel for the web: healthcare, retail, manufacturing, banking, insurance, aviation, farming, finance, IT, procurement, automotive and more.",
+  "count": 20
  },
  {
   "id": "ai",
@@ -1471,6 +1471,105 @@ window.DASHBOARDS = [
   "url": "",
   "w": 1200,
   "h": 1166
+ },
+ {
+  "tool": "excel",
+  "title": "Hospital Patient Flow Dashboard",
+  "cat": "Healthcare",
+  "img": "assets/dashboards/excel-hospital-patient-flow-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBiBF5TK-UDTo7r9WtQ1udxAVo14uB54YWtievdAa-SB9k?e=B5pGcc&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1036
+ },
+ {
+  "tool": "excel",
+  "title": "Retail Store & Category Dashboard",
+  "cat": "Retail",
+  "img": "assets/dashboards/excel-retail-store-category-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBfkjxbxP1qRLhZUq4les9FAVLfxR_835jqu3cpSQOoK50?e=vIau2z&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1123
+ },
+ {
+  "tool": "excel",
+  "title": "Manufacturing Quality Control Dashboard",
+  "cat": "Manufacturing",
+  "img": "assets/dashboards/excel-manufacturing-quality-control-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQDMr1kacweDT4K3lrF4IxdWASwbuGnfWDwH7t9AkgikAbk?e=muIy10&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1185
+ },
+ {
+  "tool": "excel",
+  "title": "Loan Portfolio & Credit Risk Dashboard",
+  "cat": "Banking",
+  "img": "assets/dashboards/excel-loan-portfolio-credit-risk-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBvHsF9rFaXTYxsUhwvLU4yAQLBx8fDb5yrC4XoWo6-h_M?e=8LgFab&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1073
+ },
+ {
+  "tool": "excel",
+  "title": "Insurance Claims Dashboard",
+  "cat": "Insurance",
+  "img": "assets/dashboards/excel-insurance-claims-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQCCIhuu5LPSQ4a_yM0UMUaXAVoTiSndeMl_KKcpx-nXFwA?e=gCNwmN&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1249
+ },
+ {
+  "tool": "excel",
+  "title": "Airline On-Time Performance Dashboard",
+  "cat": "Aviation",
+  "img": "assets/dashboards/excel-airline-on-time-performance-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQA05L8sQ-e9QoKThwb8gUgKAVpKI7KScBv1DoHDTcVugeg?e=dRXgAg&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1130
+ },
+ {
+  "tool": "excel",
+  "title": "Farm & Crop Yield Dashboard",
+  "cat": "Agriculture",
+  "img": "assets/dashboards/excel-farm-crop-yield-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQDhLVlW5VT5QLn41ZCzPTd7AfKtfo0zjPRiYtbxCBFiczM?e=BNU4dI&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1027
+ },
+ {
+  "tool": "excel",
+  "title": "Cash Flow & Working Capital Dashboard",
+  "cat": "Finance",
+  "img": "assets/dashboards/excel-cash-flow-working-capital-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQDx0IcHiKuwQo3BuOhwa7hIAZycSJPGvQ1K65Dd_yoSbQk?e=h91dGR&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 931
+ },
+ {
+  "tool": "excel",
+  "title": "IT Service Desk Dashboard",
+  "cat": "IT operations",
+  "img": "assets/dashboards/excel-it-service-desk-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQBdjTiTUM7iQYo2fu7D6-LmAb8XJTEH8O2Of2yifWxkSGQ?e=EH3JPG&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1128
+ },
+ {
+  "tool": "excel",
+  "title": "Procurement & Spend Analytics Dashboard",
+  "cat": "Procurement",
+  "img": "assets/dashboards/excel-procurement-spend-analytics-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQCDL9-SDvlSQZGpYrpbmf_aAelhrrYdQYHxvG9s9kaeLMA?e=3WXaBP&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1220
+ },
+ {
+  "tool": "excel",
+  "title": "Automotive Dealership Dashboard",
+  "cat": "Automotive",
+  "img": "assets/dashboards/excel-automotive-dealership-dashboard.webp",
+  "url": "https://xtractstudio-my.sharepoint.com/:x:/g/personal/admin_xtractstudio_onmicrosoft_com/IQAbaCLbcotiSr6ywzp2uZcNASwX-C3FRF6kSpsZu29snuw?e=QHHziZ&action=embedview&AllowTyping=True&ActiveCell=%27Dashboard%27!A1&wdHideGridlines=True&wdHideHeaders=True",
+  "w": 1200,
+  "h": 1220
  },
  {
   "tool": "excel",
