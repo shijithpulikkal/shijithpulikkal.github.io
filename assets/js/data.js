@@ -43,8 +43,8 @@ window.CATEGORIES = [
   "kind": "dashboards",
   "url": "dashboards.html?tool=sheets",
   "cover": "assets/covers/sheets.webp",
-  "blurb": "KPI, sales, sports and operations dashboards built in Google Sheets.",
-  "count": 12
+  "blurb": "KPI, sales, HR, education, events, finance, social media, construction and fitness dashboards built in Google Sheets.",
+  "count": 20
  },
  {
   "id": "excel",
@@ -1399,6 +1399,78 @@ window.DASHBOARDS = [
   "url": "",
   "w": 1275,
   "h": 694
+ },
+ {
+  "tool": "sheets",
+  "title": "Recruitment Pipeline Dashboard",
+  "cat": "HR & recruiting",
+  "img": "assets/dashboards/sheets-recruitment-pipeline-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1264
+ },
+ {
+  "tool": "sheets",
+  "title": "School Performance Dashboard",
+  "cat": "Education",
+  "img": "assets/dashboards/sheets-school-performance-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1186
+ },
+ {
+  "tool": "sheets",
+  "title": "Event & Ticket Sales Dashboard",
+  "cat": "Events",
+  "img": "assets/dashboards/sheets-event-ticket-sales-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1255
+ },
+ {
+  "tool": "sheets",
+  "title": "Household Budget Dashboard",
+  "cat": "Personal finance",
+  "img": "assets/dashboards/sheets-household-budget-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1195
+ },
+ {
+  "tool": "sheets",
+  "title": "Social Media Analytics Dashboard",
+  "cat": "Social media",
+  "img": "assets/dashboards/sheets-social-media-analytics-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1025
+ },
+ {
+  "tool": "sheets",
+  "title": "Construction Cost Control Dashboard",
+  "cat": "Construction",
+  "img": "assets/dashboards/sheets-construction-cost-control-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1105
+ },
+ {
+  "tool": "sheets",
+  "title": "Gym & Fitness Studio Dashboard",
+  "cat": "Fitness",
+  "img": "assets/dashboards/sheets-gym-fitness-studio-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1125
+ },
+ {
+  "tool": "sheets",
+  "title": "Sales Team Performance Dashboard",
+  "cat": "Sales",
+  "img": "assets/dashboards/sheets-sales-team-performance-dashboard.webp",
+  "url": "",
+  "w": 1200,
+  "h": 1166
  },
  {
   "tool": "excel",
