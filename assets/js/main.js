@@ -128,10 +128,15 @@
   lbImg.after(lbFrame);
   let cur = 0, lastFocus = null;
 
+  // on phones a live page squeezed into the viewer looks cramped: show a phone-sized screenshot instead
+  const narrow = matchMedia('(max-width: 860px)');
   function show(i) {
     cur = (i + view.length) % view.length;
     const d = view[cur];
-    if (d.embed) {
+    const phone = !!(d.imgM && narrow.matches);
+    lbImg.classList.toggle('phone', phone);
+    lb.classList.toggle('phone-view', phone);
+    if (d.embed && !phone) {
       lbImg.hidden = true; lbImg.removeAttribute('src');
       lbFrame.hidden = false; lbFrame.title = `${d.title} (live preview)`;
       lbFrame.style.setProperty('--eh', (d.embedH || 720) + 'px');
@@ -140,7 +145,7 @@
       lbFrame.hidden = true; lbFrame.removeAttribute('src'); // stop any animation that was playing
       lbImg.hidden = false;
     }
-    if (!d.embed) lbImg.src = d.img;
+    if (!d.embed || phone) lbImg.src = phone ? d.imgM : d.img;
     lbImg.alt = `${d.title} ${isLanding ? 'landing page' : isWeb ? 'website' : toolName + ' dashboard'}`;
     lb.querySelector('[data-f=title]').textContent = d.title;
     lb.querySelector('[data-f=cat]').textContent = d.cat;
@@ -148,13 +153,13 @@
     lb.querySelector('[data-f=topic]').textContent = d.cat;
     const link = lb.querySelector('[data-f=link]');
     link.href = d.url || d.img;
-    link.querySelector('.lbl').textContent = isLanding ? 'Open full page' : isWeb ? 'Visit live website' : d.url ? 'Open live dashboard' : 'View full size';
-    lb.querySelector('.note').textContent = isLanding ? 'Scroll and click inside the preview to test it, or open the full page in a new tab for sound and video.' : isWeb ? 'Opens the live website in a new tab.' : d.url
+    link.querySelector('.lbl').textContent = isLanding ? (phone ? 'Open live page' : 'Open full page') : isWeb ? 'Visit live website' : d.url ? 'Open live dashboard' : 'View full size';
+    lb.querySelector('.note').textContent = isLanding ? (phone ? 'Opens the live page in a new tab, where you can scroll, tap and play sound and video.' : 'Scroll and click inside the preview to test it, or open the full page in a new tab for sound and video.') : isWeb ? 'Opens the live website in a new tab.' : d.url
       ? 'Opens the interactive report in a new tab. Data is anonymised or sample data.'
       : 'Opens the full-size image in a new tab. Data is anonymised or sample data.';
     lb.querySelector('[data-f=count]').textContent = `${cur + 1} of ${view.length}`;
     // preload neighbours
-    [cur + 1, cur - 1].forEach(j => { const n = view[(j + view.length) % view.length]; if (n && !n.embed) new Image().src = n.img; });
+    [cur + 1, cur - 1].forEach(j => { const n = view[(j + view.length) % view.length]; if (n && n.imgM && narrow.matches) new Image().src = n.imgM; else if (n && !n.embed) new Image().src = n.img; });
   }
   function open(i) {
     lastFocus = document.activeElement;
@@ -166,6 +171,8 @@
     lbFrame.hidden = true; lbFrame.removeAttribute('src'); // stop the animation when the viewer closes
     if (lastFocus) lastFocus.focus();
   }
+  // tapping the phone screenshot opens the live page
+  lbImg.addEventListener('click', () => { if (lbImg.classList.contains('phone')) window.open(lb.querySelector('[data-f=link]').href, '_blank', 'noopener'); });
   gal.addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) open(+t.dataset.i); });
   lb.querySelector('.lb-close').addEventListener('click', close);
   lb.querySelector('.lb-prev').addEventListener('click', () => show(cur - 1));

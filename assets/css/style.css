@@ -347,6 +347,14 @@ footer a:hover { color: var(--yellow); }
   .lb-info h2 { font-size: 20px; margin-top: 4px; }
   .lb-info .cat-name { margin-bottom: 12px; }
   .lb-info dl { display: none; }
+  /* landing pages on phones: a phone-shaped screenshot, arrows tucked below it */
+  .lb.phone-view { height: 100vh; height: 100dvh; }
+  .lb.phone-view .lb-stage { display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 60px 12px 60px; }
+  .lb-stage img.phone { height: 100%; max-height: 100%; width: auto; max-width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 24px; border: 5px solid #24353c; cursor: pointer; box-shadow: 0 20px 60px -20px rgba(0,0,0,.8); background: #111; }
+  .lb.phone-view .lb-prev, .lb.phone-view .lb-next { top: auto; bottom: 8px; transform: none; }
+  .lb.phone-view .lb-prev { left: calc(50% - 58px); } .lb.phone-view .lb-next { right: calc(50% - 58px); }
+  .lb.phone-view .lb-info { max-height: none; padding-top: 14px; }
+  .lb.phone-view .lb-info .counter { margin-top: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
