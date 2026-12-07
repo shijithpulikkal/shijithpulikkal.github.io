@@ -89,8 +89,8 @@ window.CATEGORIES = [
   "kind": "landing",
   "url": "dashboards.html?tool=landing",
   "cover": "assets/covers/landing.webp",
-  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes of Kerala, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
-  "count": 7
+  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes and fishes of Kerala, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
+  "count": 8
  },
  {
   "id": "illustrations",
@@ -1748,6 +1748,18 @@ window.DASHBOARDS = [
   "imgM": "assets/dashboards/landing-pambukal-m.webp",
   "url": "landing/pambukal/",
   "embed": "landing/pambukal/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Fishes of Kerala · കേരളത്തിലെ മത്സ്യങ്ങൾ",
+  "cat": "Nature",
+  "img": "assets/dashboards/landing-meenukal.webp",
+  "imgM": "assets/dashboards/landing-meenukal-m.webp",
+  "url": "landing/meenukal/",
+  "embed": "landing/meenukal/",
   "embedH": 860,
   "w": 1440,
   "h": 900

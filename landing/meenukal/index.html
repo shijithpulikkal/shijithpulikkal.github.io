@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>കേരളത്തിലെ മത്സ്യങ്ങൾ · കടലും പുഴയും കായലും</title>
+<meta name="description" content="കേരളത്തിലെ കടൽ മത്സ്യങ്ങളും പുഴ-കായൽ മത്സ്യങ്ങളും: മത്തി, അയല, നെയ്മീൻ, കരിമീൻ, വരാൽ, മിസ് കേരള എന്നിവയും ചാകര, ട്രോളിംഗ് നിരോധനം, സംരക്ഷണം എന്നിവയും.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10222e;--ink2:#4a5d69;--line:#e6edf1;--bg:#ffffff;--mist:#f5f9fb;
+  --sea:#0b6e8f;--sea2:#e7f4f8;--river:#2e7d5b;--river2:#e9f5ef;--coral:#e2674b;--sand:#f6efe6;
+  --serif:"Noto Serif Malayalam",Georgia,serif;--sans:"Manjari",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.3}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;letter-spacing:.06em;color:var(--sea);font-weight:700}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+.river .eyebrow,.eyebrow.green{color:var(--river)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.3s;background:rgba(255,255,255,.0)}
+nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--serif);font-weight:700;text-decoration:none;font-size:1.2rem;display:flex;align-items:center;gap:10px}
+.brand svg{width:30px;height:30px}
+nav ul{list-style:none;display:flex;gap:26px;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--ink2);transition:.2s}
+nav ul a:hover{color:var(--sea)}
+@media(max-width:820px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#f3f9fb 62%,#e8f3f7 100%)}
+#swim{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;padding:120px 0 160px}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);margin:18px 0 18px;letter-spacing:-.01em}
+.hero h1 span{color:var(--sea)}
+.hero p.lead{max-width:640px;font-size:1.15rem;color:var(--ink2)}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.98rem;transition:.25s}
+.btn.sea{background:var(--sea);color:#fff;box-shadow:0 10px 24px -10px rgba(11,110,143,.6)}
+.btn.river{background:#fff;color:var(--river);border:1.5px solid #cfe5da}
+.btn:hover{transform:translateY(-2px)}
+.waves{position:absolute;left:0;right:0;bottom:-2px;z-index:1}
+.waves svg{width:200%;height:120px;display:block;animation:drift 18s linear infinite}
+.waves svg+svg{position:absolute;bottom:0;opacity:.55;animation-duration:28s;animation-direction:reverse}
+@keyframes drift{to{transform:translateX(-50%)}}
+.scrollhint{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);z-index:3;font-size:.8rem;color:var(--ink2);display:flex;flex-direction:column;align-items:center;gap:6px}
+.scrollhint i{width:1.5px;height:34px;background:linear-gradient(var(--sea),transparent);animation:hint 2s ease-in-out infinite}
+@keyframes hint{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* stats */
+.stats{border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.stat{padding:42px 18px;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;white-space:nowrap;font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,2.2rem);color:var(--sea);line-height:1.2}
+.stat span{font-size:.9rem;color:var(--ink2)}
+@media(max-width:820px){.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat{border-left:0;border-top:1px solid var(--line)}.stat:last-child{grid-column:span 2}}
+
+section{padding:110px 0}
+.head{max-width:720px;margin-bottom:54px}
+.head h2{font-size:clamp(2rem,4vw,3rem);margin:14px 0 14px}
+.head p{color:var(--ink2)}
+
+/* fish cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:pointer;transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px -22px rgba(16,34,46,.28)}
+.card figure{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--mist)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover img{transform:scale(1.05)}
+.card .tag{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);border-radius:999px;padding:3px 12px;font-size:.75rem;font-weight:700;color:var(--sea)}
+#river .card .tag{color:var(--river)}
+.card .tag.alert{background:var(--coral);color:#fff!important}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{font-size:1.45rem}
+.card .en{font-size:.88rem;color:var(--ink2)}
+.card .en i{color:#7c8d97}
+.card p{font-size:.95rem;color:var(--ink2);margin-top:8px;line-height:1.7}
+.card .more{margin-top:auto;padding-top:12px;font-size:.82rem;font-weight:700;color:var(--sea)}
+#river .card .more{color:var(--river)}
+@media(max-width:600px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card{border-radius:16px}
+  .card .tag{top:8px;left:8px;font-size:.62rem;padding:2px 8px;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .body{padding:12px 12px 14px}
+  .card h3{font-size:1.1rem}
+  .card h3 small{display:block}
+  .card .en{font-size:.72rem;line-height:1.5}
+  .card p{display:none}
+  .card .more{font-size:.72rem;padding-top:8px}
+}
+
+.band{background:var(--mist)}
+.river{background:linear-gradient(180deg,#fff,var(--river2) 40%,#fff)}
+
+/* catch chart */
+.catch{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}
+.bars{display:flex;flex-direction:column;gap:20px}
+.bar .lab{display:flex;justify-content:space-between;font-size:.95rem;margin-bottom:6px}
+.bar .lab b{font-family:var(--serif)}
+.bar .lab span{color:var(--ink2);font-variant-numeric:tabular-nums}
+.bar .track{height:12px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;width:0;background:var(--sea);border-radius:99px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.bar:first-child .fill{background:var(--coral)}
+.in .bar .fill{width:var(--w)}
+.note{font-size:.8rem;color:var(--ink2);margin-top:18px}
+@media(max-width:900px){.catch{grid-template-columns:1fr;gap:40px}}
+
+/* karimeen feature */
+.feature{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.feature .ph{border-radius:28px;overflow:hidden;position:relative;box-shadow:0 30px 60px -30px rgba(16,34,46,.35)}
+.feature .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feature .ph small{position:absolute;bottom:10px;right:14px;font-size:.7rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.feature h2{font-size:clamp(2rem,4vw,3rem);margin:14px 0}
+.feature p{color:var(--ink2);margin-bottom:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.facts div{background:var(--river2);border-radius:16px;padding:16px 18px}
+.facts b{display:block;font-family:var(--serif);color:var(--river);font-size:1.25rem}
+.facts span{font-size:.88rem;color:var(--ink2)}
+@media(max-width:900px){.feature{grid-template-columns:1fr;gap:36px}}
+
+/* chakara + calendar */
+.chakara{background:var(--sand)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}
+.two p{color:var(--ink2);margin-bottom:14px}
+.quote{font-family:var(--serif);font-size:1.4rem;line-height:1.6;border-left:3px solid var(--coral);padding-left:22px;margin:26px 0;color:var(--ink)}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr);gap:30px}}
+.cal{background:#fff;border-radius:24px;padding:30px;box-shadow:0 20px 50px -30px rgba(16,34,46,.25)}
+.cal h3{font-size:1.25rem;margin-bottom:18px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;position:relative}
+@media(max-width:560px){.cal{padding:22px 18px}.months{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:10px}}
+.months div{font-size:.7rem;text-align:center;color:var(--ink2);padding:58px 0 0;position:relative}
+.months div::before{content:"";position:absolute;top:0;left:0;right:0;height:48px;background:var(--mist);border-radius:8px}
+.months div.ban::before{background:repeating-linear-gradient(135deg,#fde3dc 0 6px,#fbd2c7 6px 12px)}
+.months div.mon::after{content:"";position:absolute;top:30px;left:0;right:0;height:18px;background:#cfe7f0;border-radius:0 0 8px 8px}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px;font-size:.85rem;color:var(--ink2)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.rules{display:grid;gap:14px;margin-top:24px}
+.rule{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:16px;padding:16px 18px;border:1px solid #efe5d8}
+.rule b{font-family:var(--serif);color:var(--coral);font-size:1.5rem;line-height:1.1;min-width:64px}
+.rule span{font-size:.93rem;color:var(--ink2)}
+
+/* miss kerala */
+.conserve{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.conserve .ph{border-radius:28px;overflow:hidden;position:relative}
+.conserve .ph img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.conserve .ph small{position:absolute;bottom:10px;right:14px;font-size:.7rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.status{display:flex;gap:6px;margin:20px 0 8px}
+.status span{flex:1;text-align:center;font-size:.7rem;padding:8px 0;border-radius:8px;background:var(--mist);color:var(--ink2);font-weight:700}
+.status span.on{background:var(--coral);color:#fff}
+.conserve p{color:var(--ink2);margin-bottom:14px}
+@media(max-width:900px){.conserve{grid-template-columns:1fr;gap:36px}}
+
+/* plate */
+.plate{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dish{border:1px solid var(--line);border-radius:20px;padding:26px 22px;background:#fff}
+.dish em{font-style:normal;font-size:2rem}
+.dish h3{font-size:1.2rem;margin:10px 0 6px}
+.dish p{font-size:.92rem;color:var(--ink2)}
+@media(max-width:900px){.plate{grid-template-columns:1fr 1fr}}
+
+/* sources */
+.sources{background:var(--mist);padding:80px 0}
+.sources h2{font-size:1.6rem;margin-bottom:20px}
+.cols{display:grid;grid-template-columns:1fr 1.4fr;gap:50px}
+.sources ul{list-style:none;font-size:.85rem;color:var(--ink2);display:grid;gap:6px}
+.sources a{color:var(--sea)}
+#credits{columns:2;column-gap:30px}
+#credits li{break-inside:avoid;margin-bottom:6px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}#credits{columns:1}}
+
+footer{padding:40px 0;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:.85rem;color:var(--ink2)}
+.xs{display:flex;align-items:center;gap:14px;text-decoration:none}
+.xs-badge{background:#002B3D;border-radius:14px;padding:10px;display:flex}
+.xs-badge img{width:110px;height:auto}
+.xs small{display:block;font-size:.72rem;color:var(--ink2)}
+.xs strong{font-size:1rem;color:var(--ink)}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:0;width:min(820px,94vw);max-height:92vh;box-shadow:0 40px 90px -30px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(16,34,46,.55);backdrop-filter:blur(4px)}
+dialog img{width:100%;max-height:52vh;object-fit:cover}
+dialog .in2{padding:26px 30px 30px}
+dialog h3{font-size:2rem}
+dialog .en{color:var(--ink2)}
+dialog p{margin-top:12px;color:var(--ink2)}
+dialog .cr{font-size:.75rem;margin-top:16px;color:#7c8d97}
+dialog .cr a{color:var(--sea)}
+dialog .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:1.3rem;cursor:pointer}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.waves svg{animation:none}}
+</style>
+</head>
+<body id="top">
+
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 40 40" fill="none"><path d="M6 20c6-9 18-11 26-4l6-5v18l-6-5c-8 7-20 5-26-4z" fill="#0b6e8f"/><circle cx="14" cy="18.5" r="1.8" fill="#fff"/></svg>മീനുകൾ</a>
+  <ul>
+    <li><a href="#sea">കടൽ</a></li>
+    <li><a href="#river">പുഴ · കായൽ</a></li>
+    <li><a href="#karimeen">കരിമീൻ</a></li>
+    <li><a href="#chakara">ചാകര</a></li>
+    <li><a href="#misskerala">സംരക്ഷണം</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <canvas id="swim" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow">കടലും കായലും പുഴയും</span>
+    <h1>കേരളത്തിലെ<br><span>മത്സ്യങ്ങൾ</span></h1>
+    <p class="lead">590 കിലോമീറ്റർ കടൽത്തീരം, 44 പുഴകൾ, നീണ്ട കായലുകൾ. മത്തിക്കറി മുതൽ കരിമീൻ പൊള്ളിച്ചത് വരെ, മലയാളിയുടെ ഊണും ജീവിതവും മീനുമായി ചേർന്നു കിടക്കുന്നു. കടലിലെയും പുഴയിലെയും കായലിലെയും 45 മത്സ്യങ്ങളെ ഇവിടെ പരിചയപ്പെടാം.</p>
+    <div class="cta">
+      <a class="btn sea" href="#sea">കടൽ മത്സ്യങ്ങൾ →</a>
+      <a class="btn river" href="#river">പുഴ · കായൽ മത്സ്യങ്ങൾ</a>
+    </div>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60 C240 20 480 100 720 60 S1200 20 1440 60 S1920 100 2160 60 S2640 20 2880 60 V120 H0Z" fill="#ffffff"/></svg>
+    <svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 70 C240 40 480 100 720 70 S1200 40 1440 70 S1920 100 2160 70 S2640 40 2880 70 V120 H0Z" fill="#dff0f6"/></svg>
+  </div>
+  <div class="scrollhint">താഴേക്ക്<i></i></div>
+</header>
+
+<div class="stats"><div class="wrap">
+  <div class="stat reveal"><b>590 കി.മീ</b><span>കടൽത്തീരം, 9 തീരദേശ ജില്ലകൾ</span></div>
+  <div class="stat reveal"><b>6.10 ലക്ഷം ടൺ</b><span>2024-ലെ കടൽ മീൻപിടിത്തം</span></div>
+  <div class="stat reveal"><b>905</b><span>കേരളത്തിൽ രേഖപ്പെടുത്തിയ മത്സ്യ ഇനങ്ങൾ</span></div>
+  <div class="stat reveal"><b>222</b><span>കടലോര മത്സ്യഗ്രാമങ്ങൾ</span></div>
+  <div class="stat reveal"><b>10.4 ലക്ഷം</b><span>മത്സ്യത്തൊഴിലാളി സമൂഹം</span></div>
+</div></div>
+
+<section id="sea">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">അറബിക്കടലിൽ നിന്ന്</span>
+      <h2>കടൽ മത്സ്യങ്ങൾ</h2>
+      <p>കേരളത്തിന്റെ തീരക്കടൽ ലോകത്തിലെ ഏറ്റവും സമ്പന്നമായ മത്സ്യമേഖലകളിൽ ഒന്നാണ്. മൺസൂൺ കാലത്ത് ആഴത്തിൽ നിന്ന് പോഷകസമൃദ്ധമായ വെള്ളം ഉയർന്നു വരുന്നതാണ് (upwelling) മത്തിക്കും അയലയ്ക്കും വലിയ കൂട്ടങ്ങൾ ഒരുക്കുന്നത്. ഏതെങ്കിലും കാർഡിൽ തൊട്ടാൽ കൂടുതൽ വിവരം കാണാം.</p>
+    </div>
+    <div class="grid" data-group="sea"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap catch">
+    <div class="reveal">
+      <span class="eyebrow">CMFRI · 2024</span>
+      <h2 style="font-size:clamp(2rem,4vw,2.8rem);margin:14px 0">മത്തി വീണ്ടും<br>ഒന്നാമത്</h2>
+      <p style="color:var(--ink2)">2024-ൽ കേരളത്തിന്റെ കടൽ മീൻപിടിത്തം 6.10 ലക്ഷം ടൺ ആയിരുന്നു. 2023-ലെ 6.33 ലക്ഷം ടണ്ണിനെക്കാൾ അല്പം കുറവ്. എങ്കിലും മത്തി 7.6% വർധിച്ച് ഏറ്റവും കൂടുതൽ പിടിച്ച ഇനമായി. 2021-ൽ പതിറ്റാണ്ടുകളിലെ ഏറ്റവും താഴ്ന്ന നിലയിലേക്ക് ഇടിഞ്ഞ മത്തിയുടെ തിരിച്ചുവരവ് തീരദേശത്തിന് വലിയ ആശ്വാസമാണ്.</p>
+    </div>
+    <div class="reveal">
+      <div class="bars" role="list" aria-label="2024-ൽ കേരളത്തിൽ ഏറ്റവും കൂടുതൽ പിടിച്ച അഞ്ച് ഇനങ്ങൾ (ടൺ)">
+        <div class="bar" role="listitem" style="--w:100%"><div class="lab"><b>മത്തി</b><span>1,49,000 ടൺ</span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" role="listitem" style="--w:41.3%"><div class="lab"><b>അയല</b><span>61,490 ടൺ</span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" role="listitem" style="--w:30%"><div class="lab"><b>ചെമ്മീൻ (പെനിയിഡ്)</b><span>44,630 ടൺ</span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" role="listitem" style="--w:29.8%"><div class="lab"><b>നത്തോലി</b><span>44,440 ടൺ</span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" role="listitem" style="--w:22.7%"><div class="lab"><b>കിളിമീൻ</b><span>33,890 ടൺ</span></div><div class="track"><div class="fill"></div></div></div>
+      </div>
+      <p class="note">ഉറവിടം: CMFRI, ഇന്ത്യയിലെ കടൽ മത്സ്യ ലഭ്യത റിപ്പോർട്ട് 2024. ഇന്ത്യയുടെ ആകെ കടൽ മീൻപിടിത്തം 34.5 ലക്ഷം ടൺ.</p>
+    </div>
+  </div>
+</section>
+
+<section id="river" class="river">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow green">പുഴകളിൽ നിന്നും കായലുകളിൽ നിന്നും</span>
+      <h2>പുഴ · കായൽ മത്സ്യങ്ങൾ</h2>
+      <p>പശ്ചിമഘട്ടത്തിൽ നിന്നൊഴുകുന്ന പുഴകളും വേമ്പനാട്, അഷ്ടമുടി പോലുള്ള കായലുകളും ഉപ്പും ശുദ്ധജലവും കലരുന്ന അഴിമുഖങ്ങളും ചേർന്ന് അപൂർവമായ ഒരു ജൈവലോകം ഒരുക്കുന്നു. കേരളത്തിലെ ശുദ്ധജല മത്സ്യങ്ങളിൽ ഏകദേശം 30% ലോകത്ത് മറ്റെവിടെയും കാണാത്തവയാണ്.</p>
+    </div>
+    <div class="grid" data-group="river"></div>
+  </div>
+</section>
+
+<section id="karimeen">
+  <div class="wrap feature">
+    <div class="ph reveal"><img src="assets/karimeen.jpg" alt="കരിമീൻ" loading="lazy"><small data-credit="karimeen"></small></div>
+    <div class="reveal">
+      <span class="eyebrow green">സംസ്ഥാന മത്സ്യം</span>
+      <h2>കരിമീൻ</h2>
+      <p>2010 ജൂലൈയിലാണ് കരിമീനെ (<i>Etroplus suratensis</i>) കേരളം ഔദ്യോഗിക മത്സ്യമായി പ്രഖ്യാപിച്ചത്. 2010–11 “കരിമീൻ വർഷം” ആയി ആചരിച്ചു. പച്ചകലർന്ന ശരീരത്തിലെ മുത്തുപോലുള്ള പുള്ളികളാണ് ഇംഗ്ലീഷിൽ “പേൾ സ്പോട്ട്” എന്ന പേരിന് കാരണം.</p>
+      <p>ഉപ്പുവെള്ളത്തിലും ശുദ്ധജലത്തിലും ഒരുപോലെ ജീവിക്കും. മാതാപിതാക്കൾ ഇരുവരും ചേർന്ന് മുട്ടകൾക്കും കുഞ്ഞുങ്ങൾക്കും കാവലിരിക്കുന്നു. വാഴയിലയിൽ പൊതിഞ്ഞ് ചുട്ടെടുക്കുന്ന കരിമീൻ പൊള്ളിച്ചത് കുട്ടനാടിന്റെ രുചിമുദ്രയാണ്.</p>
+      <div class="facts">
+        <div><b>2010</b><span>സംസ്ഥാന മത്സ്യമായി പ്രഖ്യാപനം</span></div>
+        <div><b>വേമ്പനാട്</b><span>പ്രധാന ആവാസം: കായലുകളും അഴിമുഖങ്ങളും</span></div>
+        <div><b>ഇരുവരും</b><span>മാതാപിതാക്കൾ ചേർന്ന് കുഞ്ഞുങ്ങളെ നോക്കും</span></div>
+        <div><b>പൊള്ളിച്ചത്</b><span>വാഴയിലയിൽ ചുട്ടെടുക്കുന്ന തനത് വിഭവം</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chakara" class="chakara">
+  <div class="wrap two">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--coral)">കടലിന്റെ സമ്മാനം</span>
+      <h2 style="font-size:clamp(2rem,4vw,3rem);margin:14px 0">ചാകര</h2>
+      <p>മൺസൂൺ കാലത്ത് ആലപ്പുഴയിലെ പുറക്കാട്, തോട്ടപ്പള്ളി ഭാഗങ്ങളിൽ കടൽ പെട്ടെന്ന് ശാന്തമാകും. തീരത്തോട് ചേർന്ന് കുഴഞ്ഞ ചെളി ഒരു തിട്ടയായി രൂപപ്പെടുന്നതാണ് കാരണം. തിരമാലകൾ അടങ്ങിയ ആ “ചെളിത്തിട്ട”യിലേക്ക് ചെമ്മീനും മത്തിയും അയലയും കൂട്ടമായി എത്തും. ഇതാണ് ചാകര.</p>
+      <p>ട്രോളിംഗ് നിരോധന കാലത്ത് പരമ്പരാഗത വള്ളക്കാർക്ക് ചാകര ഒരു അനുഗ്രഹമാണ്. തകഴിയുടെ “ചെമ്മീൻ” നോവലിലും ചാകരയുടെ ആവേശം നിറഞ്ഞു നിൽക്കുന്നു. പക്ഷേ തീരത്തിന്റെ മാറ്റങ്ങളും കാലാവസ്ഥാവ്യതിയാനവും കാരണം ചാകര ഇപ്പോൾ പഴയതുപോലെ പതിവില്ല.</p>
+      <p class="quote">കടൽ ശാന്തമാകുന്ന ദിവസം കരയിൽ ഉത്സവമാണ്.</p>
+    </div>
+    <div class="reveal">
+      <div class="cal">
+        <h3>മീൻപിടിത്ത കലണ്ടർ</h3>
+        <div class="months">
+          <div>ജന</div><div>ഫെബ്</div><div>മാർ</div><div>ഏപ്രി</div><div>മേയ്</div>
+          <div class="ban mon">ജൂൺ</div><div class="ban mon">ജൂലൈ</div><div class="mon">ഓഗ</div><div class="mon">സെപ്</div>
+          <div>ഒക്ടോ</div><div>നവം</div><div>ഡിസം</div>
+        </div>
+        <div class="legend">
+          <span><i style="background:repeating-linear-gradient(135deg,#fde3dc 0 4px,#fbd2c7 4px 8px)"></i>ട്രോളിംഗ് നിരോധനം (ജൂൺ 9/10 – ജൂലൈ 31)</span>
+          <span><i style="background:#cfe7f0"></i>മൺസൂൺ, ചാകര സാധ്യത</span>
+        </div>
+        <div class="rules">
+          <div class="rule"><b>52</b><span>ദിവസത്തെ ട്രോളിംഗ് നിരോധനം. 1988 മുതൽ എല്ലാ വർഷവും, മീനുകൾ മുട്ടയിടുന്ന മൺസൂൺ കാലത്ത്. പരമ്പരാഗത വള്ളങ്ങൾക്ക് ഇളവുണ്ട്.</span></div>
+          <div class="rule"><b>58</b><span>ഇനങ്ങൾക്ക് പിടിക്കാവുന്ന കുറഞ്ഞ വലുപ്പം (MLS) നിശ്ചയിച്ച ഏക സംസ്ഥാനം കേരളമാണ് (2017). ഉദാ: മത്തി 10 സെ.മീ, അയല 14 സെ.മീ.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="misskerala">
+  <div class="wrap conserve">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--coral)">സംരക്ഷിക്കേണ്ട സൗന്ദര്യം</span>
+      <h2 style="font-size:clamp(2rem,4vw,3rem);margin:14px 0">മിസ് കേരള</h2>
+      <p>നീളത്തിൽ ഒരു കടുംചുവപ്പ് വരയും കറുത്ത വരയും, വാലിൽ മഞ്ഞയും കറുപ്പും. ഡെനിസൺ ബാർബ് (<i>Sahyadria denisonii</i>) എന്ന ഈ കുഞ്ഞുമീൻ ലോകമെമ്പാടുമുള്ള അക്വേറിയങ്ങളിൽ “മിസ് കേരള” എന്ന പേരിൽ പ്രശസ്തയാണ്.</p>
+      <p>ആ പ്രശസ്തി തന്നെയാണ് വിനയായത്. കയറ്റുമതിക്കായി പുഴകളിൽ നിന്ന് വൻതോതിൽ പിടിച്ചതോടെ എണ്ണം കുത്തനെ കുറഞ്ഞു. ഏകദേശം ഒൻപത് പുഴകളിൽ മാത്രമാണ് ഇപ്പോൾ ഇവയുള്ളത്. ചാലക്കുടിപ്പുഴയിൽ മാത്രം കാണുന്ന ഒരു സഹോദര ഇനവുമുണ്ട് (<i>S. chalakkudiensis</i>).</p>
+      <div class="status" aria-label="IUCN നില: വംശനാശഭീഷണി (Endangered)">
+        <span>LC</span><span>NT</span><span>VU</span><span class="on">EN</span><span>CR</span>
+      </div>
+      <p style="font-size:.85rem">IUCN ചുവപ്പുപട്ടികയിൽ 2009-ൽ “Vulnerable”, 2015 മുതൽ “Endangered”. കേരളം ഇവയെ പിടിക്കുന്നതിനും കയറ്റുമതിക്കും നിയന്ത്രണം ഏർപ്പെടുത്തി.</p>
+    </div>
+    <div class="ph reveal"><img src="assets/misskerala.jpg" alt="മിസ് കേരള (ഡെനിസൺ ബാർബ്)" loading="lazy"><small data-credit="misskerala"></small></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">അടുക്കളയിൽ നിന്ന്</span>
+      <h2>മീനില്ലാതെ എന്തൂണ്?</h2>
+      <p>ഓരോ പ്രദേശത്തിനും അതിന്റേതായ മീൻ രുചിയുണ്ട്. കുടംപുളിയിട്ട ചുവന്ന കറി മുതൽ തേങ്ങാപ്പാലിലെ മോളി വരെ.</p>
+    </div>
+    <div class="plate">
+      <div class="dish reveal"><em>🍲</em><h3>മത്തിക്കറി</h3><p>കുടംപുളിയും മുളകും ചേർത്ത് മൺചട്ടിയിൽ. പിറ്റേന്നാണ് കൂടുതൽ രുചി.</p></div>
+      <div class="dish reveal"><em>🌿</em><h3>കരിമീൻ പൊള്ളിച്ചത്</h3><p>മസാല പുരട്ടി വാഴയിലയിൽ പൊതിഞ്ഞ് ചുട്ടെടുക്കുന്ന കുട്ടനാടൻ വിഭവം.</p></div>
+      <div class="dish reveal"><em>🥥</em><h3>മീൻ മോളി</h3><p>നെയ്മീനോ ആവോലിയോ തേങ്ങാപ്പാലിൽ, മഞ്ഞളും പച്ചമുളകും ചേർത്ത്.</p></div>
+      <div class="dish reveal"><em>🔥</em><h3>അയല പൊരിച്ചത്</h3><p>മുളകുപൊടി പുരട്ടി വെളിച്ചെണ്ണയിൽ. ചോറിനൊപ്പം ഒന്നാന്തരം.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="sources">
+  <div class="wrap cols">
+    <div>
+      <h2>ഉറവിടങ്ങൾ</h2>
+      <ul>
+        <li>CMFRI: ഇന്ത്യയിലെ കടൽ മത്സ്യ ലഭ്യത 2024 (Annual Marine Fish Landings)</li>
+        <li>Bijukumar &amp; Raghavan (2015), Journal of Threatened Taxa: കേരളത്തിലെ മത്സ്യങ്ങളുടെ പട്ടിക</li>
+        <li>കേരള ഫിഷറീസ് വകുപ്പ്: ട്രോളിംഗ് നിരോധനം, മിനിമം ലീഗൽ സൈസ് (2017)</li>
+        <li>കേരള സർക്കാർ: സംസ്ഥാന മത്സ്യ പ്രഖ്യാപനം (2010)</li>
+        <li>IUCN Red List: <i>Sahyadria denisonii</i></li>
+        <li>Wikipedia, Onmanorama, Mongabay India</li>
+      </ul>
+    </div>
+    <div>
+      <h2>ഫോട്ടോകൾ</h2>
+      <ul id="credits"></ul>
+    </div>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  <span>© 2026 · കേരളത്തിലെ മത്സ്യങ്ങൾ. ഫോട്ടോകൾ Wikimedia Commons, അതത് ലൈസൻസ് പ്രകാരം.</span>
+  <a class="xs" href="#top" aria-label="Crafted by Xtract Studio">
+    <span class="xs-badge"><img src="assets/xtract-logo.png" alt="Xtract Studio"></span>
+    <span><small>Crafted by</small><strong>Xtract Studio</strong></span>
+  </a>
+</div></footer>
+
+<dialog id="dlg">
+  <button class="x" aria-label="അടയ്ക്കുക">×</button>
+  <img alt="">
+  <div class="in2"><h3></h3><div class="en"></div><p></p><div class="cr"></div></div>
+</dialog>
+
+<script>
+const CREDITS = {"mathi": {"sci": "Sardinella longiceps", "artist": "Nithin bolar k", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Indian_Oil_Sardine.JPG"}, "ayala": {"sci": "Rastrelliger kanagurta", "artist": "Jean-Lou Justine", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Rastrelliger_kanagurta_JNC2855.JPG"}, "neymeen": {"sci": "Scomberomorus commerson", "artist": "Tristan Wang570", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:A_catch_of_Narrow-banded_Spanish_Mackerel.jpg"}, "avoli": {"sci": "Pampus argenteus", "artist": "Biswarup Ganguly", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Pampus_argenteus_20020400.jpg"}, "choora": {"sci": "Katsuwonus pelamis", "artist": "cotterh", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Katsuwonus_pelamis_Dominican_Republic.jpg"}, "natholi": {"sci": "Stolephorus", "artist": "Gihan Jayaweera", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Stolephorus_indicus_(larger_specimens)_with_commerson%27s_anchovy_(smaller_specimens)_in_a_lab.jpg"}, "chempalli": {"sci": "Lutjanus argentimaculatus", "artist": "Fanchon Varenne (IFREMER, Délégation océan Indien (DOI), Département Ressources ", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Vivaneau_des_mangroves_(Lutjanus_argentimaculatus)_(Ifremer_00761-87296).jpg"}, "kilimeen": {"sci": "Nemipterus japonicus", "artist": "Vis M", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Kilimeen_Threadfin_breams.jpg"}, "vaala": {"sci": "Trichiurus lepturus", "artist": "Lucyin", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ary_sem6a_pexhon-cingue.jpg"}, "motha": {"sci": "Rachycentron canadum", "artist": "Jorge Alarcon or Dr. Daniel Benetti", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Rachycentron_canadum.jpg"}, "karimeen": {"sci": "Etroplus suratensis", "artist": "Navaneeth Sini George", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Etroplus_suratensis_324429207.jpg"}, "varal": {"sci": "Channa striata", "artist": "Wie146", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Gabus_070909_0074_rwg.jpg"}, "kaari": {"sci": "Heteropneustes fossilis", "artist": "Maxim Gavrilyuk", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Heteropneustes_fossilis.jpg"}, "kalanji": {"sci": "Lates calcarifer", "artist": "Nick Thorne at English Wikipedia", "lic": "CC BY 2.5", "page": "https://commons.wikimedia.org/wiki/File:Barramundi.jpg"}, "pallathi": {"sci": "Pseudetroplus maculatus", "artist": "Raghu.kuttan", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Etroplus_Maculatus.JPG"}, "thirutha": {"sci": "Mugil cephalus", "artist": "Diego Delso", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Muble_(Chelon_labrosus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-10,_DD_48.jpg"}, "manjakoori": {"sci": "Horabagrus brachysoma", "artist": "Jan Joseph George", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:The_Manjakoori_(Sun_Catfish)_from_the_Chalakudy_River,_Kerala.jpg"}, "misskerala": {"sci": "Sahyadria denisonii", "artist": "H. Zell", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Puntius_denisonii_-_Wilhelma_01.jpg"}, "aattuvaala": {"sci": "Wallago attu", "artist": "Rejoice Gassah", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Wallago_attu_71095517.jpg"}, "poomeen": {"sci": "Chanos chanos", "artist": "Wiki Farazi", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Susu_at_Giant_Hypermarket_Kota_Damansara_20230203_105744.jpg"}, "kera": {"sci": "Thunnus albacares", "artist": "OAR/National Undersea Research Program (NURP)", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Yellowfin_tuna_nurp.jpg"}, "olameen": {"sci": "Istiophorus platypterus", "artist": "Wikimedia Commons illustration", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Istiophorus_platypterus.jpg"}, "cheelavu": {"sci": "Sphyraena jello", "artist": "Rickard Zerpe", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Pickhandle_barracuda_(Sphyraena_jello).jpg"}, "para": {"sci": "Caranx ignobilis", "artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Caranx_ignobilis.jpg"}, "kora": {"sci": "Otolithes ruber", "artist": "Dinh D. Tran", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:OtolithRuberDinhDTran.jpg"}, "mullan": {"sci": "Leiognathus equula", "artist": "タウナギ", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Leiognathus_equula_Churaumi.jpg"}, "etta": {"sci": "Netuma thalassina", "artist": "Hamid Badar Osmany", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Netuma_thalassina.png"}, "manthal": {"sci": "Cynoglossus sp.", "artist": "Jerome Huet (IFREMER, Délégation océan Indien (DOI), Département Ressources Biol", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Poisson_plat_(Cynoglossus)_(Ifremer_00763-87454).jpg"}, "kolan": {"sci": "Tylosurus crocodilus", "artist": "Philippe Bourjon", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Tylosurus_crocodilus_crocodilus_R%C3%A9union.jpg"}, "kalava": {"sci": "Epinephelus coioides", "artist": "Bruce Deagle", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Epinephelus_coioides_129018144.jpg"}, "sravu": {"sci": "Scoliodon laticaudus", "artist": "iNaturalist user (CC0)", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Spadenose_Shark_imported_from_iNaturalist_photo_349834758_on_7_April_2024.jpg"}, "thirandi": {"sci": "Maculabatis gerrardi", "artist": "Matters of Grey from San Diego, United States", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Whipray_mandalay_bay3.jpg"}, "karuthaavoli": {"sci": "Parastromateus niger", "artist": "Hamid Badar Osmany", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Parastromateus_niger_Pakistan.jpg"}, "paravameen": {"sci": "Cheilopogon sp.", "artist": "Dieno", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:C.pinnatibarbatus.jpg"}, "katla": {"sci": "Catla catla", "artist": "Khalid Mahmood", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Catla_catla.JPG"}, "rohu": {"sci": "Labeo rohita", "artist": "Khalid Mahmood", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Labeo_rohita.JPG"}, "thilapia": {"sci": "Oreochromis mossambicus", "artist": "Greg Hume", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Oreochromis_mossambicus.JPG"}, "mushi": {"sci": "Clarias magur", "artist": "MGB_CEE", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:%E0%A4%B5%E0%A4%BE%E0%A4%97%E0%A5%81%E0%A4%B0_Wagur.jpg"}, "kuyil": {"sci": "Tor khudree", "artist": "Firos_ak", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Kuyil_Fish.jpg"}, "paral": {"sci": "Dawkinsia filamentosa", "artist": "Manojk", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%AA%E0%B5%82%E0%B4%B5%E0%B4%BE%E0%B4%B2%E0%B4%BF%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%B0%E0%B5%BD_(Puntius_filamentosus)_From_Arattupuzha.jpg"}, "aarakan": {"sci": "Mastacembelus armatus", "artist": "Adolsomee", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Tire_Track_Eel.jpg"}, "poolan": {"sci": "Ompok bimaculatus", "artist": "Nilesh Heda", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Ompok_bimaculatus.JPG"}, "karippidi": {"sci": "Anabas testudineus", "artist": "Dr. M. Shahadat Hossain", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:A_testudineus.jpg"}, "manathukanni": {"sci": "Aplocheilus lineatus", "artist": "Christopher", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Aplocheilus_lineatus_68014539.jpg"}, "petha": {"sci": "Dichotomyctere fluviatilis", "artist": "H. Zell", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Dichotomyctere_fluviatilis_-_Karlsruhe_Zoo_01.jpg"}};
+
+const FISH = [
+ {k:"mathi",g:"sea",ml:"മത്തി",alt:"ചാള",en:"Indian oil sardine",tag:"ഒന്നാം സ്ഥാനം",
+  p:"കേരളത്തിന്റെ സ്വന്തം മീൻ. 2024-ൽ 1.49 ലക്ഷം ടണ്ണുമായി ഏറ്റവും കൂടുതൽ പിടിച്ച ഇനം.",
+  x:"തീരക്കടലിൽ വലിയ കൂട്ടങ്ങളായി നീന്തും. ഒമേഗ-3 കൊഴുപ്പിന്റെ കലവറ. വില കുറഞ്ഞതും പോഷകസമൃദ്ധവുമായതിനാൽ “പാവങ്ങളുടെ മീൻ” എന്നും വിളിപ്പേര്. എൽ നിനോ പോലുള്ള കടൽ മാറ്റങ്ങൾ ഇതിന്റെ ലഭ്യതയെ വല്ലാതെ ബാധിക്കുന്നു."},
+ {k:"ayala",g:"sea",ml:"അയല",en:"Indian mackerel",tag:"രണ്ടാമൻ",
+  p:"മത്തി കഴിഞ്ഞാൽ ഏറ്റവും കൂടുതൽ പിടിക്കുന്ന മീൻ. 2024-ൽ 61,490 ടൺ.",
+  x:"ശരീരത്തിൽ നേർത്ത ഇരുണ്ട വരകൾ. തീരത്തോട് ചേർന്ന് കൂട്ടമായി കാണും. അയല പൊരിച്ചതും അയലക്കറിയും മലയാളി വീടുകളിലെ പതിവുരുചി. പിടിക്കാവുന്ന കുറഞ്ഞ വലുപ്പം 14 സെ.മീ."},
+ {k:"neymeen",g:"sea",ml:"നെയ്മീൻ",alt:"അയക്കൂറ",en:"Seer fish / King mackerel",tag:"മീനുകളുടെ രാജാവ്",
+  p:"മുള്ളു കുറഞ്ഞ ഉറച്ച മാംസം. വറുക്കാനും കറിക്കും ഒരുപോലെ പ്രിയം.",
+  x:"വേഗത്തിൽ നീന്തുന്ന വേട്ടക്കാരൻ. വിപണിയിലെ ഏറ്റവും വിലയേറിയ മീനുകളിൽ ഒന്ന്. മലബാറിൽ “അയക്കൂറ” എന്നും പേര്. മീൻ മോളിക്കും നെയ്മീൻ ഫ്രൈക്കും ഏറെ ഉപയോഗിക്കുന്നു."},
+ {k:"avoli",g:"sea",ml:"ആവോലി",en:"Silver pomfret",tag:"വിരുന്നുമേശയിൽ",
+  p:"പരന്ന, വെള്ളിനിറമുള്ള ശരീരം. വിലയേറിയ ഇനം.",
+  x:"വശങ്ങളിൽ നിന്ന് അമർന്ന, വട്ടത്തിലുള്ള ശരീരം. മുള്ളു കുറവ്, മൃദുവായ മാംസം. ആവോലി വറുത്തത് വിരുന്നുകളിലെ താരം. കറുത്ത ആവോലി (Black pomfret) മറ്റൊരു ഇനമാണ്."},
+ {k:"choora",g:"sea",ml:"ചൂര",en:"Skipjack tuna",tag:"ആഴക്കടൽ",
+  p:"ആഴക്കടലിലെ വേഗക്കാരൻ. ചൂരക്കറി മലബാറിലും ലക്ഷദ്വീപിലും പ്രശസ്തം.",
+  x:"ടോർപിഡോ ആകൃതിയിലുള്ള ശരീരം, വയറ്റിൽ നീളൻ ഇരുണ്ട വരകൾ. ചൂണ്ടയും ഗിൽ നെറ്റും ഉപയോഗിച്ച് പിടിക്കുന്നു. ലക്ഷദ്വീപിലെ “മാസ്” (ഉണക്ക ചൂര) പ്രശസ്തം."},
+ {k:"natholi",g:"sea",ml:"നത്തോലി",alt:"കൊഴുവ",en:"Anchovy",tag:"കുഞ്ഞൻ, കൂട്ടമായി",
+  p:"ചെറുതെങ്കിലും വലിയ കൂട്ടങ്ങൾ. 2024-ൽ 44,440 ടൺ.",
+  x:"വശത്ത് വെള്ളിനിറമുള്ള ഒരു വരയുള്ള കുഞ്ഞുമീൻ. വറുത്തും ഉണക്കിയും തേങ്ങ അരച്ച് “പീര”യാക്കിയും കഴിക്കുന്നു. കടലിലെ ആഹാരശൃംഖലയിലെ പ്രധാന കണ്ണി."},
+ {k:"chempalli",g:"sea",ml:"ചെമ്പല്ലി",en:"Mangrove red snapper",tag:"പാറക്കെട്ടുകളിൽ",
+  p:"ചുവപ്പുരാശിയുള്ള ശരീരം. പാറക്കെട്ടുകളിലും അഴിമുഖങ്ങളിലും.",
+  x:"കുഞ്ഞുങ്ങൾ കണ്ടൽക്കാടുകളിലും അഴിമുഖങ്ങളിലും വളരുന്നു, മുതിർന്നവ കടലിലെ പാറക്കെട്ടുകളിലേക്ക് മാറുന്നു. കൂട് കൃഷിക്ക് (cage farming) അനുയോജ്യമായ വിലയേറിയ ഇനം."},
+ {k:"kilimeen",g:"sea",ml:"കിളിമീൻ",en:"Threadfin bream",tag:"ട്രോൾ വലയിൽ",
+  p:"പിങ്ക് നിറവും മഞ്ഞ വരകളും. 2024-ൽ 33,890 ടൺ.",
+  x:"വാലിന്റെ മുകളറ്റത്ത് നീണ്ട ഒരു നൂല് (threadfin) ഉള്ളതിനാലാണ് ഇംഗ്ലീഷ് പേര്. കടലിന്റെ അടിത്തട്ടിൽ ജീവിക്കുന്ന ഇവ ട്രോൾ വലകളിലെ പ്രധാന ഇനമാണ്. വറുക്കാൻ ഏറെ രുചികരം."},
+ {k:"vaala",g:"sea",ml:"വാള",en:"Largehead hairtail / Ribbonfish",tag:"വെള്ളിവാൾ",
+  p:"വാളുപോലെ നീണ്ട, ചെതുമ്പലില്ലാത്ത വെള്ളിശരീരം.",
+  x:"ഒന്നര മീറ്ററോളം നീളം വരും, പക്ഷേ വളരെ മെലിഞ്ഞത്. കൂർത്ത പല്ലുകളുള്ള വേട്ടക്കാരൻ. ഉണക്കമീനായും കയറ്റുമതിക്കും പ്രധാനം."},
+ {k:"motha",g:"sea",ml:"മോത",en:"Cobia",tag:"കൂട് കൃഷി",
+  p:"രണ്ട് മീറ്ററോളം വളരുന്ന വലിയ മീൻ. കടലിലെ കൂട് കൃഷിയുടെ താരം.",
+  x:"സ്രാവിനോട് സാമ്യമുള്ള നീണ്ട ശരീരം. വളരെ വേഗം വളരുന്നതിനാൽ CMFRI കടലിലെ കൂട് കൃഷിക്ക് പ്രോത്സാഹിപ്പിക്കുന്ന ഇനമാണ്. ഉറച്ച വെളുത്ത മാംസം."},
+
+ {k:"kera",g:"sea",ml:"കേര",en:"Yellowfin tuna",tag:"ആഴക്കടൽ",
+  p:"മഞ്ഞ ചിറകുകളുള്ള വലിയ ട്യൂണ. ആഴക്കടലിൽ ചൂണ്ടയിട്ടും പിടിക്കുന്നു.",
+  x:"രണ്ട് മീറ്ററോളം വളരും. ചിറകുകളിലെയും വാലിനടുത്തെയും തിളക്കമുള്ള മഞ്ഞനിറമാണ് പേരിന് കാരണം. കയറ്റുമതിക്കും സാഷിമി വിപണിക്കും വിലയേറിയ ഇനം."},
+ {k:"olameen",g:"sea",ml:"ഓലമീൻ",en:"Indo-Pacific sailfish",tag:"അതിവേഗക്കാരൻ",
+  p:"പായ്മരം പോലുള്ള വലിയ മുതുകുചിറകും കുന്തംപോലുള്ള മൂക്കും.",
+  x:"ലോകത്തിലെ ഏറ്റവും വേഗമേറിയ മീനുകളിൽ ഒന്ന്. ഓല പോലെ വിരിയുന്ന മുതുകുചിറകാണ് മലയാളം പേരിന് പിന്നിൽ. മീൻകൂട്ടങ്ങളെ വളഞ്ഞ് മൂക്കുകൊണ്ട് അടിച്ചാണ് ഇര പിടിക്കുന്നത്."},
+ {k:"cheelavu",g:"sea",ml:"ചീലാവ്",en:"Pickhandle barracuda",tag:"കൂർത്ത പല്ലുകൾ",
+  p:"നീണ്ട ശരീരവും കത്തിപോലുള്ള പല്ലുകളുമുള്ള വേട്ടക്കാരൻ.",
+  x:"പാറക്കെട്ടുകൾക്കും തീരക്കടലിനും ചുറ്റും കൂട്ടമായി കാണും. വേഗത്തിൽ കുതിച്ച് ഇര പിടിക്കും. ഉറച്ച മാംസം; കറിക്കും വറുക്കാനും നല്ലത്."},
+ {k:"para",g:"sea",ml:"പാര",en:"Giant trevally",tag:"കരുത്തൻ",
+  p:"ആഴക്കടലിലെ കരുത്തൻ. ചൂണ്ടക്കാരുടെ ഇഷ്ട ഇനം.",
+  x:"ഒന്നര മീറ്ററിലധികം വളരും. ഉയർന്ന നെറ്റിയും വെള്ളിനിറമുള്ള ശരീരവും. പവിഴപ്പുറ്റുകൾക്കും പാറക്കെട്ടുകൾക്കും ചുറ്റും ഒറ്റയ്ക്കോ ചെറുകൂട്ടങ്ങളായോ വേട്ടയാടും."},
+ {k:"kora",g:"sea",ml:"കോര",en:"Tigertooth croaker",tag:"ശബ്ദിക്കുന്ന മീൻ",
+  p:"വായു സഞ്ചി ഉപയോഗിച്ച് “കരയുന്ന” ശബ്ദമുണ്ടാക്കുന്ന മീൻ.",
+  x:"വായ്ക്കുള്ളിൽ കടുവയുടേതുപോലുള്ള രണ്ട് കോമ്പല്ലുകൾ. ചെളിയുള്ള തീരക്കടലിൽ ട്രോൾ വലകളിൽ ധാരാളം. ഉണക്കമീനായും വിപണിയിലെത്തുന്നു."},
+ {k:"mullan",g:"sea",ml:"മുള്ളൻ",en:"Ponyfish / Silverbelly",tag:"വെളിച്ചം തരും",
+  p:"പരന്ന, വഴുവഴുപ്പുള്ള ചെറിയ വെള്ളിമീൻ.",
+  x:"ശരീരത്തിനുള്ളിൽ വെളിച്ചം പുറപ്പെടുവിക്കുന്ന ബാക്ടീരിയകളുള്ള ഒരു അവയവമുണ്ട്. ചെറിയ മുള്ളുകൾ കാരണമാണ് മലയാളം പേര്. മുള്ളൻ വറുത്തതും ഉണക്കിയതും തീരദേശത്തെ പതിവുരുചി."},
+ {k:"etta",g:"sea",ml:"ഏട്ട",en:"Giant sea catfish",tag:"വായിൽ മുട്ട",
+  p:"കടലിലെ വലിയ ക്യാറ്റ്ഫിഷ്. ആൺമീൻ മുട്ടകൾ വായിൽ സൂക്ഷിക്കും.",
+  x:"മീശപോലുള്ള സ്പർശിനികളും ചിറകുകളിൽ കൂർത്ത മുള്ളുകളും. മുട്ട വിരിയുന്നത് വരെ ആൺമീൻ ആഹാരം പോലും കഴിക്കാതെ വായിൽ സൂക്ഷിക്കുന്നു. അഴിമുഖങ്ങളിലും കാണാം."},
+ {k:"manthal",g:"sea",ml:"മാന്തൾ",alt:"നാക്കുമീൻ",en:"Tongue sole",tag:"പരന്ന മീൻ",
+  p:"നാക്കുപോലെ പരന്ന ശരീരം. രണ്ട് കണ്ണുകളും ഒരേ വശത്ത്.",
+  x:"കുഞ്ഞായിരിക്കുമ്പോൾ മറ്റു മീനുകളെപ്പോലെയാണ്. വളരുമ്പോൾ ഒരു കണ്ണ് മറുവശത്തേക്ക് നീങ്ങി, കടലിന്റെ അടിത്തട്ടിൽ മണലിൽ ഒളിച്ച് കിടക്കും. മാന്തൾ വറുത്തത് ഏറെ പ്രിയം."},
+ {k:"kolan",g:"sea",ml:"കോലാൻ",en:"Houndfish / Needlefish",tag:"നീണ്ട കൊക്ക്",
+  p:"കോലുപോലെ നീണ്ട ശരീരവും കൂർത്ത കൊക്കും.",
+  x:"ജലോപരിതലത്തോട് ചേർന്ന് നീന്തും, വെളിച്ചം കണ്ടാൽ വെള്ളത്തിന് മുകളിലൂടെ ചാടിക്കുതിക്കും. എല്ലുകൾക്ക് പച്ചനിറമാണ്. കോലാൻ കറി മലബാറിൽ പ്രശസ്തം."},
+ {k:"kalava",g:"sea",ml:"കലവ",en:"Orange-spotted grouper",tag:"കൂട് കൃഷി",
+  p:"ഓറഞ്ച് പുള്ളികളുള്ള തടിച്ച പാറമീൻ.",
+  x:"പാറക്കെട്ടുകളിലും അഴിമുഖങ്ങളിലും ഒളിച്ചിരുന്ന് ഇര പിടിക്കും. പെൺമീനായി ജനിച്ച് പ്രായമാകുമ്പോൾ ആൺമീനായി മാറുന്ന സ്വഭാവമുണ്ട്. കായലിലെ കൂട് കൃഷിക്ക് പ്രിയപ്പെട്ട വിലയേറിയ ഇനം."},
+ {k:"sravu",g:"sea",ml:"സ്രാവ്",en:"Spadenose shark",tag:"ചെറിയ സ്രാവ്",
+  p:"തീരക്കടലിലെ ചെറിയ സ്രാവ്. സ്രാവ് പുട്ട് പ്രശസ്തം.",
+  x:"മൺവെട്ടിപോലെ പരന്ന മൂക്ക്. ഒരു മീറ്ററിൽ താഴെ മാത്രം വളരുന്ന ഈ സ്രാവ് കുഞ്ഞുങ്ങളെ പ്രസവിക്കുകയാണ് ചെയ്യുന്നത്. സ്രാവുകൾ പതുക്കെ മാത്രം പെരുകുന്നതിനാൽ അമിത മീൻപിടിത്തം വലിയ ഭീഷണിയാണ്."},
+ {k:"thirandi",g:"sea",ml:"തിരണ്ടി",en:"Whitespotted whipray",tag:"വിഷമുള്ളുള്ള വാൽ",
+  p:"പരന്ന ശരീരവും ചാട്ടപോലുള്ള നീണ്ട വാലും.",
+  x:"കടലിന്റെ അടിത്തട്ടിൽ മണലിൽ പുതഞ്ഞ് കിടക്കും. വാലിലെ മുള്ളിൽ വിഷമുണ്ട്. ചിറകുകൾ വീശി പറക്കുന്നതുപോലെയാണ് നീന്തൽ. തിരണ്ടിക്കറിയും തിരണ്ടി പീരയും തീരദേശ വിഭവങ്ങൾ."},
+ {k:"karuthaavoli",g:"sea",ml:"കറുത്ത ആവോലി",en:"Black pomfret",tag:"വിരുന്നുമേശയിൽ",
+  p:"വെള്ളി ആവോലിയുടെ ഇരുണ്ട ബന്ധു. വറുക്കാൻ ഉത്തമം.",
+  x:"ചാരം കലർന്ന ഇരുണ്ട ശരീരം, വലുതാകുമ്പോൾ വയറ്റിലെ ചിറകുകൾ ഇല്ലാതാകും. തീരക്കടലിൽ കൂട്ടമായി കാണും. വെള്ളി ആവോലിയെക്കാൾ വില കുറവ്, രുചിയിൽ ഒട്ടും പിന്നിലല്ല."},
+ {k:"paravameen",g:"sea",ml:"പറവമീൻ",en:"Flying fish",tag:"പറക്കും മീൻ",
+  p:"ചിറക് വിടർത്തി വെള്ളത്തിന് മുകളിലൂടെ തെന്നിപ്പറക്കും.",
+  x:"വലിയ മുൻചിറകുകൾ വിടർത്തി, വാൽ ശക്തിയായി വീശി വെള്ളത്തിൽ നിന്ന് ഉയർന്ന്, പല മീറ്റർ ദൂരം തെന്നിപ്പറക്കും. വലിയ മീനുകളിൽ നിന്ന് രക്ഷപ്പെടാനുള്ള വിദ്യയാണിത്."},
+
+ {k:"karimeen",g:"river",ml:"കരിമീൻ",en:"Pearl spot / Green chromide",tag:"സംസ്ഥാന മത്സ്യം",
+  p:"കേരളത്തിന്റെ ഔദ്യോഗിക മത്സ്യം (2010). കായലുകളിലെ രുചിതാരം.",
+  x:"ഉപ്പുവെള്ളത്തിലും ശുദ്ധജലത്തിലും ജീവിക്കും. മാതാപിതാക്കൾ ചേർന്ന് കുഞ്ഞുങ്ങളെ സംരക്ഷിക്കുന്നു. വേമ്പനാട്, അഷ്ടമുടി കായലുകളിൽ സമൃദ്ധം. കരിമീൻ പൊള്ളിച്ചത് കുട്ടനാടിന്റെ മുദ്ര."},
+ {k:"varal",g:"river",ml:"വരാൽ",alt:"ബ്രാൽ",en:"Striped snakehead",tag:"പാടങ്ങളിൽ",
+  p:"പാടങ്ങളിലെയും കുളങ്ങളിലെയും കരുത്തൻ. അന്തരീക്ഷവായു ശ്വസിക്കും.",
+  x:"പാമ്പിന്റേതുപോലുള്ള തല കാരണം “സ്നേക്ക്ഹെഡ്”. വെള്ളം കുറഞ്ഞാലും ചെളിയിൽ ഏറെനാൾ കഴിയാനാകും. മാതാപിതാക്കൾ കുഞ്ഞുങ്ങളുടെ കൂട്ടത്തിന് കാവലിരിക്കും. രോഗശമന കാലത്ത് നൽകുന്ന മീനായി പഴമക്കാർ കരുതി."},
+ {k:"kaari",g:"river",ml:"കാരി",en:"Stinging catfish",tag:"മുള്ളിൽ വിഷം",
+  p:"ചെളിവെള്ളത്തിലെ ചെറിയ ക്യാറ്റ്ഫിഷ്. മുള്ളു കുത്തിയാൽ കടുത്ത വേദന.",
+  x:"ചെകിളയ്ക്ക് പിന്നിലെ മുള്ളുകളിൽ വിഷഗ്രന്ഥിയുണ്ട്. വായു ശ്വസിക്കാനുള്ള അധിക അവയവം ഉള്ളതിനാൽ ഓക്സിജൻ കുറഞ്ഞ കുളങ്ങളിലും ജീവിക്കും. ഇരുമ്പ് സമൃദ്ധമായ മീനായി കണക്കാക്കുന്നു."},
+ {k:"kalanji",g:"river",ml:"കാളാഞ്ചി",en:"Asian seabass / Barramundi",tag:"മൂന്നിടത്തും",
+  p:"കടലിലും കായലിലും പുഴയിലും ജീവിക്കും. വിലയേറിയ കൃഷിമത്സ്യം.",
+  x:"കടലിൽ മുട്ടയിട്ട്, കുഞ്ഞുങ്ങൾ അഴിമുഖങ്ങളിലേക്കും പുഴകളിലേക്കും കയറും. കായലിലെ കൂട് കൃഷിയിൽ ഏറ്റവും കൂടുതൽ വളർത്തുന്ന ഇനങ്ങളിൽ ഒന്ന്."},
+ {k:"pallathi",g:"river",ml:"പള്ളത്തി",en:"Orange chromide",tag:"കരിമീന്റെ അനിയൻ",
+  p:"ഓറഞ്ച് പുള്ളികളുള്ള കുഞ്ഞുമീൻ. കരിമീന്റെ അടുത്ത ബന്ധു.",
+  x:"കായലുകളിലും തോടുകളിലും കൂട്ടമായി. കരിമീന്റെ കൂടുകൾക്ക് ചുറ്റും കാണാറുണ്ട്. ഭക്ഷണത്തിനും അലങ്കാരമത്സ്യമായും ഉപയോഗിക്കുന്നു."},
+ {k:"thirutha",g:"river",ml:"തിരുത",en:"Flathead grey mullet",tag:"അഴിമുഖങ്ങളിൽ",
+  p:"കായലുകളിലും അഴിമുഖങ്ങളിലും കൂട്ടമായി. ചാടിമറിയുന്ന സ്വഭാവം.",
+  x:"വെള്ളത്തിൽ നിന്ന് ചാടിമറിയുന്ന കാഴ്ച കായൽത്തീരങ്ങളിൽ പതിവാണ്. അടിത്തട്ടിലെ പായലും ജൈവാവശിഷ്ടങ്ങളുമാണ് ആഹാരം. രുചിയേറിയ മാംസം; ചെമ്മീൻ കെട്ടുകളിലും വളർത്തുന്നു."},
+ {k:"manjakoori",g:"river",ml:"മഞ്ഞക്കൂരി",en:"Yellow catfish",tag:"പശ്ചിമഘട്ട തനത്",
+  p:"പശ്ചിമഘട്ടത്തിൽ മാത്രം കാണുന്ന മഞ്ഞനിറമുള്ള ക്യാറ്റ്ഫിഷ്.",
+  x:"ചെകിളയ്ക്ക് പിന്നിൽ ഒരു കറുത്ത പുള്ളി. പുഴകളിലും കായലുകളിലും കാണാം. ഭക്ഷണത്തിനും അലങ്കാരമത്സ്യ വിപണിക്കും വേണ്ടി പിടിക്കുന്നതിനാൽ എണ്ണം കുറയുന്നു."},
+ {k:"misskerala",g:"river",ml:"മിസ് കേരള",en:"Denison barb",tag:"വംശനാശഭീഷണി",alert:1,
+  p:"ചുവപ്പും കറുപ്പും വരകളുള്ള, ലോകപ്രശസ്തയായ അക്വേറിയം സുന്ദരി.",
+  x:"കേരളത്തിലെയും കർണാടകത്തിലെയും ചില പുഴകളിൽ മാത്രം. അക്വേറിയം കയറ്റുമതിക്കായുള്ള അമിതമായ പിടിത്തം കാരണം 2015 മുതൽ IUCN പട്ടികയിൽ “Endangered”."},
+ {k:"aattuvaala",g:"river",ml:"ആറ്റുവാള",en:"Wallago / Boal",tag:"പുഴയിലെ വേട്ടക്കാരൻ",
+  p:"വലിയ വായും കൂർത്ത പല്ലുകളുമുള്ള ശുദ്ധജല ഭീമൻ.",
+  x:"രണ്ട് മീറ്ററോളം വളരുന്ന വലിയ ക്യാറ്റ്ഫിഷ്. ചെതുമ്പലില്ലാത്ത നീണ്ട ശരീരം. പുഴകളിലും വലിയ ജലാശയങ്ങളിലും മറ്റ് മീനുകളെ വേട്ടയാടി ജീവിക്കുന്നു."},
+ {k:"poomeen",g:"river",ml:"പൂമീൻ",en:"Milkfish",tag:"പൊക്കാളിയിൽ",
+  p:"കടലിൽ ജനിച്ച്, കായലിൽ വളരുന്ന വെള്ളിമീൻ.",
+  x:"കുഞ്ഞുങ്ങൾ തീരത്തുനിന്ന് കായലുകളിലേക്ക് കയറും. വൈപ്പിൻ, എറണാകുളം ഭാഗത്തെ പൊക്കാളി പാടങ്ങളിലും ചെമ്മീൻ കെട്ടുകളിലും പരമ്പരാഗതമായി വളർത്തുന്നു. പായൽ തിന്നുന്ന സസ്യാഹാരി."},
+ {k:"kuyil",g:"river",ml:"കുയിൽ",en:"Mahseer",tag:"പുഴയിലെ കടുവ",
+  p:"പശ്ചിമഘട്ട പുഴകളിലെ വലിയ, സ്വർണ്ണച്ചെതുമ്പലുള്ള മീൻ.",
+  x:"തെളിഞ്ഞൊഴുകുന്ന പാറയുള്ള പുഴകളിൽ ജീവിക്കും. കബനി, പാമ്പാർ പുഴകളിലെ ഹംപ്-ബാക്ക്ഡ് മഹ്സീർ (Tor remadevii) ഇന്ന് ഗുരുതര വംശനാശഭീഷണിയിലാണ് (IUCN: Critically Endangered). അണക്കെട്ടുകളും നഞ്ചുകലക്കലും പ്രധാന ഭീഷണികൾ."},
+ {k:"paral",g:"river",ml:"പൂവാലിപ്പരൽ",en:"Filament barb",tag:"തോട്ടിലെ സുന്ദരൻ",
+  p:"ചുവന്ന വാലറ്റവും നൂലുപോലുള്ള മുതുകുചിറകുമുള്ള പരൽമീൻ.",
+  x:"തെക്കേ ഇന്ത്യയിലെയും ശ്രീലങ്കയിലെയും പുഴകളിലും തോടുകളിലും മാത്രം. ആൺമീനുകളുടെ മുതുകുചിറകിൽ നീണ്ട നൂലുകൾ കാണാം. അലങ്കാരമത്സ്യമായും കയറ്റി അയക്കുന്നു."},
+ {k:"aarakan",g:"river",ml:"ആരകൻ",alt:"ആരൽ",en:"Zig-zag spiny eel",tag:"പാമ്പല്ല, മീനാണ്",
+  p:"പാമ്പിനെപ്പോലെ നീണ്ട ശരീരമുള്ള ശുദ്ധജല മീൻ.",
+  x:"പുറത്ത് നിരയായി ചെറിയ മുള്ളുകൾ, കൂർത്ത മൂക്ക്. പകൽ ചെളിയിലും കല്ലിനടിയിലും ഒളിച്ചിരുന്ന് രാത്രി ഇര തേടും. പാടങ്ങളിലും പുഴകളിലും സാധാരണം."},
+ {k:"poolan",g:"river",ml:"പൂളാൻ",en:"Butter catfish",tag:"വെണ്ണമീൻ",
+  p:"അർധസുതാര്യമായ, മൃദുമാംസമുള്ള ചെറിയ ക്യാറ്റ്ഫിഷ്.",
+  x:"വശത്ത് ഒരു കറുത്ത പുള്ളി. മൃദുവായ, വെണ്ണപോലുള്ള മാംസം കാരണം “ബട്ടർ ക്യാറ്റ്ഫിഷ്”. പുഴകളിലും കുളങ്ങളിലും കാണാം."},
+ {k:"karippidi",g:"river",ml:"കരിപ്പിടി",alt:"കല്ലട",en:"Climbing perch",tag:"കരയിലും നടക്കും",
+  p:"വെള്ളമില്ലാതായാൽ കരയിലൂടെ ഇഴഞ്ഞ് മറ്റൊരു കുളം തേടും.",
+  x:"ചെകിളമൂടിയിലെ മുള്ളുകളും ചിറകുകളും ഉപയോഗിച്ച് കരയിലൂടെ നീങ്ങാനാകും. അന്തരീക്ഷവായു ശ്വസിക്കാനുള്ള പ്രത്യേക അവയവമുണ്ട്. പാടങ്ങളിലും ചതുപ്പുകളിലും സാധാരണം."},
+ {k:"mushi",g:"river",ml:"മുഷി",en:"Walking catfish (Magur)",tag:"നാടൻ ക്യാറ്റ്ഫിഷ്",
+  p:"നീണ്ട മീശയുള്ള നാടൻ ക്യാറ്റ്ഫിഷ്. ചെളിയിലും ജീവിക്കും.",
+  x:"വായു ശ്വസിക്കാനാകുന്നതിനാൽ വെള്ളം കുറഞ്ഞ ചതുപ്പുകളിലും കഴിയും. നാടൻ മുഷിക്ക് ഭീഷണിയായ ആഫ്രിക്കൻ മുഷിയുടെ (African catfish) കൃഷി ഇന്ത്യയിൽ നിരോധിച്ചിട്ടുണ്ട്."},
+ {k:"manathukanni",g:"river",ml:"മാനത്തുകണ്ണി",en:"Striped panchax",tag:"കൊതുകിനെ തിന്നും",
+  p:"കണ്ണ് മാനത്തേക്ക് നോക്കി ജലോപരിതലത്തിൽ നീന്തുന്ന കുഞ്ഞുമീൻ.",
+  x:"തലയുടെ മുകളിലെ തിളങ്ങുന്ന പുള്ളിയും മുകളിലേക്ക് നോക്കുന്ന കണ്ണുകളുമാണ് പേരിന് പിന്നിൽ. കൊതുകിന്റെ കൂത്താടികളെ തിന്നുന്നതിനാൽ കിണറുകളിലും കുളങ്ങളിലും ഉപകാരി."},
+ {k:"petha",g:"river",ml:"പേത്ത",en:"Green spotted puffer",tag:"വീർക്കുന്ന മീൻ",
+  p:"അപകടം തോന്നിയാൽ വെള്ളം കുടിച്ച് പന്തുപോലെ വീർക്കും.",
+  x:"കായലുകളിലും അഴിമുഖങ്ങളിലും കാണുന്ന പഫർ മീൻ. ശരീരത്തിൽ ശക്തമായ വിഷമുണ്ട് (ടെട്രോഡോടോക്സിൻ), അതിനാൽ ഭക്ഷ്യയോഗ്യമല്ല. ഒച്ചുകളെയും ചെറുജീവികളെയും കട്ടിയുള്ള പല്ലുകൊണ്ട് പൊട്ടിച്ച് തിന്നും."},
+ {k:"katla",g:"river",ml:"കട്‌ല",en:"Catla",tag:"വന്നുചേർന്നവൻ",
+  p:"വലിയ തലയുള്ള ഇന്ത്യൻ കാർപ്പ്. ജലസംഭരണികളിൽ വളർത്തുന്നു.",
+  x:"ഉത്തരേന്ത്യൻ പുഴകളിൽ നിന്ന് കൃഷിക്കായി കേരളത്തിലെത്തിയ മീൻ. വേഗം വളരും; അണക്കെട്ടുകളിലും കുളങ്ങളിലും ഉൾനാടൻ മത്സ്യകൃഷിയുടെ പ്രധാന ഇനം."},
+ {k:"rohu",g:"river",ml:"രോഹു",en:"Rohu",tag:"വന്നുചേർന്നവൻ",
+  p:"ഇന്ത്യയിലെ ഏറ്റവും കൂടുതൽ വളർത്തുന്ന മീനുകളിൽ ഒന്ന്.",
+  x:"കട്‌ലയ്ക്കൊപ്പം ഉൾനാടൻ മത്സ്യകൃഷിയിൽ വളർത്തുന്ന ഇന്ത്യൻ കാർപ്പ്. ചുവപ്പുരാശിയുള്ള ചെതുമ്പലുകൾ. ജലസംഭരണികളിലും കുളങ്ങളിലും വളർത്തുന്നു."},
+ {k:"thilapia",g:"river",ml:"തിലാപ്പിയ",alt:"സിലോപ്പി",en:"Mozambique tilapia",tag:"അധിനിവേശ ഇനം",alert:1,
+  p:"ആഫ്രിക്കയിൽ നിന്നെത്തി കായലുകളിലും കുളങ്ങളിലും പെരുകിയ മീൻ.",
+  x:"ഉപ്പുവെള്ളവും മലിനജലവും സഹിക്കും, വേഗം പെരുകും. പെൺമീൻ മുട്ടകളും കുഞ്ഞുങ്ങളെയും വായിൽ സൂക്ഷിക്കുന്നു. നാടൻ മീനുകളുമായി ആഹാരത്തിനും ഇടത്തിനും മത്സരിക്കുന്നതിനാൽ അധിനിവേശ ഇനമായി കണക്കാക്കുന്നു."}
+];
+
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const credText=k=>{const c=CREDITS[k];return c?`ഫോട്ടോ: ${c.artist} · ${c.lic}`:""};
+
+document.querySelectorAll(".grid").forEach(grid=>{
+  grid.innerHTML=FISH.filter(f=>f.g===grid.dataset.group).map(f=>`
+    <button class="card reveal" data-k="${f.k}" type="button">
+      <figure><img src="assets/${f.k}.jpg" alt="${esc(f.ml)}" loading="lazy"><span class="tag${f.alert?" alert":""}">${esc(f.tag)}</span></figure>
+      <div class="body">
+        <h3>${esc(f.ml)}${f.alt?` <small style="font-size:.6em;color:var(--ink2);font-family:var(--sans)">/ ${esc(f.alt)}</small>`:""}</h3>
+        <div class="en">${esc(f.en)} · <i>${esc((CREDITS[f.k]||{}).sci||"")}</i></div>
+        <p>${esc(f.p)}</p>
+        <span class="more">കൂടുതൽ അറിയാം →</span>
+      </div>
+    </button>`).join("");
+});
+document.querySelectorAll("[data-credit]").forEach(el=>el.textContent=credText(el.dataset.credit));
+
+const dlg=document.getElementById("dlg");
+document.addEventListener("click",e=>{
+  const card=e.target.closest(".card"); if(!card) return;
+  const f=FISH.find(x=>x.k===card.dataset.k), c=CREDITS[f.k]||{};
+  dlg.querySelector("img").src=`assets/${f.k}.jpg`; dlg.querySelector("img").alt=f.ml;
+  dlg.querySelector("h3").textContent=f.ml+(f.alt?" / "+f.alt:"");
+  dlg.querySelector(".en").innerHTML=`${esc(f.en)} · <i>${esc(c.sci||"")}</i>`;
+  dlg.querySelector("p").textContent=f.p+" "+f.x;
+  dlg.querySelector(".cr").innerHTML=c.page?`ഫോട്ടോ: ${esc(c.artist)} · ${esc(c.lic)} · <a href="${esc(c.page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:"";
+  dlg.showModal();
+});
+dlg.querySelector(".x").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+
+document.getElementById("credits").innerHTML=FISH.map(f=>{const c=CREDITS[f.k];return c?`<li>${esc(f.ml)}: <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.artist)}</a> · ${esc(c.lic)}</li>`:""}).join("");
+
+/* nav + reveal */
+const nav=document.getElementById("nav");
+addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* swimming fish in hero */
+(function(){
+  const cv=document.getElementById("swim"),cx=cv.getContext("2d");
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W,H,dpr,fish=[],bubbles=[],run=true,t=0;
+  function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+  function make(){
+    const n=W<700?7:13; fish=[];
+    for(let i=0;i<n;i++){const s=8+Math.random()*16;fish.push({x:Math.random()*W,y:H*.25+Math.random()*H*.65,s,v:(.25+Math.random()*.5)*(s/14),dir:Math.random()<.5?1:-1,ph:Math.random()*6,c:Math.random()<.7?"11,110,143":"46,125,91",a:.10+Math.random()*.16})}
+    bubbles=Array.from({length:W<700?10:22},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*3,v:.2+Math.random()*.5}));
+  }
+  function drawFish(f){
+    const wag=Math.sin(t*.12+f.ph)*.35;
+    cx.save();cx.translate(f.x,f.y+Math.sin(t*.02+f.ph)*6);cx.scale(f.dir,1);
+    cx.fillStyle=`rgba(${f.c},${f.a})`;
+    cx.beginPath();cx.ellipse(0,0,f.s*1.6,f.s*.62,0,0,Math.PI*2);cx.fill();
+    cx.beginPath();cx.moveTo(-f.s*1.4,0);cx.lineTo(-f.s*2.5,-f.s*.75+wag*f.s);cx.lineTo(-f.s*2.3,0);cx.lineTo(-f.s*2.5,f.s*.75+wag*f.s);cx.closePath();cx.fill();
+    cx.fillStyle=`rgba(255,255,255,${f.a*3})`;cx.beginPath();cx.arc(f.s*.95,-f.s*.12,f.s*.13,0,Math.PI*2);cx.fill();
+    cx.restore();
+  }
+  function frame(){
+    if(!run) return; t++;
+    cx.clearRect(0,0,W,H);
+    bubbles.forEach(b=>{b.y-=b.v;b.x+=Math.sin((t+b.r*40)*.02)*.2;if(b.y<-10){b.y=H+10;b.x=Math.random()*W}
+      cx.strokeStyle="rgba(11,110,143,.18)";cx.lineWidth=1;cx.beginPath();cx.arc(b.x,b.y,b.r,0,Math.PI*2);cx.stroke()});
+    fish.forEach(f=>{f.x+=f.v*f.dir;if(f.dir>0&&f.x>W+60)f.x=-60;if(f.dir<0&&f.x<-60)f.x=W+60;drawFish(f)});
+    requestAnimationFrame(frame);
+  }
+  size();make();
+  if(reduce){run=false;fish.forEach(drawFish);return}
+  addEventListener("resize",()=>{size();make()});
+  new IntersectionObserver(([e])=>{const was=run;run=e.isIntersecting;if(run&&!was)frame()}).observe(cv);
+  frame();
+})();
+</script>
+</body>
+</html>
