@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>കേരളത്തിലെ നദികൾ · സഹ്യനിൽ നിന്ന് കടലിലേക്ക്</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="കേരളത്തിലെ 44 നദികൾ: ഉത്ഭവം, നീളം, ഒഴുകുന്ന വഴി, പോഷകനദികൾ, അണക്കെട്ടുകൾ, സംസ്കാരം. പെരിയാർ, ഭാരതപ്പുഴ, പമ്പ, ചാലിയാർ, കബനി, ഭവാനി, പാമ്പാർ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700;800&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#03141a;--deep2:#062029;--deep3:#0a2c37;--ink:#e6f4f4;--muted:#8fb3b8;--aqua:#5ee0d0;--aqua2:#a7f3e9;--blue:#2fa7d6;--sand:#e9d8b4;--line:rgba(94,224,208,.18);
+  --serif:"Noto Serif Malayalam",Georgia,serif;--sans:"Manjari",system-ui,sans-serif;--latin:"Cormorant Garamond",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.3}
+.tag{display:inline-flex;align-items:center;gap:12px;font-size:.82rem;color:var(--aqua);font-weight:700}
+.tag::before{content:"";width:34px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--aqua))}
+
+#bar{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--aqua));z-index:60;width:0}
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.4s}
+nav.scrolled{background:rgba(3,20,26,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{text-decoration:none;font-family:var(--serif);font-weight:800;font-size:1.15rem;display:flex;gap:10px;align-items:center}
+.brand svg{width:28px;height:28px}
+nav ul{list-style:none;display:flex;gap:26px;font-size:.92rem}
+nav ul a{text-decoration:none;color:var(--muted);transition:.2s}
+nav ul a:hover{color:var(--aqua2)}
+@media(max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.08);animation:drift 30s ease-in-out infinite alternate;filter:saturate(1.1) brightness(.62)}
+@keyframes drift{to{transform:scale(1.18) translateY(-2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,20,26,.9) 0,rgba(3,20,26,.45) 55%,rgba(3,20,26,.15)),linear-gradient(180deg,transparent 60%,var(--deep))}
+#flow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen}
+.hero .wrap{position:relative;z-index:2;padding:130px 0 150px}
+.hero h1{font-size:clamp(3rem,8.4vw,7rem);line-height:1.15;padding:.2em 0 .1em;background:linear-gradient(180deg,#ffffff 20%,var(--aqua2) 70%,var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-family:var(--serif);font-size:clamp(1.15rem,2.2vw,1.6rem);color:var(--aqua2);font-weight:500}
+.hero p.lead{max-width:620px;margin-top:18px;color:#cfe5e6}
+.cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.96rem;transition:.25s}
+.btn.p{background:linear-gradient(135deg,var(--aqua),var(--blue));color:#02161c;box-shadow:0 14px 34px -14px rgba(94,224,208,.7)}
+.btn.s{border:1.5px solid rgba(167,243,233,.4);color:var(--aqua2)}
+.btn:hover{transform:translateY(-2px)}
+.hero .cap{position:absolute;right:4vw;bottom:22px;z-index:2;font-size:.7rem;color:var(--muted);max-width:360px;text-align:right}
+.wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;height:90px;overflow:hidden}
+.wave svg{position:absolute;bottom:0;width:200%;height:100%;animation:w 16s linear infinite}
+.wave svg+svg{opacity:.5;animation-duration:24s;animation-direction:reverse}
+@keyframes w{to{transform:translateX(-50%)}}
+@media(max-width:700px){.hero .cap{display:none}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:34px 14px;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.3rem);color:var(--aqua);line-height:1.3;white-space:nowrap}
+.stat span{font-size:.84rem;color:var(--muted)}
+@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}.stat:nth-child(4){border-left:0}.stat:nth-child(n+4){border-top:1px solid var(--line)}}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}.stat{border-left:0!important;border-top:1px solid var(--line)}.stat:nth-child(even){border-left:1px solid var(--line)!important}}
+
+section{padding:110px 0;position:relative}
+.head{max-width:760px;margin-bottom:54px}
+.head h2{font-size:clamp(1.6rem,4.4vw,3.4rem);margin:12px 0}
+.head p{color:var(--muted)}
+
+/* map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start}
+.mapbox{position:sticky;top:90px;background:radial-gradient(ellipse at 40% 45%,#0d3440,#06222b 60%,#041820);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.mapbox svg{display:block;width:100%;height:auto}
+.mapbox .note{position:absolute;left:16px;bottom:10px;font-size:.68rem;color:var(--muted)}
+.rv{fill:none;stroke:#4cc3d9;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.55;transition:opacity .3s,stroke-width .3s,stroke .3s;cursor:pointer}
+.rv.east{stroke:#f0b35e}
+.rv.flow{stroke-dasharray:4 9;animation:fl 1.6s linear infinite;opacity:.9;stroke:#c9fbf3;stroke-width:1.2;pointer-events:none}
+@keyframes fl{to{stroke-dashoffset:-26}}
+.rv.on{opacity:1;stroke-width:4.4;stroke:var(--aqua)}
+.rv.east.on{stroke:#ffc977}
+.src{fill:#fff;opacity:0;transition:.3s}.src.on{opacity:1}
+.mouth{fill:var(--aqua);opacity:0;transition:.3s}.mouth.on{opacity:1}
+.lbl{font-family:var(--sans);font-size:11px;fill:#e6f4f4;opacity:0;transition:.3s;pointer-events:none;paint-order:stroke;stroke:#03141a;stroke-width:3px}
+.lbl.on{opacity:1}
+.panel{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:linear-gradient(180deg,rgba(94,224,208,.06),transparent)}
+.panel .ph{position:relative;aspect-ratio:16/9;overflow:hidden;background:#06222b}
+.panel .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.panel .ph small{position:absolute;right:10px;bottom:8px;font-size:.66rem;color:#fff;text-shadow:0 1px 3px #000}
+.panel .bd{padding:26px 28px 28px}
+.panel h3{font-size:2rem}
+.panel .en{color:var(--muted);font-size:.9rem}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.kv div{background:rgba(94,224,208,.07);border-radius:14px;padding:12px 14px}
+.kv b{display:block;font-family:var(--serif);color:var(--aqua);font-size:1.15rem;line-height:1.3}
+.kv span{font-size:.78rem;color:var(--muted)}
+.route{display:flex;align-items:center;gap:10px;font-size:.92rem;color:#cfe5e6;flex-wrap:wrap}
+.route i{flex:1;min-width:40px;height:2px;background:linear-gradient(90deg,#fff,var(--aqua));border-radius:2px;position:relative}
+.route i::after{content:"";position:absolute;right:-2px;top:-4px;border:5px solid transparent;border-left:7px solid var(--aqua)}
+.panel p{color:#cfe5e6;margin-top:14px;font-size:.98rem}
+.panel .tribs{margin-top:12px;font-size:.85rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips button{font:inherit;font-size:.82rem;background:none;border:1px solid var(--line);color:var(--aqua2);border-radius:99px;padding:4px 14px;cursor:pointer;transition:.2s}
+.chips button.e{color:#ffd28f;border-color:rgba(240,179,94,.35)}
+.chips button.on{background:var(--aqua);color:var(--deep);border-color:var(--aqua)}
+.chips button.e.on{background:#f0b35e;border-color:#f0b35e}
+.legend{display:flex;gap:18px;margin-top:16px;font-size:.82rem;color:var(--muted)}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:4px;margin-right:6px}
+@media(max-width:900px){.mapgrid{grid-template-columns:1fr;gap:30px}.mapbox{position:relative;top:0;max-width:440px;margin:0 auto}.kv{grid-template-columns:1fr 1fr}}
+
+/* length chart */
+.lenhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:4px}
+.seg button{font:inherit;font-size:.86rem;background:none;border:0;color:var(--muted);padding:6px 16px;border-radius:99px;cursor:pointer}
+.seg button.on{background:var(--aqua);color:var(--deep);font-weight:700}
+.search{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:99px;padding:9px 18px;color:var(--ink);font:inherit;font-size:.9rem;width:240px}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:6px 50px}
+.lb{display:grid;grid-template-columns:28px 150px 1fr 64px;align-items:center;gap:10px;font-size:.88rem;padding:3px 0}
+.lb .n{color:var(--muted);font-size:.75rem;text-align:right}
+.lb .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb .tr{display:block;height:8px;background:rgba(255,255,255,.05);border-radius:99px;overflow:hidden}
+.lb .fl{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--aqua));transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.lb.ea .fl{background:linear-gradient(90deg,#c98a3d,#f0b35e)}
+.lb .km{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;color:var(--aqua2)}
+.lb.hide{display:none}
+.lb .d{display:block;font-size:.7rem;color:var(--muted);line-height:1.3}
+.lennote{font-size:.78rem;color:var(--muted);margin-top:20px}
+@media(max-width:900px){.bars{grid-template-columns:1fr}.lb{grid-template-columns:20px 116px 1fr auto;gap:8px}}
+
+/* big three */
+.big{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;margin-bottom:120px}
+.big:last-child{margin-bottom:0}
+.big.rev .ph{order:2}
+.big .ph{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -40px #000}
+.big .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.4s}
+.big:hover .ph img{transform:scale(1.04)}
+.big .ph small{position:absolute;right:12px;bottom:10px;font-size:.66rem;color:#fff;text-shadow:0 1px 3px #000}
+.big .num{position:absolute;left:20px;top:14px;font-family:var(--serif);font-size:3.2rem;color:rgba(255,255,255,.9);text-shadow:0 4px 20px rgba(0,0,0,.6);line-height:1.2}
+.big .num small{position:static;font-size:.9rem;display:block;color:var(--aqua2)}
+.big h3{font-size:clamp(2.2rem,4vw,3.2rem)}
+.big .aka{color:var(--aqua);font-family:var(--serif);font-weight:500;margin-bottom:12px}
+.big p{color:#cfe5e6;margin-bottom:12px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.facts div{border-left:2px solid var(--aqua);padding:4px 0 4px 14px}
+.facts b{display:block;font-family:var(--serif);font-size:1.1rem}
+.facts span{font-size:.82rem;color:var(--muted)}
+@media(max-width:900px){.big{grid-template-columns:1fr;gap:30px;margin-bottom:80px}.big.rev .ph{order:0}}
+
+/* river cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--deep2);transition:.4s;cursor:pointer}
+.card:hover{transform:translateY(-6px);border-color:rgba(94,224,208,.5);box-shadow:0 26px 50px -26px rgba(94,224,208,.35)}
+.card figure{position:relative;aspect-ratio:4/3;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.card:hover img{transform:scale(1.06)}
+.card .km{position:absolute;right:12px;top:12px;background:rgba(3,20,26,.78);backdrop-filter:blur(6px);border-radius:99px;padding:2px 12px;font-size:.8rem;color:var(--aqua2);font-weight:700}
+.card .bd{padding:18px 20px 22px}
+.card h3{font-size:1.35rem}
+.card .r{font-size:.84rem;color:var(--muted);margin:4px 0 8px}
+.card p{font-size:.9rem;color:#cfe5e6}
+
+/* east */
+.east-sec{background:linear-gradient(180deg,var(--deep),#1a1408 50%,var(--deep))}
+.east-sec .tag{color:#f0b35e}.east-sec .tag::before{background:linear-gradient(90deg,transparent,#f0b35e)}
+.east{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ecard{border-radius:22px;overflow:hidden;border:1px solid rgba(240,179,94,.25);background:#120f08}
+.ecard img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ecard .bd{padding:22px 24px 26px}
+.ecard .k{font-family:var(--serif);color:#f0b35e;font-size:1rem}
+.ecard h3{font-size:1.7rem;margin:2px 0 8px}
+.ecard p{font-size:.93rem;color:#e5dccb}
+.ecard small{display:block;font-size:.64rem;color:#a39478;margin-top:10px}
+@media(max-width:900px){.east{grid-template-columns:1fr}}
+
+/* culture */
+.culture{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cult{position:relative;border-radius:20px;overflow:hidden;min-height:360px;display:flex;align-items:flex-end;border:1px solid var(--line)}
+.cult img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.cult:hover img{transform:scale(1.06)}
+.cult::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(3,20,26,.94))}
+.cult .bd{position:relative;z-index:1;padding:22px}
+.cult .w{font-size:.78rem;color:var(--aqua)}
+.cult h3{font-size:1.25rem;margin:2px 0 6px}
+.cult p{font-size:.86rem;color:#cfe5e6}
+@media(max-width:1000px){.culture{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.culture{grid-template-columns:1fr}}
+
+/* dams + flood */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split .ph{position:relative;border-radius:26px;overflow:hidden}
+.split .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.split .ph small{position:absolute;right:12px;bottom:10px;font-size:.66rem;color:#fff;text-shadow:0 1px 3px #000}
+.dams{display:grid;gap:12px;margin-top:20px}
+.dam{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.dam b{font-family:var(--serif);font-size:1.3rem;color:var(--aqua)}
+.dam h4{font-family:var(--serif);font-size:1.05rem}
+.dam p{font-size:.88rem;color:var(--muted)}
+@media(max-width:600px){.dam{grid-template-columns:1fr;gap:4px}}
+.alert{border:1px solid rgba(255,120,100,.3);background:rgba(255,120,100,.06);border-radius:20px;padding:26px 28px}
+.alert h3{font-size:1.6rem;color:#ffb4a6;margin-bottom:8px}
+.alert p{color:#e8d6d2;font-size:.95rem;margin-bottom:10px}
+.threats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.threats div{border:1px solid var(--line);border-radius:16px;padding:18px}
+.threats h4{font-family:var(--serif);font-size:1.05rem;color:var(--aqua2);margin-bottom:6px}
+.threats p{font-size:.86rem;color:var(--muted)}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:34px}.threats{grid-template-columns:1fr}}
+
+/* sources */
+.sources{padding:80px 0;border-top:1px solid var(--line);background:#021015}
+.sources h2{font-size:1.5rem;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
+.sources ul{list-style:none;font-size:.84rem;color:var(--muted);display:grid;gap:6px}
+.sources a{color:var(--aqua2)}
+#credits{columns:2;column-gap:30px}
+#credits li{break-inside:avoid;margin-bottom:6px}
+.disc{margin-top:20px;font-size:.8rem;color:var(--muted);border-left:2px solid var(--aqua);padding-left:14px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}#credits{columns:1}}
+footer{padding:36px 0;border-top:1px solid var(--line);background:#021015}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.xs{display:flex;align-items:center;gap:14px;text-decoration:none}
+.xs-badge{background:#002B3D;border-radius:14px;padding:10px;display:flex;border:1px solid rgba(255,255,255,.08)}
+.xs-badge img{width:110px;height:auto}
+.xs small{display:block;font-size:.72rem;color:var(--muted)}
+.xs strong{font-size:1rem}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero .bg,.wave svg,.rv.flow{animation:none}}
+</style>
+</head>
+<body id="top">
+<div id="bar"></div>
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none"><path d="M4 8c6 0 6 5 12 5s6-5 12-5M4 16c6 0 6 5 12 5s6-5 12-5M4 24c6 0 6 5 12 5s6-5 12-5" stroke="#5ee0d0" stroke-width="2.2" stroke-linecap="round"/></svg>കേരള നദികൾ</a>
+  <ul>
+    <li><a href="#bhoopadam">ഭൂപടം</a></li>
+    <li><a href="#neelam">44 നദികൾ</a></li>
+    <li><a href="#pradhanam">പ്രധാന നദികൾ</a></li>
+    <li><a href="#kizhakku">കിഴക്കോട്ട്</a></li>
+    <li><a href="#samskaram">സംസ്കാരം</a></li>
+    <li><a href="#anakettu">അണക്കെട്ടുകൾ</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="bg" data-bg="hero"></div>
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="tag">സഹ്യനിൽ നിന്ന് അറബിക്കടലിലേക്ക്</span>
+    <h1>കേരളത്തിലെ<br>നദികൾ</h1>
+    <div class="sub">44 പുഴകൾ · ഒരു നാടിന്റെ ജീവരേഖകൾ</div>
+    <p class="lead">പശ്ചിമഘട്ടത്തിന്റെ നെറുകയിൽ പിറന്ന്, കാടും മേടും വയലും നഗരവും താണ്ടി, കായലിലും കടലിലും ചേരുന്ന 44 നദികൾ. കേരളത്തിന്റെ കൃഷിയും വൈദ്യുതിയും കുടിവെള്ളവും ഉത്സവങ്ങളും കഥകളും ഈ ഒഴുക്കിനൊപ്പമാണ്.</p>
+    <div class="cta"><a class="btn p" href="#bhoopadam">നദീഭൂപടം കാണാം →</a><a class="btn s" href="#neelam">44 നദികളുടെ നീളം</a></div>
+  </div>
+  <div class="cap" data-credit-line="hero"></div>
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 45C240 15 480 75 720 45S1200 15 1440 45 1920 75 2160 45 2640 15 2880 45V90H0Z" fill="#03141a"/></svg>
+    <svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 55C240 30 480 80 720 55S1200 30 1440 55 1920 80 2160 55 2640 30 2880 55V90H0Z" fill="#0a2c37"/></svg>
+  </div>
+</header>
+
+<div class="wrap"><div class="stats reveal">
+  <div class="stat"><b>44</b><span>പ്രധാന നദികൾ</span></div>
+  <div class="stat"><b>41</b><span>പടിഞ്ഞാറോട്ട് ഒഴുകുന്നവ</span></div>
+  <div class="stat"><b>3</b><span>കിഴക്കോട്ട് ഒഴുകുന്നവ</span></div>
+  <div class="stat"><b>244 കി.മീ</b><span>ഏറ്റവും നീളം: പെരിയാർ</span></div>
+  <div class="stat"><b>16 കി.മീ</b><span>ഏറ്റവും ചെറുത്: മഞ്ചേശ്വരം പുഴ</span></div>
+  <div class="stat"><b>12</b><span>നദികൾ കാസർകോട് ജില്ലയിൽ</span></div>
+</div></div>
+
+<section id="bhoopadam">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">സംവേദനാത്മക നദീഭൂപടം</span>
+      <h2>ഉറവ മുതൽ അഴി വരെ</h2>
+      <p>ഭൂപടത്തിലെ ഒരു നദിയിലോ താഴെയുള്ള പേരുകളിലോ തൊട്ടാൽ അതിന്റെ ഉത്ഭവം, നീളം, ഒഴുകുന്ന വഴി, ചേരുന്നയിടം എന്നിവ കാണാം. വെളുത്ത പുള്ളി ഉറവിടം; നീല പുള്ളി അഴിമുഖം.</p>
+    </div>
+    <div class="mapgrid">
+      <div class="mapbox reveal"><svg id="kmap" viewBox="0 0 400 640" role="img" aria-label="കേരളത്തിലെ പ്രധാന നദികളുടെ ഭൂപടം"></svg><div class="note">സൂചനാ ഭൂപടം · നദീപാതകൾ ഏകദേശം</div></div>
+      <div class="reveal">
+        <article class="panel" id="panel">
+          <div class="ph"><img alt=""><small></small></div>
+          <div class="bd">
+            <h3></h3><div class="en"></div>
+            <div class="kv"><div><b class="k-len"></b><span>നീളം</span></div><div><b class="k-dir"></b><span>ഒഴുക്ക്</span></div><div><b class="k-dist"></b><span>പ്രധാന ജില്ലകൾ</span></div></div>
+            <div class="route"><span class="k-src"></span><i></i><span class="k-mouth"></span></div>
+            <p class="k-note"></p>
+            <div class="tribs"></div>
+          </div>
+        </article>
+        <div class="chips" id="chips"></div>
+        <div class="legend"><span><i style="background:#4cc3d9"></i>പടിഞ്ഞാറോട്ട്</span><span><i style="background:#f0b35e"></i>കിഴക്കോട്ട് (കാവേരിയിലേക്ക്)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="neelam" style="background:linear-gradient(180deg,var(--deep),var(--deep2) 30%,var(--deep))">
+  <div class="wrap">
+    <div class="lenhead reveal">
+      <div class="head" style="margin:0">
+        <span class="tag">44 നദികൾ</span>
+        <h2>നീളത്തിന്റെ കണക്ക്</h2>
+        <p>ശരാശരി നീളം 64 കിലോമീറ്റർ മാത്രം. 100 കിലോമീറ്ററിലധികം നീളമുള്ളത് 11 നദികൾക്ക്. മഴക്കാലത്ത് നിറഞ്ഞൊഴുകി, വേനലിൽ ചുരുങ്ങുന്ന മൺസൂൺ നദികളാണ് മിക്കതും.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <div class="seg" id="seg"><button class="on" data-f="all">എല്ലാം</button><button data-f="west">പടിഞ്ഞാറ്</button><button data-f="east">കിഴക്ക്</button></div>
+        <input class="search" id="q" type="search" placeholder="നദി / ജില്ല തിരയൂ" aria-label="നദി തിരയുക">
+      </div>
+    </div>
+    <div class="bars reveal" id="bars"></div>
+    <p class="lennote">നീളം: Wikipedia “List of rivers of Kerala” പട്ടിക പ്രകാരം. കിഴക്കോട്ടൊഴുകുന്ന നദികളുടെ കേരളത്തിനുള്ളിലെ നീളം മാത്രം. ചില ഉറവിടങ്ങളിൽ നേരിയ വ്യത്യാസങ്ങൾ കാണാം (ഉദാ: വളപട്ടണം 110 / 130 കി.മീ).</p>
+  </div>
+</section>
+
+<section id="pradhanam">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">ഏറ്റവും നീളമുള്ള മൂന്ന്</span>
+      <h2>പെരിയാർ, നിള, പമ്പ</h2>
+    </div>
+
+    <article class="big reveal">
+      <div class="ph"><img data-img="periyar" alt="പെരിയാർ" loading="lazy"><div class="num">01<small>244 കി.മീ</small></div><small data-credit-line="periyar"></small></div>
+      <div>
+        <h3>പെരിയാർ</h3>
+        <div class="aka">“കേരളത്തിന്റെ ജീവരേഖ” · പഴയ പേര് “ചൂർണി”</div>
+        <p>ഇടുക്കിയിൽ പെരിയാർ കടുവാസങ്കേതത്തിന്റെ തെക്കേ അതിരിലുള്ള ചൊക്കമ്പെട്ടി മലയിൽ നിന്ന് ഉത്ഭവിക്കുന്നു. മുല്ലപ്പെരിയാർ, ഇടുക്കി, ഭൂതത്താൻകെട്ട് എന്നിവ കടന്ന് ആലുവയിൽ രണ്ടായി പിരിയുന്നു. ഒരു കൈവഴി മുനമ്പത്ത് കടലിലും മറ്റേത് വരാപ്പുഴയിൽ വേമ്പനാട്ട് കായലിലും ചേരുന്നു.</p>
+        <p>കൊച്ചിയുടെ കുടിവെള്ളവും കേരളത്തിന്റെ വൈദ്യുതിയുടെ വലിയൊരു പങ്കും പെരിയാറിൽ നിന്നാണ്. ഏലൂർ-എടയാർ വ്യവസായമേഖല ഇതിന്റെ തീരത്താണ്. ആലുവ മണപ്പുറത്തെ ശിവരാത്രി പ്രശസ്തം.</p>
+        <div class="facts">
+          <div><b>5,398 ച.കി.മീ</b><span>വൃഷ്ടിപ്രദേശം</span></div>
+          <div><b>780 MW</b><span>ഇടുക്കി ജലവൈദ്യുത പദ്ധതി</span></div>
+          <div><b>മുതിരപ്പുഴ, ഇടമലയാർ</b><span>പ്രധാന പോഷകനദികൾ</span></div>
+          <div><b>മുനമ്പം / വരാപ്പുഴ</b><span>രണ്ട് അഴിമുഖങ്ങൾ</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="big rev reveal">
+      <div class="ph"><img data-img="bharatha" alt="ഭാരതപ്പുഴ" loading="lazy"><div class="num">02<small>209 കി.മീ</small></div><small data-credit-line="bharatha"></small></div>
+      <div>
+        <h3>ഭാരതപ്പുഴ</h3>
+        <div class="aka">നിള · പേരാർ · പൊന്നാനിപ്പുഴ</div>
+        <p>തമിഴ്നാട്ടിലെ ആനമലയിൽ നിന്ന് പിറന്ന്, പാലക്കാട് ചുരം വഴി കേരളത്തിലെത്തി, പൊന്നാനിയിൽ കടലിൽ ചേരുന്നു. കേരളത്തിലെ ഏറ്റവും വലിയ നദീതടം ഇതിനാണ്. മലമ്പുഴ ഉൾപ്പെടെ പതിനൊന്ന് ജലസംഭരണികൾ ഈ നദീതടത്തിലുണ്ട്.</p>
+        <p>മലയാള സംസ്കാരത്തിന്റെ തൊട്ടിൽ. ചെറുതുരുത്തിയിലെ കേരള കലാമണ്ഡലം, തിരുനാവായയിലെ മാമാങ്കം, എം.ടി.യുടെയും കുഞ്ചൻ നമ്പ്യാരുടെയും തുഞ്ചത്തെഴുത്തച്ഛന്റെയും ഓർമകൾ ഈ തീരത്താണ്. ഇന്ന് മണലൂറ്റൽ കാരണം വേനലിൽ പലയിടത്തും ഒഴുക്ക് നിലയ്ക്കുന്നു.</p>
+        <div class="facts">
+          <div><b>6,186 ച.കി.മീ</b><span>വൃഷ്ടിപ്രദേശം (ഏറ്റവും വലുത്)</span></div>
+          <div><b>11</b><span>ജലസംഭരണികൾ</span></div>
+          <div><b>തൂതപ്പുഴ, ഗായത്രി</b><span>കൽപ്പാത്തി, കണ്ണാടിപ്പുഴ</span></div>
+          <div><b>പൊന്നാനി</b><span>അഴിമുഖം</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="big reveal">
+      <div class="ph"><img data-img="pamba" alt="പമ്പ" loading="lazy"><div class="num">03<small>176 കി.മീ</small></div><small data-credit-line="pamba"></small></div>
+      <div>
+        <h3>പമ്പ</h3>
+        <div class="aka">“ദക്ഷിണ ഭാഗീരഥി”</div>
+        <p>പീരുമേട് പീഠഭൂമിയിലെ പുളച്ചിമലയിൽ, ഏകദേശം 1,650 മീറ്റർ ഉയരത്തിൽ നിന്ന് ഉത്ഭവിക്കുന്നു. പൂർണ്ണമായും കേരളത്തിനുള്ളിൽ ഒഴുകുന്ന ഏറ്റവും നീളമുള്ള നദി. പഴയ തിരുവിതാംകൂറിലെ ഏറ്റവും നീളമുള്ള നദിയും ഇതുതന്നെ. കുട്ടനാട്ടിലൂടെ ഒഴുകി വേമ്പനാട്ട് കായലിൽ ചേരുന്നു.</p>
+        <p>ശബരിമല തീർത്ഥാടകർ സ്നാനം ചെയ്യുന്ന പുണ്യനദി. ആറന്മുള വള്ളംകളി, ചമ്പക്കുളം മൂലം വള്ളംകളി, മാരാമൺ കൺവൻഷൻ എന്നിവ പമ്പയുടെ തീരത്ത് നടക്കുന്നു.</p>
+        <div class="facts">
+          <div><b>2,235 ച.കി.മീ</b><span>വൃഷ്ടിപ്രദേശം, മുഴുവൻ കേരളത്തിൽ</span></div>
+          <div><b>കക്കി, അഴുത</b><span>കക്കാട്ടാർ, കല്ലാർ: പോഷകനദികൾ</span></div>
+          <div><b>കുട്ടനാട്</b><span>സമുദ്രനിരപ്പിന് താഴെയുള്ള കൃഷി</span></div>
+          <div><b>വേമ്പനാട്</b><span>ചേരുന്നയിടം</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section style="padding-top:40px">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">മറ്റ് പ്രധാന നദികൾ</span>
+      <h2>പടിഞ്ഞാറോട്ടൊഴുകുന്ന വലിയ നദികൾ</h2>
+      <p>ഓരോ കാർഡിലും തൊട്ടാൽ ഭൂപടത്തിൽ ആ നദിയുടെ വഴി തെളിയും.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section id="kizhakku" class="east-sec">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">ഒഴുക്കിനെതിരെ</span>
+      <h2>കിഴക്കോട്ടൊഴുകുന്ന മൂന്ന് നദികൾ</h2>
+      <p>44-ൽ മൂന്ന് നദികൾ മാത്രം സഹ്യനെ കടന്ന് കിഴക്കോട്ട് ഒഴുകുന്നു. മൂന്നും ഒടുവിൽ കാവേരിയിൽ ചേർന്ന് ബംഗാൾ ഉൾക്കടലിലെത്തുന്നു.</p>
+    </div>
+    <div class="east" id="east"></div>
+  </div>
+</section>
+
+<section id="samskaram">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">പുഴയും മലയാളിയും</span>
+      <h2>തീരങ്ങളിലെ ഉത്സവങ്ങൾ</h2>
+      <p>വള്ളംകളിയും ശിവരാത്രിയും കലയും കൃഷിയും. കേരളത്തിന്റെ സാംസ്കാരിക കലണ്ടർ പുഴകളോട് ചേർന്നാണ്.</p>
+    </div>
+    <div class="culture">
+      <div class="cult reveal"><img data-img="aranmula" alt="ആറന്മുള വള്ളംകളി" loading="lazy"><div class="bd"><div class="w">പമ്പ · ചിങ്ങം</div><h3>ആറന്മുള വള്ളംകളി</h3><p>പള്ളിയോടങ്ങൾ വഞ്ചിപ്പാട്ടിന്റെ താളത്തിൽ തുഴയുന്ന ഉത്രട്ടാതി ജലോത്സവം.</p></div></div>
+      <div class="cult reveal"><img data-img="periyar2" alt="ആലുവ മണപ്പുറം" loading="lazy"><div class="bd"><div class="w">പെരിയാർ · കുംഭം</div><h3>ആലുവ ശിവരാത്രി</h3><p>പെരിയാറിന്റെ മണപ്പുറത്ത് പിതൃതർപ്പണത്തിന് ലക്ഷങ്ങൾ എത്തുന്ന രാത്രി.</p></div></div>
+      <div class="cult reveal"><img data-img="bharatha2" alt="ഭാരതപ്പുഴ" loading="lazy"><div class="bd"><div class="w">ഭാരതപ്പുഴ</div><h3>നിളയുടെ കല</h3><p>കലാമണ്ഡലം, മാമാങ്കം, തുഞ്ചൻപറമ്പ്. മലയാളത്തിന്റെ കലയും സാഹിത്യവും വളർന്ന തീരം.</p></div></div>
+      <div class="cult reveal"><img data-img="vembanad" alt="വേമ്പനാട് കായൽ" loading="lazy"><div class="bd"><div class="w">പമ്പ, മീനച്ചിൽ, മൂവാറ്റുപുഴ</div><h3>വേമ്പനാടും കുട്ടനാടും</h3><p>അഞ്ച് നദികൾ ചേരുന്ന കായൽ. കെട്ടുവള്ളങ്ങളും നെഹ്രു ട്രോഫി വള്ളംകളിയും.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="anakettu" style="background:linear-gradient(180deg,var(--deep),var(--deep2))">
+  <div class="wrap split">
+    <div class="ph reveal"><img data-img="idukki" alt="ഇടുക്കി ആർച്ച് ഡാം" loading="lazy"><small data-credit-line="idukki"></small></div>
+    <div class="reveal">
+      <span class="tag">അണക്കെട്ടുകൾ</span>
+      <h2 style="font-size:clamp(2rem,4vw,3rem);margin:12px 0">നദികളെ മെരുക്കിയ മതിലുകൾ</h2>
+      <p style="color:var(--muted)">കേരളത്തിന്റെ വൈദ്യുതിയുടെ ഭൂരിഭാഗവും ജലവൈദ്യുതിയാണ്. ജലസേചനവും കുടിവെള്ളവും പ്രളയനിയന്ത്രണവും ഈ അണക്കെട്ടുകളെ ആശ്രയിക്കുന്നു.</p>
+      <div class="dams">
+        <div class="dam"><b>ഇടുക്കി</b><div><h4>പെരിയാർ · 1973</h4><p>കുറവൻ-കുറത്തി മലകൾക്കിടയിൽ പണിത, ഏഷ്യയിലെ ആദ്യകാല കൂറ്റൻ ആർച്ച് ഡാമുകളിൽ ഒന്ന്. ചെറുതോണി, കുളമാവ് അണകൾ ചേർന്ന പദ്ധതി.</p></div></div>
+        <div class="dam"><b>മുല്ലപ്പെരിയാർ</b><div><h4>പെരിയാർ · 1895</h4><p>തമിഴ്നാടിന് വെള്ളം തിരിച്ചുവിടാൻ ബ്രിട്ടീഷ് കാലത്ത് ചുണ്ണാമ്പും സുർക്കിയും കൊണ്ട് പണിത അണ. സുരക്ഷയെച്ചൊല്ലി ഇന്നും തർക്കം.</p></div></div>
+        <div class="dam"><b>മലമ്പുഴ</b><div><h4>ഭാരതപ്പുഴ (കൽപ്പാത്തി) · 1955</h4><p>ഭാരതപ്പുഴ തടത്തിലെ ഏറ്റവും വലിയ ജലസംഭരണി. ഉദ്യാനത്തിനും കാനായിയുടെ യക്ഷിശില്പത്തിനും പ്രശസ്തം.</p></div></div>
+        <div class="dam"><b>തെന്മല</b><div><h4>കല്ലട · പരപ്പാർ</h4><p>കല്ലട ജലസേചന പദ്ധതിയുടെ ഭാഗം. ഇന്ത്യയിലെ ആദ്യത്തെ ആസൂത്രിത ഇക്കോടൂറിസം കേന്ദ്രം ഇവിടെയാണ്.</p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:80px">
+    <div class="alert reveal">
+      <h3>2018: നദികൾ കരകവിഞ്ഞ ഓഗസ്റ്റ്</h3>
+      <p>2018 ഓഗസ്റ്റിലെ അതിതീവ്ര മഴയിൽ കേരളത്തിലെ നദികൾ ഒരു നൂറ്റാണ്ടിനിടയിലെ ഏറ്റവും വലിയ പ്രളയം സൃഷ്ടിച്ചു. ഇടുക്കി ഉൾപ്പെടെ ഡസൻകണക്കിന് അണക്കെട്ടുകളുടെ ഷട്ടറുകൾ തുറക്കേണ്ടി വന്നു. പെരിയാറിന്റെയും പമ്പയുടെയും തീരങ്ങൾ വെള്ളത്തിനടിയിലായി. നാനൂറിലധികം പേർക്ക് ജീവൻ നഷ്ടപ്പെട്ടു.</p>
+      <p>മത്സ്യത്തൊഴിലാളികൾ സ്വന്തം വള്ളങ്ങളുമായി എത്തി ആയിരങ്ങളെ രക്ഷിച്ചത് ആ ദിവസങ്ങളുടെ മായാത്ത ഓർമയാണ്.</p>
+    </div>
+    <div class="threats reveal">
+      <div><h4>മണലൂറ്റൽ</h4><p>അനിയന്ത്രിതമായ മണൽഖനനം നദികളുടെ അടിത്തട്ട് താഴ്ത്തി, ഭൂഗർഭജലം കുറച്ചു. നിളയാണ് ഏറ്റവും വലിയ ഇര.</p></div>
+      <div><h4>മലിനീകരണം</h4><p>വ്യവസായ മാലിന്യവും നഗരമാലിന്യവും പ്ലാസ്റ്റിക്കും. ഏലൂർ-എടയാർ ഭാഗത്ത് പെരിയാർ പലതവണ നിറം മാറി.</p></div>
+      <div><h4>വേനലിലെ വരൾച്ച</h4><p>മഴയെ മാത്രം ആശ്രയിക്കുന്ന ഹ്രസ്വനദികൾ. കാടും നീർത്തടങ്ങളും കുറഞ്ഞതോടെ വേനലിൽ പല പുഴകളും നീർച്ചാലുകളായി ചുരുങ്ങുന്നു.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="sources">
+  <div class="wrap cols">
+    <div>
+      <h2>ഉറവിടങ്ങൾ</h2>
+      <ul>
+        <li>Wikipedia: List of rivers of Kerala (44 നദികളുടെ നീളം)</li>
+        <li>Wikipedia: Periyar River, Bharathappuzha, Pamba River</li>
+        <li>CWRDM (ജലവിഭവ വികസന-മാനേജ്മെന്റ് കേന്ദ്രം), കോഴിക്കോട്</li>
+        <li>കേരള ജലവിഭവ വകുപ്പ്, KSEB: അണക്കെട്ട് വിവരങ്ങൾ</li>
+        <li>Kerala State Disaster Management Authority: 2018 പ്രളയം</li>
+      </ul>
+      <p class="disc">നദീപാതകൾ ഭൂപടത്തിൽ ഏകദേശം മാത്രം. ചില നദികളുടെ നീളത്തിലും ഉത്ഭവസ്ഥാനത്തിലും ഉറവിടങ്ങൾക്കിടയിൽ വ്യത്യാസമുണ്ട്.</p>
+    </div>
+    <div>
+      <h2>ചിത്രങ്ങൾ</h2>
+      <ul id="credits"></ul>
+    </div>
+  </div>
+</div>
+<footer><div class="wrap">
+  <span>© 2026 · കേരളത്തിലെ നദികൾ. ചിത്രങ്ങൾ Wikimedia Commons, അതത് ലൈസൻസ് പ്രകാരം.</span>
+  <a class="xs" href="#top" aria-label="Crafted by Xtract Studio"><span class="xs-badge"><img src="assets/xtract-logo.png" alt="Xtract Studio"></span><span><small>Crafted by</small><strong>Xtract Studio</strong></span></a>
+</div></footer>
+
+<script>
+const CREDITS={"hero":{"label":"അതിരപ്പിള്ളി വെള്ളച്ചാട്ടം, ചാലക്കുടിപ്പുഴ","artist":"Challiyan at Malayalam Wikipedia","lic":"Public domain","page":"https://commons.wikimedia.org/wiki/File:Athirapilly_waterfalls.jpg"},"periyar":{"artist":"Ranjithsiji","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:View_of_periyar_river_from_mangalapuzha_bridge.jpg"},"periyar2":{"label":"ആലുവയിൽ പെരിയാർ","artist":"Suresh Babunair","lic":"CC BY 3.0","page":"https://commons.wikimedia.org/wiki/File:Periyar_at_aluva_manalpuram_-_panoramio.jpg"},"idukki":{"label":"ഇടുക്കി കമാന അണക്കെട്ട്","artist":"Rameshng","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Idukki_arch_Dam_view_5945.JPG"},"bharatha":{"artist":"Ganesh Mohan T","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Bharathapuzha.jpg"},"bharatha2":{"label":"നിളയുടെ മണൽത്തീരം","artist":"Navaneeth Krishnan S","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Sunset_at_Bharathappuzha,_Ottappalam.jpg"},"pamba":{"artist":"Noblevmy at Malayalam Wikipedia","lic":"CC BY 2.5","page":"https://commons.wikimedia.org/wiki/File:%E0%B4%AA%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B4%BE%E0%B4%A8%E0%B4%A6%E0%B4%BF.JPG"},"aranmula":{"label":"ആറന്മുള വള്ളംകളി, പമ്പ","artist":"Sreeraj.n1","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Aranmula_boat_race_4.jpg"},"vembanad":{"label":"വേമ്പനാട്ട് കായലിൽ കെട്ടുവള്ളം","artist":"Vyacheslav Argenberg","lic":"CC BY 4.0","page":"https://commons.wikimedia.org/wiki/File:Kerala_backwaters,_Vembanad_Lake,_India.jpg"},"chaliyar":{"artist":"Dhruvarahjs at Malayalam Wikipedia","lic":"CC BY-SA 2.5","page":"https://commons.wikimedia.org/wiki/File:Chaliyaar_calicut_bypass.JPG"},"chalakudy":{"artist":"Jan J George","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Chalakudy_River_bank_on_a_summer_sunrise.jpg"},"kadalundi":{"artist":"Gannu03","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Kadalundi_2.jpg"},"achankovil":{"artist":"Athulvis","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Achankovil_river_from_Achankovil_forest_06.jpg"},"kallada":{"artist":"Abhilaljith","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Kallada_river_near_Uppood.jpg"},"muvattupuzha":{"artist":"Suresh Babunair","lic":"CC BY 3.0","page":"https://commons.wikimedia.org/wiki/File:Muvattupuzha_river_at_pazhoor_-_panoramio.jpg"},"valapattanam":{"artist":"Afsarnayakkan","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Keeriyad_Valapattanam_river_2006.jpg"},"chandragiri":{"artist":"Anikatipalla","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Chandragiri_River.jpg"},"meenachil":{"artist":"Sajetpa at Malayalam Wikipedia","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:%E0%B4%AE%E0%B5%80%E0%B4%A8%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%BF%E0%B4%B2%E0%B4%BE%E0%B5%BC_%E0%B4%88%E0%B4%B0%E0%B4%BE%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%81%E0%B4%AA%E0%B5%87%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AF%E0%B4%BF%E0%B5%BD.jpg"},"neyyar":{"artist":"Rahulrnath001","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:Neyyar_river.jpg"},"karamana":{"artist":"Shishirdasika","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Karamana_Aruvikkara.jpg"},"kuttiadi":{"label":"കക്കയം അണക്കെട്ട്, കുറ്റ്യാടി","artist":"KSEB","lic":"CC BY-SA 2.5","page":"https://commons.wikimedia.org/wiki/File:Kuttiady-Kakkayam.jpg"},"manimala":{"artist":"Harinath r","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:River_Manimala_Manimala.jpg"},"vamanapuram":{"artist":"Gokulsgopan","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:LetItFlow.jpg"},"kabani":{"artist":"Ingo Mehling","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Wayanad_-_Kabini_River_at_Kuravadweep.jpg"},"bhavani":{"artist":"Nativeplants garden","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Bhavani_river_(52767).jpg"},"pambar":{"label":"തൂവാനത്തിന് താഴെ പാമ്പാർ, ചിന്നാർ","artist":"Jaseem Hamza","lic":"CC BY 3.0","page":"https://commons.wikimedia.org/wiki/File:Pambar_River_(below_Thoovanam_Waterfalls)_Chinnar_Wildlife_Sanctuary,_Munnar_(with_sky)_-_panoramio.jpg"}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cline=k=>{const c=CREDITS[k];return c?`${c.label?c.label+" · ":""}ഫോട്ടോ: ${c.artist} · ${c.lic}`:""};
+const imgOf=k=>CREDITS[k]?`assets/${k}.jpg`:"";
+
+/* all 44 rivers: [key, Malayalam, English, km, dir, district] */
+const ALL=[
+["periyar","പെരിയാർ","Periyar",244,"w","ഇടുക്കി, എറണാകുളം"],["bharatha","ഭാരതപ്പുഴ","Bharathappuzha",209,"w","പാലക്കാട്, തൃശൂർ, മലപ്പുറം"],["pamba","പമ്പ","Pamba",176,"w","പത്തനംതിട്ട, ആലപ്പുഴ"],
+["chaliyar","ചാലിയാർ","Chaliyar",169,"w","വയനാട്, മലപ്പുറം, കോഴിക്കോട്"],["chalakudy","ചാലക്കുടിപ്പുഴ","Chalakudy",145,"w","തൃശൂർ, എറണാകുളം"],["kadalundi","കടലുണ്ടിപ്പുഴ","Kadalundi",130,"w","പാലക്കാട്, മലപ്പുറം"],
+["achankovil","അച്ചൻകോവിലാർ","Achankovil",128,"w","പത്തനംതിട്ട, ആലപ്പുഴ"],["kallada","കല്ലടയാർ","Kallada",121,"w","കൊല്ലം"],["muvattupuzha","മൂവാറ്റുപുഴയാർ","Muvattupuzha",121,"w","ഇടുക്കി, എറണാകുളം, കോട്ടയം"],
+["valapattanam","വളപട്ടണം പുഴ","Valapattanam",110,"w","കണ്ണൂർ"],["chandragiri","ചന്ദ്രഗിരിപ്പുഴ","Chandragiri",105,"w","കാസർകോട്"],["manimala","മണിമലയാർ","Manimala",90,"w","ഇടുക്കി, കോട്ടയം, പത്തനംതിട്ട"],
+["vamanapuram","വാമനപുരം പുഴ","Vamanapuram",88,"w","തിരുവനന്തപുരം"],["kuppam","കുപ്പം പുഴ","Kuppam",88,"w","കണ്ണൂർ"],["meenachil","മീനച്ചിലാർ","Meenachil",78,"w","കോട്ടയം"],
+["kuttiadi","കുറ്റ്യാടിപ്പുഴ","Kuttiyadi",74,"w","കോഴിക്കോട്"],["karamana","കരമനയാർ","Karamana",68,"w","തിരുവനന്തപുരം"],["shiriya","ഷിറിയ പുഴ","Shiriya",68,"w","കാസർകോട്"],
+["kariangode","കാര്യങ്കോട് പുഴ","Kariangode",64,"w","കാസർകോട്, കണ്ണൂർ"],["ithikkara","ഇത്തിക്കരയാർ","Ithikkara",56,"w","കൊല്ലം"],["neyyar","നെയ്യാർ","Neyyar",56,"w","തിരുവനന്തപുരം"],
+["mahe","മയ്യഴിപ്പുഴ","Mahe",54,"w","കണ്ണൂർ, കോഴിക്കോട്"],["keecheri","കീച്ചേരിപ്പുഴ","Keecheri",51,"w","തൃശൂർ"],["perumba","പെരുമ്പ പുഴ","Perumba",51,"w","കണ്ണൂർ"],
+["uppala","ഉപ്പള പുഴ","Uppala",50,"w","കാസർകോട്"],["karuvannur","കരുവന്നൂർ പുഴ","Karuvannur",48,"w","തൃശൂർ"],["anjarakandy","അഞ്ചരക്കണ്ടി പുഴ","Anjarakandy",48,"w","കണ്ണൂർ"],
+["tirur","തിരൂർ പുഴ","Tirur",48,"w","മലപ്പുറം"],["neeleshwaram","നീലേശ്വരം പുഴ","Neeleshwaram",46,"w","കാസർകോട്"],["pallikkal","പള്ളിക്കലാർ","Pallikkal",42,"w","കൊല്ലം"],
+["kallai","കല്ലായിപ്പുഴ","Kallayi",40,"w","കോഴിക്കോട്"],["korapuzha","കോരപ്പുഴ","Korapuzha",40,"w","കോഴിക്കോട്"],["mogral","മൊഗ്രാൽ പുഴ","Mogral",34,"w","കാസർകോട്"],
+["kavvayi","കവ്വായി പുഴ","Kavvayi",31,"w","കണ്ണൂർ, കാസർകോട്"],["thanikkudam","താണിക്കുടം പുഴ","Thanikkudam",29,"w","തൃശൂർ"],["thalassery","തലശ്ശേരി പുഴ","Thalassery",28,"w","കണ്ണൂർ"],
+["mamam","മാമം പുഴ","Mamam",27,"w","തിരുവനന്തപുരം"],["chithari","ചിത്താരി പുഴ","Chithari",25,"w","കാസർകോട്"],["ramapuram","രാമപുരം പുഴ","Ramapuram",19,"w","കണ്ണൂർ"],
+["ayiroor","അയിരൂർ പുഴ","Ayiroor",17,"w","കൊല്ലം, തിരുവനന്തപുരം"],["manjeshwaram","മഞ്ചേശ്വരം പുഴ","Manjeswaram",16,"w","കാസർകോട്"],
+["kabani","കബനി","Kabani",57,"e","വയനാട്"],["bhavani","ഭവാനി","Bhavani",38,"e","പാലക്കാട് (അട്ടപ്പാടി)"],["pambar","പാമ്പാർ","Pambar",25,"e","ഇടുക്കി"]];
+
+/* detailed rivers with map paths [lat,lon] origin→mouth */
+const RIV={
+ periyar:{src:"ചൊക്കമ്പെട്ടി മല, ഇടുക്കി",mouth:"മുനമ്പം (കടൽ) / വരാപ്പുഴ (വേമ്പനാട്)",trib:"മുതിരപ്പുഴ, മുല്ലയാർ, ചെറുതോണി, പെരിഞ്ചാൻകുട്ടി, ഇടമലയാർ",note:"കേരളത്തിലെ ഏറ്റവും നീളമുള്ള നദി. ഇടുക്കി, മുല്ലപ്പെരിയാർ അണക്കെട്ടുകൾ; ആലുവയിൽ നിന്ന് കൊച്ചിക്ക് കുടിവെള്ളം.",
+  p:[[9.47,77.27],[9.6,77.17],[9.75,77.06],[9.85,76.97],[9.97,76.85],[10.13,76.66],[10.11,76.47],[10.11,76.35],[10.15,76.25],[10.18,76.19]]},
+ bharatha:{src:"ആനമല, തമിഴ്നാട്",mouth:"പൊന്നാനി, അറബിക്കടൽ",trib:"തൂതപ്പുഴ, ഗായത്രിപ്പുഴ, കൽപ്പാത്തിപ്പുഴ, കണ്ണാടിപ്പുഴ",note:"പാലക്കാട് ചുരത്തിലൂടെ കേരളത്തിലെത്തുന്നു. ഏറ്റവും വലിയ നദീതടം. കലാമണ്ഡലവും തിരുനാവായയും തീരത്ത്.",
+  p:[[10.55,77.0],[10.68,76.85],[10.77,76.65],[10.78,76.5],[10.77,76.38],[10.73,76.27],[10.82,76.12],[10.85,76.03],[10.78,75.93]]},
+ pamba:{src:"പുളച്ചിമല, പീരുമേട് (1,650 മീ)",mouth:"വേമ്പനാട്ട് കായൽ",trib:"അഴുതയാർ, കക്കിയാർ, കക്കാട്ടാർ, കല്ലാർ, വരട്ടാർ",note:"ശബരിമല തീർത്ഥാടനത്തിന്റെ പുണ്യനദി. ആറന്മുള വള്ളംകളിയും മാരാമൺ കൺവൻഷനും ഇതിന്റെ തീരത്ത്.",
+  p:[[9.5,77.15],[9.43,77.08],[9.4,76.92],[9.38,76.78],[9.33,76.68],[9.37,76.55],[9.42,76.45],[9.5,76.38]]},
+ chaliyar:{src:"ഇളമ്പാലേരി കുന്നുകൾ, വയനാട്",mouth:"ബേപ്പൂർ, അറബിക്കടൽ",trib:"ചാലിപ്പുഴ, ഇരുവഴിഞ്ഞിപ്പുഴ, പുന്നപ്പുഴ, കരിമ്പുഴ",note:"നിലമ്പൂരിലെ തേക്കുകാടുകളിലൂടെ ഒഴുകുന്നു. ബേപ്പൂരിലെ ഉരു നിർമ്മാണം ഈ അഴിമുഖത്താണ്. പണ്ട് സ്വർണ്ണമണൽ അരിച്ചെടുത്തിരുന്ന പുഴ.",
+  p:[[11.52,76.37],[11.4,76.32],[11.28,76.23],[11.25,76.1],[11.22,76.0],[11.18,75.86],[11.17,75.8]]},
+ chalakudy:{src:"ആനമല (പറമ്പിക്കുളം, ഷോളയാർ)",mouth:"പെരിയാറിൽ (പുത്തൻവേലിക്കര)",trib:"പറമ്പിക്കുളം, ഷോളയാർ, കാരപ്പാറ, കുരിയാർകുട്ടി",note:"അതിരപ്പിള്ളി, വാഴച്ചാൽ വെള്ളച്ചാട്ടങ്ങൾ. കേരളത്തിലെ നദികളിൽ ഏറ്റവും കൂടുതൽ മത്സ്യവൈവിധ്യമുള്ളവയിൽ ഒന്ന്.",
+  p:[[10.38,76.82],[10.32,76.68],[10.29,76.57],[10.3,76.45],[10.3,76.33],[10.2,76.26],[10.17,76.24]]},
+ kadalundi:{src:"സൈലന്റ് വാലിക്ക് പടിഞ്ഞാറ്, പശ്ചിമഘട്ടം",mouth:"കടലുണ്ടി, അറബിക്കടൽ",trib:"ഒലിപ്പുഴ, വെള്ളിയാർ",note:"അഴിമുഖത്തെ കടലുണ്ടി-വള്ളിക്കുന്ന് പക്ഷിസങ്കേതം ദേശാടനപ്പക്ഷികളുടെ താവളം.",
+  p:[[11.1,76.42],[11.07,76.25],[11.05,76.07],[11.07,75.95],[11.13,75.83]]},
+ achankovil:{src:"പശുക്കിടാമേട്, ഋഷിമല",mouth:"പമ്പയിൽ (വീയപുരം)",trib:"",note:"അച്ചൻകോവിൽ ശാസ്താക്ഷേത്രത്തിന്റെ പേരിൽ അറിയപ്പെടുന്നു. കോന്നി, പന്തളം വഴി ഒഴുകി പമ്പയിൽ ചേരുന്നു.",
+  p:[[9.1,77.17],[9.17,77.0],[9.23,76.85],[9.22,76.68],[9.28,76.55],[9.32,76.45]]},
+ kallada:{src:"കുളത്തൂപ്പുഴ മലകൾ (മൂന്ന് പുഴകൾ ചേർന്ന്)",mouth:"അഷ്ടമുടി കായൽ",trib:"കുളത്തൂപ്പുഴ, ചെന്തുരുണി, കൽത്തുരുത്തി",note:"തെന്മല (പരപ്പാർ) അണക്കെട്ട് കല്ലട ജലസേചന പദ്ധതിയുടെ ഭാഗം. പുനലൂർ തൂക്കുപാലം ഈ പുഴയ്ക്ക് കുറുകെ.",
+  p:[[8.9,77.12],[8.96,77.06],[9.01,76.92],[9.02,76.78],[9.02,76.68],[8.98,76.6]]},
+ muvattupuzha:{src:"തൊടുപുഴ, കാളിയാർ, കോതമംഗലം പുഴകൾ ചേർന്ന്",mouth:"വേമ്പനാട്ട് കായൽ (വൈക്കം)",trib:"തൊടുപുഴയാർ, കാളിയാർ, കോതയാർ",note:"“മൂന്ന് ആറുകൾ” ചേരുന്നിടം എന്നാണ് പേരിന്റെ അർത്ഥം. മൂലമറ്റം വൈദ്യുതനിലയത്തിലെ വെള്ളം ഈ പുഴയിലേക്കാണ് ഒഴുകുന്നത്.",
+  p:[[9.82,76.88],[9.9,76.72],[9.98,76.58],[9.87,76.49],[9.8,76.45],[9.75,76.4]]},
+ valapattanam:{src:"ബ്രഹ്മഗിരി, കർണാടക (കുടക്)",mouth:"അഴീക്കൽ, അറബിക്കടൽ",trib:"ബാരാപ്പുഴ, ശ്രീകണ്ഠാപുരം പുഴ, ആറളം പുഴ",note:"കണ്ണൂരിലെ ഏറ്റവും വലിയ നദി. പഴശ്ശി അണക്കെട്ട് ഈ പുഴയിൽ. വടക്കൻ മലബാറിന്റെ വ്യാപാരപ്പാത.",
+  p:[[12.05,75.95],[12.0,75.78],[11.98,75.67],[11.96,75.5],[11.93,75.35],[11.94,75.29]]},
+ chandragiri:{src:"പട്ടിമല, കുടക് (കർണാടക)",mouth:"ചന്ദ്രഗിരി (കാസർകോട്), അറബിക്കടൽ",trib:"പയസ്വിനി",note:"കാസർകോട്ടെ ഏറ്റവും വലിയ നദി. പണ്ട് തുളുനാടിനെയും മലനാടിനെയും വേർതിരിച്ച അതിരായി കരുതപ്പെട്ടിരുന്നു. തീരത്ത് ചന്ദ്രഗിരി കോട്ട.",
+  p:[[12.43,75.62],[12.5,75.42],[12.48,75.25],[12.47,75.1],[12.47,75.0]]},
+ manimala:{src:"മുത്തവര കുന്നുകൾ, ഇടുക്കി",mouth:"പമ്പയിൽ (മുട്ടാർ)",trib:"",note:"മുണ്ടക്കയം, മണിമല, മല്ലപ്പള്ളി വഴി ഒഴുകി കുട്ടനാട്ടിൽ പമ്പയിൽ ചേരുന്നു.",
+  p:[[9.6,76.95],[9.55,76.85],[9.49,76.74],[9.42,76.64],[9.38,76.52]]},
+ vamanapuram:{src:"ചെമ്മുഞ്ചി മൊട്ട, പൊന്മുടി",mouth:"അഞ്ചുതെങ്ങ് കായൽ",trib:"ചിറ്റാർ",note:"തിരുവനന്തപുരം ജില്ലയിലെ ഏറ്റവും നീളമുള്ള നദി. അഞ്ചുതെങ്ങിലെ പഴയ ഇംഗ്ലീഷ് കോട്ടയ്ക്കരികിൽ കായലിൽ ചേരുന്നു.",
+  p:[[8.75,77.1],[8.73,76.98],[8.72,76.9],[8.68,76.8],[8.66,76.77]]},
+ meenachil:{src:"അറക്കുളം മലകൾ, വാഗമൺ",mouth:"വേമ്പനാട്ട് കായൽ",trib:"",note:"പാലാ, കോട്ടയം നഗരങ്ങളിലൂടെ ഒഴുകുന്നു. അരുന്ധതി റോയിയുടെ “ദി ഗോഡ് ഓഫ് സ്മോൾ തിങ്സ്” എന്ന നോവലിലെ പുഴ.",
+  p:[[9.75,76.88],[9.71,76.75],[9.71,76.68],[9.62,76.55],[9.6,76.47],[9.62,76.4]]},
+ kuttiadi:{src:"നരിക്കോട്ട മലനിര, വയനാട്",mouth:"കോട്ടക്കൽ (വടകര), അറബിക്കടൽ",trib:"",note:"കക്കയത്തെ കുറ്റ്യാടി ജലവൈദ്യുത പദ്ധതി ഈ പുഴയിൽ. കുഞ്ഞാലി മരക്കാരുടെ കോട്ടക്കൽ അഴിമുഖത്ത്.",
+  p:[[11.68,75.95],[11.65,75.85],[11.65,75.76],[11.62,75.65],[11.6,75.58]]},
+ karamana:{src:"അഗസ്ത്യമല / ചെമ്മുഞ്ചി മൊട്ട",mouth:"തിരുവല്ലം, അറബിക്കടൽ",trib:"കിള്ളിയാർ",note:"തിരുവനന്തപുരം നഗരത്തിന്റെ കുടിവെള്ള സ്രോതസ്സ്; പേപ്പാറ, അരുവിക്കര അണകൾ.",
+  p:[[8.67,77.15],[8.6,77.06],[8.55,77.0],[8.48,76.97],[8.43,76.95]]},
+ neyyar:{src:"അഗസ്ത്യമല",mouth:"പൂവാർ, അറബിക്കടൽ",trib:"",note:"നെയ്യാർ അണക്കെട്ടും വന്യജീവി സങ്കേതവും. പൂവാറിലെ അഴിമുഖത്ത് കായലും പുഴയും കടലും ചേരുന്നു.",
+  p:[[8.62,77.24],[8.53,77.15],[8.45,77.12],[8.38,77.1],[8.31,77.07]]},
+ kabani:{src:"വയനാട് (പനമരം, മാനന്തവാടി പുഴകൾ ചേർന്ന്)",mouth:"കാവേരിയിൽ (കർണാടക)",trib:"പനമരം പുഴ, മാനന്തവാടി പുഴ",note:"കിഴക്കോട്ടൊഴുകി കർണാടകയിലെത്തുന്നു. കബനി ജലസംഭരണിയുടെ തീരം ആനക്കൂട്ടങ്ങൾക്ക് പ്രശസ്തം.",
+  p:[[11.62,76.0],[11.74,76.07],[11.8,76.15],[11.83,76.27],[11.88,76.4]]},
+ bhavani:{src:"നീലഗിരി (തമിഴ്നാട്)",mouth:"കാവേരിയിൽ (ഭവാനി, തമിഴ്നാട്)",trib:"ശിരുവാണി, വരഗാർ",note:"തമിഴ്നാട്ടിൽ നിന്ന് അട്ടപ്പാടിയിലൂടെ ചുറ്റിയൊഴുകി വീണ്ടും തമിഴ്നാട്ടിലേക്ക്.",
+  p:[[11.22,76.52],[11.15,76.58],[11.1,76.65],[11.12,76.75]]},
+ pambar:{src:"ഇരവികുളം / ആനമുടി മേഖല",mouth:"അമരാവതി വഴി കാവേരിയിൽ",trib:"",note:"മറയൂരും ചിന്നാർ വന്യജീവി സങ്കേതവും കടന്ന് തമിഴ്നാട്ടിലേക്ക്. വഴിയിൽ തൂവാനം വെള്ളച്ചാട്ടം.",
+  p:[[10.17,77.05],[10.25,77.12],[10.28,77.16],[10.33,77.2],[10.37,77.23]]}
+};
+const D=Object.fromEntries(ALL.map(r=>[r[0],{k:r[0],ml:r[1],en:r[2],km:r[3],dir:r[4],dist:r[5],...(RIV[r[0]]||{})}]));
+
+/* backgrounds + credit lines */
+document.querySelectorAll("[data-bg]").forEach(el=>el.style.backgroundImage=`url(assets/${el.dataset.bg}.jpg)`);
+document.querySelectorAll("[data-img]").forEach(el=>el.src=`assets/${el.dataset.img}.jpg`);
+document.querySelectorAll("[data-credit-line]").forEach(el=>el.textContent=cline(el.dataset.creditLine));
+
+/* map */
+const svg=document.getElementById("kmap");
+const P=(lat,lon)=>[+((lon-74.6)/3.2*400).toFixed(1),+((12.9-lat)/4.9*640).toFixed(1)];
+const outline=[[12.79,74.86],[12.5,74.99],[12.1,75.18],[11.87,75.37],[11.5,75.6],[11.25,75.78],[10.95,75.88],[10.77,75.92],[10.5,76.03],[10.22,76.2],[9.96,76.24],[9.6,76.31],[9.3,76.39],[8.89,76.6],[8.6,76.82],[8.38,76.99],[8.25,77.2],[8.45,77.25],[8.8,77.18],[9.3,77.25],[9.65,77.2],[10.05,77.25],[10.35,77.25],[10.55,76.95],[10.75,76.9],[10.95,76.6],[11.3,76.5],[11.55,76.45],[11.75,76.3],[11.9,76.15],[12.05,75.85],[12.3,75.55],[12.55,75.3],[12.79,74.86]];
+function smooth(pts){const p=pts.map(q=>P(...q));let d=`M${p[0]}`;for(let i=1;i<p.length;i++){const a=p[i-1],b=p[i];const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;d+=` Q${a[0]},${a[1]} ${mx},${my}`}return d+` L${p[p.length-1]}`}
+let g=`<defs><pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(94,224,208,.06)"/></pattern><linearGradient id="land" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f3a3a"/><stop offset="1" stop-color="#1d4a3a"/></linearGradient></defs><rect width="400" height="640" fill="url(#gr)"/>`;
+g+=`<polygon points="${outline.map(p=>P(...p).join(",")).join(" ")}" fill="url(#land)" stroke="rgba(167,243,233,.55)" stroke-width="1.2" stroke-linejoin="round"/>`;
+g+=`<text x="28" y="330" fill="rgba(167,243,233,.35)" font-size="13" font-family="Manjari">അറബിക്കടൽ</text><text x="318" y="210" fill="rgba(167,243,233,.3)" font-size="12" font-family="Manjari" transform="rotate(68 318 210)">പശ്ചിമഘട്ടം</text>`;
+g+=`<g transform="translate(352,56)"><circle r="18" fill="none" stroke="rgba(94,224,208,.4)"/><path d="M0-24 4 0 0 24-4 0z" fill="rgba(94,224,208,.7)"/><text y="-28" text-anchor="middle" fill="#5ee0d0" font-size="10">N</text></g>`;
+const keys=Object.keys(RIV);
+g+=keys.map(k=>{const r=D[k];const d=smooth(r.p);return `<path class="rv${r.dir==="e"?" east":""}" data-k="${k}" d="${d}"/><path class="rv flow" data-f="${k}" d="${d}"/>`}).join("");
+g+=keys.map(k=>{const r=D[k];const s=P(...r.p[0]),m=P(...r.p[r.p.length-1]);const left=r.dir!=="e"&&m[0]<200;return `<circle class="src" data-s="${k}" cx="${s[0]}" cy="${s[1]}" r="4"/><circle class="mouth" data-m="${k}" cx="${m[0]}" cy="${m[1]}" r="4.5"/><text class="lbl" data-l="${k}" x="${(s[0]+m[0])/2}" y="${(s[1]+m[1])/2-8}" text-anchor="middle">${r.ml}</text>`}).join("");
+svg.innerHTML=g;
+const panel=document.getElementById("panel");
+function show(k,scroll){const r=D[k];if(!r)return;
+  svg.querySelectorAll("[data-k],[data-s],[data-m],[data-l]").forEach(el=>{const kk=el.dataset.k||el.dataset.s||el.dataset.m||el.dataset.l;el.classList.toggle("on",kk===k)});
+  svg.querySelectorAll(".rv.flow").forEach(el=>el.style.display=el.dataset.f===k?"":"none");
+  const on=svg.querySelector(`.rv[data-k="${k}"]`);if(on)on.parentNode.appendChild(on);const fl=svg.querySelector(`[data-f="${k}"]`);if(fl)fl.parentNode.appendChild(fl);
+  const im=panel.querySelector("img");const src=imgOf(k);im.style.opacity=0;setTimeout(()=>{if(src){im.src=src;im.alt=r.ml}im.style.opacity=1},200);
+  panel.querySelector(".ph small").textContent=cline(k);
+  panel.querySelector("h3").textContent=r.ml;panel.querySelector(".en").textContent=r.en+" River";
+  panel.querySelector(".k-len").textContent=r.km+" കി.മീ";panel.querySelector(".k-dir").textContent=r.dir==="e"?"കിഴക്കോട്ട്":"പടിഞ്ഞാറോട്ട്";panel.querySelector(".k-dist").textContent=r.dist.split(",")[0];
+  panel.querySelector(".k-src").textContent=r.src||"";panel.querySelector(".k-mouth").textContent=r.mouth||"";panel.querySelector(".k-note").textContent=r.note||"";
+  panel.querySelector(".tribs").textContent=r.trib?"പോഷകനദികൾ: "+r.trib:"";
+  document.querySelectorAll("#chips button").forEach(b=>b.classList.toggle("on",b.dataset.k===k));
+  if(scroll)document.getElementById("bhoopadam").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("chips").innerHTML=keys.map(k=>`<button data-k="${k}" class="${D[k].dir==="e"?"e":""}">${D[k].ml}</button>`).join("");
+document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.k)});
+svg.addEventListener("click",e=>{const p=e.target.closest(".rv");if(p&&p.dataset.k)show(p.dataset.k)});
+show("periyar");
+
+/* length bars */
+const maxKm=244;
+const sorted=[...ALL].sort((a,b)=>b[3]-a[3]);
+document.getElementById("bars").innerHTML=sorted.map((r,i)=>`<div class="lb${r[4]==="e"?" ea":""}" data-dir="${r[4]}" data-s="${esc((r[1]+" "+r[2]+" "+r[5]).toLowerCase())}" data-k="${r[0]}" style="--w:${(r[3]/maxKm*100).toFixed(1)}%"><span class="n">${i+1}</span><span class="nm">${esc(r[1])}<span class="d">${esc(r[5])}</span></span><span class="tr"><span class="fl"></span></span><span class="km">${r[3]} കി.മീ</span></div>`).join("");
+const barsIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll(".fl").forEach((f,i)=>setTimeout(()=>f.style.width=f.closest(".lb").style.getPropertyValue("--w"),i*25));barsIO.disconnect()}}),{threshold:.05});
+barsIO.observe(document.getElementById("bars"));
+let filt="all";
+function applyFilter(){const q=document.getElementById("q").value.trim().toLowerCase();document.querySelectorAll(".lb").forEach(el=>{const ok=(filt==="all"||(filt==="east")===(el.dataset.dir==="e"))&&(!q||el.dataset.s.includes(q));el.classList.toggle("hide",!ok)})}
+document.getElementById("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filt=b.dataset.f;document.querySelectorAll("#seg button").forEach(x=>x.classList.toggle("on",x===b));applyFilter()});
+document.getElementById("q").addEventListener("input",applyFilter);
+document.getElementById("bars").addEventListener("click",e=>{const b=e.target.closest(".lb");if(b&&RIV[b.dataset.k])show(b.dataset.k,true)});
+
+/* other major river cards */
+const cardKeys=["chaliyar","chalakudy","kadalundi","achankovil","kallada","muvattupuzha","valapattanam","chandragiri","manimala","vamanapuram","meenachil","kuttiadi","karamana","neyyar"];
+document.getElementById("cards").innerHTML=cardKeys.map(k=>{const r=D[k];return `<article class="card reveal" data-k="${k}"><figure><img src="${imgOf(k)}" alt="${esc(r.ml)}" loading="lazy"><span class="km">${r.km} കി.മീ</span></figure><div class="bd"><h3>${esc(r.ml)}</h3><div class="r">${esc(r.src)} → ${esc(r.mouth)}</div><p>${esc(r.note)}</p></div></article>`}).join("");
+document.getElementById("cards").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)show(c.dataset.k,true)});
+
+/* east rivers */
+document.getElementById("east").innerHTML=["kabani","bhavani","pambar"].map(k=>{const r=D[k];return `<article class="ecard reveal"><img src="${imgOf(k)}" alt="${esc(r.ml)}" loading="lazy"><div class="bd"><div class="k">കേരളത്തിൽ ${r.km} കി.മീ · ${esc(r.dist)}</div><h3>${esc(r.ml)}</h3><p>${esc(r.note)}</p><p style="margin-top:8px;color:#bfae8c;font-size:.85rem">ഉത്ഭവം: ${esc(r.src)} · ചേരുന്നത്: ${esc(r.mouth)}</p><small>${esc(cline(k))}</small></div></article>`}).join("");
+
+/* credits */
+document.getElementById("credits").innerHTML=Object.entries(CREDITS).map(([k,c])=>`<li>${esc(c.label||(D[k]?D[k].ml:k))}: <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.artist)}</a> · ${esc(c.lic)}</li>`).join("");
+
+/* nav, progress, reveal */
+const nav=document.getElementById("nav"),bar=document.getElementById("bar");
+addEventListener("scroll",()=>{nav.classList.toggle("scrolled",scrollY>40);bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+"%"},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* flowing water lines in hero */
+(function(){
+  const cv=document.getElementById("flow"),cx=cv.getContext("2d");
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  let W,H,L=[],run=true,t=0;
+  function size(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+    L=Array.from({length:W<700?22:46},()=>({y:Math.random()*H,x:Math.random()*W,len:60+Math.random()*160,v:.6+Math.random()*1.6,a:.05+Math.random()*.16,amp:4+Math.random()*10,ph:Math.random()*6}))}
+  function f(){if(!run)return;t+=.016;cx.clearRect(0,0,W,H);cx.lineWidth=1.2;cx.lineCap="round";
+    L.forEach(l=>{l.x+=l.v;if(l.x-l.len>W){l.x=-20;l.y=Math.random()*H}
+      const gr=cx.createLinearGradient(l.x-l.len,0,l.x,0);gr.addColorStop(0,"rgba(167,243,233,0)");gr.addColorStop(1,`rgba(167,243,233,${l.a})`);cx.strokeStyle=gr;cx.beginPath();
+      for(let i=0;i<=12;i++){const xx=l.x-l.len+l.len*i/12;const yy=l.y+Math.sin(xx*.012+t+l.ph)*l.amp;i?cx.lineTo(xx,yy):cx.moveTo(xx,yy)}cx.stroke()});
+    requestAnimationFrame(f)}
+  size();addEventListener("resize",size);
+  new IntersectionObserver(([e])=>{const w=run;run=e.isIntersecting;if(run&&!w)f()}).observe(cv);f();
+})();
+</script>
+</body>
+</html>

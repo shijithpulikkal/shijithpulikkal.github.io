@@ -89,8 +89,8 @@ window.CATEGORIES = [
   "kind": "landing",
   "url": "dashboards.html?tool=landing",
   "cover": "assets/covers/landing.webp",
-  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes and fishes of Kerala, ancient Kerala history, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
-  "count": 9
+  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes and fishes of Kerala, ancient Kerala history, rivers of Kerala, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
+  "count": 10
  },
  {
   "id": "illustrations",
@@ -1772,6 +1772,18 @@ window.DASHBOARDS = [
   "imgM": "assets/dashboards/landing-charithram-m.webp",
   "url": "landing/charithram/",
   "embed": "landing/charithram/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Rivers of Kerala · കേരളത്തിലെ നദികൾ",
+  "cat": "Nature",
+  "img": "assets/dashboards/landing-nadikal.webp",
+  "imgM": "assets/dashboards/landing-nadikal-m.webp",
+  "url": "landing/nadikal/",
+  "embed": "landing/nadikal/",
   "embedH": 860,
   "w": 1440,
   "h": 900
