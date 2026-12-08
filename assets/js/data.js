@@ -89,8 +89,8 @@ window.CATEGORIES = [
   "kind": "landing",
   "url": "dashboards.html?tool=landing",
   "cover": "assets/covers/landing.webp",
-  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes and fishes of Kerala, ancient Kerala history, rivers of Kerala, Arattupuzha Pooram, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
-  "count": 11
+  "blurb": "Single-page sites with motion, sound and video: Nattika Beach, Malayalam culture and nature pages (Kathakali, Theyyam, snakes and fishes of Kerala, ancient Kerala history, rivers of Kerala, Arattupuzha Pooram, Thriprayar Sree Rama Temple, mango and jackfruit) and the Xtract Studio Signature page. Each one opens live so you can try it.",
+  "count": 12
  },
  {
   "id": "illustrations",
@@ -1796,6 +1796,18 @@ window.DASHBOARDS = [
   "imgM": "assets/dashboards/landing-arattupuzha-m.webp",
   "url": "landing/arattupuzha/",
   "embed": "landing/arattupuzha/",
+  "embedH": 860,
+  "w": 1440,
+  "h": 900
+ },
+ {
+  "tool": "landing",
+  "title": "Thriprayar Sree Rama Temple · തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം",
+  "cat": "Heritage",
+  "img": "assets/dashboards/landing-thriprayar.webp",
+  "imgM": "assets/dashboards/landing-thriprayar-m.webp",
+  "url": "landing/thriprayar/",
+  "embed": "landing/thriprayar/",
   "embedH": 860,
   "w": 1440,
   "h": 900

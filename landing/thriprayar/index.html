@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം · തീവ്രാനദിയുടെ തീരത്ത്</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം: ദ്വാരകയിൽ നിന്ന് കടൽ കടന്നെത്തിയ വിഗ്രഹം, ചതുർബാഹുവായ ശ്രീരാമൻ, വട്ടശ്രീകോവിൽ, വെടിവഴിപാടും മീനൂട്ടും, നാലമ്പലം, ഏകാദശി, ആറാട്ടുപുഴ പൂരം, ചരിത്രം.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Serif+Malayalam:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#070a1c;--deep2:#0c1130;--deep3:#141a42;--ink:#eef0fb;--muted:#a9b0d6;--gold:#f2c46d;--gold2:#ffe2a3;--lotus:#f08fb0;--blue:#5b7cff;--teal:#5fd6c7;
+  --line:rgba(242,196,109,.2);
+  --serif:"Noto Serif Malayalam",Georgia,serif;--sans:"Manjari",system-ui,sans-serif;--latin:"Cormorant Garamond",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:800;line-height:1.35}
+.tag{display:inline-flex;align-items:center;gap:12px;font-size:.84rem;color:var(--gold);font-weight:700}
+.tag::before{content:"";width:34px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--gold))}
+section{position:relative}
+.sec{padding:120px 0}
+.head{max-width:780px;margin-bottom:54px}
+.head h2{font-size:clamp(1.6rem,4.4vw,3.3rem);margin:12px 0}
+.head p{color:var(--muted)}
+.gold-t{background:linear-gradient(180deg,#fff6df 10%,var(--gold2) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;padding:.15em 0 .08em}
+.note{font-size:.78rem;color:var(--muted);margin-top:18px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.4s}
+nav.scrolled{background:rgba(7,10,28,.84);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{text-decoration:none;font-family:var(--serif);font-weight:800;font-size:1.1rem;display:flex;gap:10px;align-items:center}
+.brand svg{width:30px;height:30px}
+nav ul{list-style:none;display:flex;gap:22px;font-size:.9rem}
+nav ul a{text-decoration:none;color:var(--muted);transition:.2s}
+nav ul a:hover{color:var(--gold2)}
+@media(max-width:980px){nav ul{display:none}}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--blue),var(--gold2))}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 60%;transform:scale(1.05);animation:drift 32s ease-in-out infinite alternate;filter:saturate(1.1) brightness(.95)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,10,28,.82),rgba(7,10,28,.35) 60%,rgba(7,10,28,.15)),linear-gradient(180deg,rgba(7,10,28,.5),transparent 25%,transparent 65%,var(--deep))}
+@keyframes drift{to{transform:scale(1.14) translateY(-1.5%)}}
+#shimmer{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen}
+.hero .wrap{position:relative;z-index:2;padding:130px 0 120px}
+.hero .kick{font-size:.95rem;color:var(--gold2);font-weight:700;display:flex;align-items:center;gap:12px}
+.hero .kick::before{content:"";width:46px;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}
+.hero h1{font-size:clamp(2.6rem,7.6vw,6.2rem);line-height:1.18;margin:6px 0 0;padding:.2em 0 .1em;background:linear-gradient(180deg,#fffaf0 15%,var(--gold2) 60%,var(--gold) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(91,124,255,.35))}
+.hero .sub{font-family:var(--serif);font-size:clamp(1.15rem,2.3vw,1.65rem);color:var(--gold2);font-weight:500}
+.hero .sub i{font-family:var(--latin);font-style:italic;color:var(--muted);font-size:.9em}
+.hero p.lead{max-width:640px;margin-top:18px;color:#e2e5f7}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.96rem;transition:.25s}
+.btn.p{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;box-shadow:0 14px 34px -14px rgba(242,196,109,.8)}
+.btn.s{border:1.5px solid rgba(255,226,163,.45);color:var(--gold2)}
+.btn:hover{transform:translateY(-2px)}
+.hero .cap{position:absolute;right:4vw;bottom:24px;z-index:2;font-size:.7rem;color:var(--muted);max-width:380px;text-align:right}
+@media(max-width:700px){.hero .cap{display:none}.hero .wrap{padding:110px 0 90px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:30px 14px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(1.5rem,2.8vw,2.3rem);color:var(--gold2);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--muted);display:block;line-height:1.5;margin-top:4px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-bottom:1px solid var(--line)}.stat:nth-child(2n){border-right:0}}
+
+/* legend journey */
+.legend-sec{background:radial-gradient(ellipse at 70% 30%,#16205a,var(--deep) 65%)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;position:relative}
+.steps::before{content:"";position:absolute;top:48px;left:8%;right:8%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px);opacity:.45}
+.step{position:relative;text-align:center}
+.step .ic{width:96px;height:96px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#22306f,#0c1130);border:1.5px solid var(--line);box-shadow:0 0 0 8px rgba(91,124,255,.08);position:relative;z-index:1;transition:.4s}
+.step:hover .ic{transform:translateY(-4px);border-color:var(--gold)}
+.step .ic svg{width:48px;height:48px}
+.step b{font-family:var(--serif);font-size:1.05rem;color:var(--gold2);display:block}
+.step p{font-size:.86rem;color:#d4d8ef;margin-top:6px;line-height:1.65}
+.step .n{font-family:var(--latin);font-size:.9rem;color:var(--muted)}
+@media(max-width:900px){.steps{grid-template-columns:1fr;gap:26px}.steps::before{top:0;bottom:0;left:48px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--gold) 0 8px,transparent 8px 16px)}.step{display:grid;grid-template-columns:96px 1fr;gap:18px;text-align:left;align-items:center}.step .ic{margin:0}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:34px}}
+.prose p{margin-bottom:16px;color:#dfe2f4}
+.prose p b{color:var(--gold2)}
+.frame{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.9);border:1px solid var(--line)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame small{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 10px;font-size:.7rem;color:#e2e5f7;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.quote{margin-top:24px;padding:18px 22px;border-left:3px solid var(--gold);background:rgba(242,196,109,.06);border-radius:0 14px 14px 0;font-family:var(--serif);color:var(--gold2)}
+.quote small{display:block;font-family:var(--sans);color:var(--muted);font-size:.76rem;margin-top:6px}
+
+/* deity */
+.deity{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+@media(max-width:900px){.deity{grid-template-columns:1fr}}
+.halo{position:relative;aspect-ratio:1;max-width:460px;margin:0 auto;width:100%}
+.halo svg{width:100%;height:100%;overflow:visible}
+.halo .rot{transform-origin:200px 200px;animation:spin 60s linear infinite}
+.dimg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52%;aspect-ratio:286/397;margin:0;border-radius:50% 50% 16px 16px/30% 30% 16px 16px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 0 0 7px rgba(242,196,109,.12),0 0 70px rgba(242,196,109,.4),0 30px 60px -20px rgba(0,0,0,.9)}
+.dimg img{width:100%;height:100%;object-fit:cover}
+.dcap{text-align:center;font-size:.78rem;color:var(--muted);margin-top:-6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.attr{cursor:pointer}
+.attr circle{fill:#0c1130;stroke:var(--gold);stroke-width:1.5;transition:.3s}
+.attr:hover circle,.attr.on circle{fill:#22306f;stroke:var(--gold2);stroke-width:2.5}
+.attr text{font-family:var(--sans);font-size:13px;fill:var(--gold2);text-anchor:middle;pointer-events:none}
+.attrs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.attrs div{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:linear-gradient(180deg,rgba(242,196,109,.06),transparent);transition:.3s}
+.attrs div.on{border-color:var(--gold);background:linear-gradient(180deg,rgba(242,196,109,.16),transparent)}
+.attrs b{font-family:var(--serif);color:var(--gold2);display:block}
+.attrs span{font-size:.86rem;color:#d4d8ef;display:block;margin-top:4px;line-height:1.6}
+@media(max-width:520px){.attrs{grid-template-columns:1fr}}
+
+/* sub deities */
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.subs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.subs{grid-template-columns:1fr}}
+.sd{border:1px solid var(--line);border-radius:20px;padding:24px;background:linear-gradient(160deg,rgba(91,124,255,.1),rgba(7,10,28,.2));transition:.35s;position:relative;overflow:hidden}
+.sd::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(242,196,109,.18),transparent 70%)}
+.sd:hover{transform:translateY(-5px);border-color:rgba(242,196,109,.5)}
+.sd .k{font-size:.76rem;color:var(--teal);font-weight:700}
+.sd h3{font-size:1.25rem;color:var(--gold2);margin:4px 0 8px}
+.sd p{font-size:.9rem;color:#d4d8ef}
+
+/* plan */
+.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:900px){.plan{grid-template-columns:1fr}}
+.planbox{border:1px solid var(--line);border-radius:22px;background:radial-gradient(ellipse at 50% 45%,#141c4c,#0a0e26 70%);overflow:hidden;position:relative}
+.planbox svg{width:100%;height:auto;display:block}
+.pp{cursor:pointer;transition:.3s}
+.pp .s{fill:rgba(242,196,109,.08);stroke:rgba(242,196,109,.55);stroke-width:1.5;transition:.3s}
+.pp:hover .s,.pp.on .s{fill:rgba(242,196,109,.26);stroke:var(--gold2);stroke-width:2.2}
+.pp text,.plbl{font-family:var(--sans);font-size:12.5px;fill:#eef0fb;pointer-events:none;text-anchor:middle}
+.pinfo{border:1px solid var(--line);border-radius:22px;padding:28px;background:linear-gradient(180deg,rgba(242,196,109,.06),transparent);min-height:220px}
+.pinfo h3{font-size:1.5rem;color:var(--gold2)}
+.pinfo p{margin-top:10px;color:#dfe2f4}
+.pfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.pfacts div{border-left:2px solid var(--gold);padding:4px 0 4px 14px}
+.pfacts b{font-family:var(--serif);color:var(--gold2);display:block;font-size:1.05rem}
+.pfacts span{font-size:.8rem;color:var(--muted)}
+.water{animation:wv 6s ease-in-out infinite}
+@keyframes wv{50%{transform:translateX(-6px)}}
+
+/* offerings */
+.offer-hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:900px){.offer-hero{grid-template-columns:1fr}}
+.oh{border-radius:24px;overflow:hidden;position:relative;min-height:420px;display:flex;align-items:flex-end;border:1px solid var(--line)}
+.oh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:1.2s}
+.oh:hover img{transform:scale(1.05)}
+.oh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(7,10,28,.95) 85%)}
+.oh .bd{position:relative;z-index:1;padding:28px}
+.oh .k{font-size:.8rem;color:var(--gold);font-weight:700}
+.oh h3{font-size:1.7rem;color:#fff}
+.oh p{font-size:.92rem;color:#dfe2f4;margin-top:8px}
+.oh small{display:block;font-size:.66rem;color:var(--muted);margin-top:10px}
+.olist{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.olist span{padding:8px 16px;border-radius:99px;border:1px solid var(--line);font-size:.88rem;color:var(--gold2);background:rgba(242,196,109,.05)}
+
+/* nalambalam */
+.nala{background:linear-gradient(180deg,var(--deep),#0b1236 40%,var(--deep))}
+.ngrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:start}
+@media(max-width:900px){.ngrid{grid-template-columns:1fr}}
+.nmap{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#141c4c,#090d24 70%);position:relative}
+.nmap svg{width:100%;height:auto;display:block}
+.nroute{fill:none;stroke:var(--gold);stroke-width:2.6;stroke-dasharray:7 8;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-30}}
+.np{cursor:pointer}
+.np circle.d{fill:var(--gold);stroke:#0c1130;stroke-width:2.5;transition:.3s}
+.np circle.h{fill:none;stroke:var(--gold2);stroke-width:1.5;opacity:0}
+.np.on circle.h{opacity:1;animation:pulse 1.8s infinite}
+.np.on circle.d{fill:#fff}
+@keyframes pulse{0%{r:10;opacity:1}100%{r:26;opacity:0}}
+.np text{font-family:var(--sans);font-size:14px;fill:#eef0fb;paint-order:stroke;stroke:#090d24;stroke-width:4px;pointer-events:none}
+.np .num{font-family:var(--serif);font-size:12px;fill:#0c1130;stroke:none;text-anchor:middle;font-weight:800}
+.ncards{display:grid;gap:14px}
+.nc{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:rgba(12,17,48,.6);cursor:pointer;transition:.3s}
+.nc:hover,.nc.on{border-color:var(--gold);background:rgba(34,48,111,.5)}
+.nc .ph{position:relative;min-height:110px}
+.nc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nc .ph b{position:absolute;left:8px;top:8px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#0c1130;font-family:var(--serif);font-size:.9rem}
+.nc .bd{padding:14px 16px 14px 0}
+.nc .who{font-size:.78rem;color:var(--teal);font-weight:700}
+.nc h3{font-size:1.1rem;color:var(--gold2)}
+.nc p{font-size:.84rem;color:#d4d8ef;line-height:1.6;margin-top:2px}
+@media(max-width:480px){.nc{grid-template-columns:92px minmax(0,1fr)}}
+
+/* festival wheel */
+.fest{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:50px;align-items:center}
+@media(max-width:900px){.fest{grid-template-columns:1fr}}
+.wheel svg{width:100%;max-width:470px;margin:0 auto;display:block;overflow:visible}
+.mo{cursor:default}
+.mo path{fill:rgba(255,255,255,.03);stroke:rgba(242,196,109,.18);stroke-width:1;transition:.3s}
+.mo.has{cursor:pointer}
+.mo.has path{fill:rgba(242,196,109,.14);stroke:rgba(242,196,109,.5)}
+.mo.has:hover path,.mo.on path{fill:rgba(242,196,109,.42);stroke:var(--gold2)}
+.mo text{font-family:var(--sans);font-size:12.5px;fill:#c6cbe6;text-anchor:middle;pointer-events:none}
+.mo.has text{fill:#fff;font-weight:700}
+.fcard{border:1px solid var(--line);border-radius:22px;padding:30px;background:linear-gradient(160deg,rgba(91,124,255,.12),rgba(7,10,28,.3));min-height:280px}
+.fcard .m{font-size:.84rem;color:var(--teal);font-weight:700}
+.fcard h3{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--gold2);margin:4px 0 10px}
+.fcard p{color:#dfe2f4}
+.fcard a{color:var(--gold2)}
+.fchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.fchips button{font-family:var(--sans);font-size:.86rem;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.fchips button.on,.fchips button:hover{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+
+/* history */
+.hist{position:relative;display:grid;gap:0}
+.hist::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(var(--blue),var(--gold),var(--lotus));transform:translateX(-50%)}
+.he{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;padding:18px 0}
+.he .dot{width:18px;height:18px;border-radius:50%;background:var(--gold);margin:0 auto;box-shadow:0 0 0 6px rgba(242,196,109,.18);position:relative;z-index:1}
+.he .c{border:1px solid var(--line);border-radius:18px;padding:18px 22px;background:rgba(12,17,48,.7)}
+.he .c .y{font-family:var(--latin);font-size:1.4rem;color:var(--gold);font-weight:600;line-height:1.2}
+.he .c h4{font-size:1.1rem;color:var(--gold2);margin:2px 0 4px}
+.he .c p{font-size:.88rem;color:#d4d8ef}
+.he:nth-child(odd) .c{grid-column:1;text-align:right}
+.he:nth-child(odd) .dot{grid-column:2;grid-row:1}
+.he:nth-child(even) .c{grid-column:3}
+.he:nth-child(even) .dot{grid-column:2;grid-row:1}
+@media(max-width:800px){.hist::before{left:14px}.he{grid-template-columns:30px 1fr}.he .dot{grid-column:1!important;margin:0}.he .c{grid-column:2!important;text-align:left!important}}
+
+/* day */
+.day{border:1px solid var(--line);border-radius:22px;padding:30px;background:rgba(12,17,48,.6)}
+.dbar{position:relative;height:66px;margin:30px 0 10px;border-radius:12px;background:linear-gradient(90deg,#0a0e26 0%,#1c2a6a 14%,#f2c46d22 35%,#f2c46d33 50%,#5b7cff22 70%,#0a0e26 100%);border:1px solid rgba(242,196,109,.15)}
+.dbar .open{position:absolute;top:10px;bottom:10px;border-radius:8px;background:linear-gradient(180deg,rgba(242,196,109,.55),rgba(242,196,109,.25));border:1px solid var(--gold)}
+.dbar .t{position:absolute;top:-24px;font-size:.78rem;color:var(--gold2);transform:translateX(-50%);white-space:nowrap}
+.dbar .open span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:.8rem;color:#1a1405;font-weight:700;white-space:nowrap}
+.sched{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;margin-top:22px;border-radius:14px;overflow:hidden;background:var(--line)}
+.sched div{background:#0c1130;padding:12px 10px;text-align:center}
+.sched b{font-family:var(--serif);color:var(--gold2);display:block;font-size:1.05rem}
+.sched span{font-size:.74rem;color:#d4d8ef;line-height:1.45;display:block}
+@media(max-width:700px){.sched{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ticks{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}
+.dfacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.dfacts div{text-align:center;padding:16px;border-radius:16px;background:rgba(242,196,109,.06);border:1px solid var(--line)}
+.dfacts b{font-family:var(--serif);font-size:1.6rem;color:var(--gold2);display:block}
+.dfacts span{font-size:.8rem;color:var(--muted)}
+@media(max-width:700px){.dfacts{grid-template-columns:repeat(2,minmax(0,1fr))}.dbar .open span{font-size:.66rem}}
+
+/* gallery */
+.gal{columns:3 300px;column-gap:16px}
+.gal figure{break-inside:avoid;margin-bottom:16px;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;border:1px solid var(--line)}
+.gal img{width:100%;transition:.8s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:.78rem;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(4,6,18,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:4vh 4vw}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.8)}
+.lb p{margin-top:12px;font-size:.84rem;color:var(--muted);text-align:center}
+.lb button{position:absolute;background:none;border:0;color:var(--gold2);font-size:2.2rem;cursor:pointer;padding:10px 18px}
+.lb .x{top:10px;right:14px}.lb .pv{left:6px;top:50%;transform:translateY(-50%)}.lb .nx{right:6px;top:50%;transform:translateY(-50%)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:start}
+@media(max-width:900px){.visit{grid-template-columns:1fr}}
+.dist{display:grid;gap:10px}
+.dist div{display:grid;grid-template-columns:150px 1fr 70px;gap:14px;align-items:center;font-size:.92rem}
+.dist .tr{height:8px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;display:block}
+.dist .fl{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--gold));transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.dist b{color:var(--gold2);text-align:right;font-weight:700;white-space:nowrap}
+@media(max-width:480px){.dist div{grid-template-columns:96px 1fr 78px;gap:10px}}
+.vcards{display:grid;gap:14px}
+.vcards div{border:1px solid var(--line);border-radius:18px;padding:18px 22px;background:rgba(12,17,48,.6)}
+.vcards b{font-family:var(--serif);color:var(--gold2);display:block}
+.vcards span{font-size:.9rem;color:#d4d8ef}
+.gmap{display:inline-flex;margin-top:18px;color:var(--gold2);font-size:.9rem}
+
+/* sources + footer */
+.sources{padding:80px 0;border-top:1px solid var(--line);background:#04060f}
+.sources .g{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
+@media(max-width:900px){.sources .g{grid-template-columns:1fr}}
+.sources h2{font-size:1.5rem;margin-bottom:18px}
+.sources ul{list-style:none;font-size:.84rem;color:var(--muted);display:grid;gap:6px}
+.sources a{color:var(--gold2)}
+.sources .warn{margin-top:18px;font-size:.82rem;color:var(--muted);border-left:2px solid var(--gold);padding-left:12px}
+footer{padding:36px 0;border-top:1px solid var(--line);background:#04060f}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.xs{display:flex;align-items:center;gap:14px;text-decoration:none}
+.xs-badge{background:#002B3D;border-radius:14px;padding:10px;display:flex;border:1px solid rgba(255,255,255,.08)}
+.xs-badge img{width:110px;height:auto}
+.xs small{display:block;font-size:.72rem;color:var(--muted)}
+.xs strong{font-size:1rem}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero .bg,.nroute,.halo .rot,.water,.np.on circle.h{animation:none}}
+</style>
+</head>
+<body id="top">
+<div id="bar"></div>
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4c3 4 4.5 7 4.5 9.5a4.5 4.5 0 0 1-9 0C11.5 11 13 8 16 4z" fill="#ffe2a3"/><path d="M6 20c3 0 4 3 10 3s7-3 10-3l-2 5c-2 1.5-5 2.5-8 2.5S10 26.5 8 25z" fill="#f2c46d"/><path d="M4 29c4 0 4-1.5 8-1.5s4 1.5 8 1.5 4-1.5 8-1.5" stroke="#5b7cff" stroke-width="1.6" stroke-linecap="round"/></svg>തൃപ്രയാർ ക്ഷേത്രം</a>
+  <ul>
+    <li><a href="#aithihyam">ഐതിഹ്യം</a></li>
+    <li><a href="#prathishtha">പ്രതിഷ്ഠ</a></li>
+    <li><a href="#ghatana">ക്ഷേത്രഘടന</a></li>
+    <li><a href="#vazhipadu">വഴിപാടുകൾ</a></li>
+    <li><a href="#nalambalam">നാലമ്പലം</a></li>
+    <li><a href="#utsavam">ഉത്സവങ്ങൾ</a></li>
+    <li><a href="#charithram">ചരിത്രം</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="bg" data-bg="hero"></div>
+  <canvas id="shimmer" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="kick reveal">തൃശൂർ ജില്ല · തീവ്രാനദിയുടെ തീരം</div>
+    <h1 class="reveal">തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം</h1>
+    <div class="sub reveal">തൃപ്രയാർ തേവർ <i>· Thriprayar Sree Rama Temple</i></div>
+    <p class="lead reveal">ദ്വാരകയിൽ ശ്രീകൃഷ്ണൻ പൂജിച്ച വിഗ്രഹം കടലിൽ നിന്ന് മുക്കുവരുടെ വലയിൽ. ഒരു പ്രാവ് വഴികാട്ടിയ പുഴയോരത്ത് ചതുർബാഹുവായ ശ്രീരാമൻ. വെടിവഴിപാടിന്റെ മുഴക്കവും മീനൂട്ടും, നാലമ്പലയാത്രയുടെ തുടക്കവും, ആറാട്ടുപുഴ പൂരത്തിന്റെ നായകനും: ഇതാണ് തൃപ്രയാർ.</p>
+    <div class="cta reveal"><a class="btn p" href="#aithihyam">ഐതിഹ്യം വായിക്കാം →</a><a class="btn s" href="#nalambalam">നാലമ്പലം യാത്ര</a></div>
+  </div>
+  <div class="cap" data-credit-line="hero"></div>
+</header>
+
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b>6 അടി+</b><span>നിൽക്കുന്ന വിഗ്രഹം, കിഴക്കോട്ട് ദർശനം</span></div>
+    <div class="stat"><b data-count="4">4</b><span>കൈകൾ: ചതുർബാഹു</span></div>
+    <div class="stat"><b>~160 അടി</b><span>വട്ടശ്രീകോവിലിന്റെ ചുറ്റളവ്</span></div>
+    <div class="stat"><b data-count="4">4</b><span>നാലമ്പലം ക്ഷേത്രങ്ങൾ, ആദ്യം തൃപ്രയാർ</span></div>
+    <div class="stat"><b>4:30</b><span>പുലർച്ചെ നട തുറക്കുന്നു</span></div>
+    <div class="stat"><b data-count="2020">2020</b><span>പുതുക്കിയ ശ്രീകോവിൽ സമർപ്പണം</span></div>
+  </div>
+</div>
+
+<!-- LEGEND -->
+<section class="sec legend-sec" id="aithihyam">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">ഐതിഹ്യം</span>
+      <h2>ദ്വാരകയിൽ നിന്ന് <span class="gold-t">തീവ്രാനദിയുടെ തീരത്തേക്ക്</span></h2>
+      <p>ദ്വാരകയിൽ ശ്രീകൃഷ്ണൻ ആരാധിച്ചിരുന്ന ദശരഥപുത്രന്മാരുടെ നാലു വിഗ്രഹങ്ങൾ കടൽ കടന്ന് കേരളത്തിലെത്തി എന്നാണ് ഐതിഹ്യം.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="ic"><svg viewBox="0 0 48 48" fill="none"><path d="M8 38h32M12 38V22l12-10 12 10v16" stroke="#ffe2a3" stroke-width="2"/><path d="M20 38v-9h8v9" stroke="#f2c46d" stroke-width="2"/><path d="M24 4v6" stroke="#f2c46d" stroke-width="2"/></svg></div><div><span class="n">I</span><b>ദ്വാരക</b><p>നാലു മലകളിൽ ശ്രീരാമൻ, ഭരതൻ, ലക്ഷ്മണൻ, ശത്രുഘ്നൻ എന്നിവർക്ക് ക്ഷേത്രങ്ങൾ. നടുവിൽ വിഷ്ണുക്ഷേത്രം.</p></div></div>
+      <div class="step reveal"><div class="ic"><svg viewBox="0 0 48 48" fill="none"><path d="M4 20c5 0 5 4 10 4s5-4 10-4 5 4 10 4 5-4 10-4M4 30c5 0 5 4 10 4s5-4 10-4 5 4 10 4 5-4 10-4" stroke="#5b7cff" stroke-width="2.2" stroke-linecap="round"/><path d="M24 4v12" stroke="#ffe2a3" stroke-width="2"/></svg></div><div><span class="n">II</span><b>കടലെടുത്തു</b><p>ശ്രീകൃഷ്ണന്റെ സ്വർഗ്ഗാരോഹണശേഷം ദ്വാരക കടലിൽ മുങ്ങി. വിഷ്ണുവിഗ്രഹം ഗുരുവായൂരിൽ; ദശരഥപുത്രന്മാരുടെ വിഗ്രഹങ്ങൾ ഏറെക്കാലം കടലിനടിയിൽ.</p></div></div>
+      <div class="step reveal"><div class="ic"><svg viewBox="0 0 48 48" fill="none"><path d="M6 14h36L36 38H12z" stroke="#ffe2a3" stroke-width="2" stroke-linejoin="round"/><path d="M12 14l6 24M20 14l2 24M28 14l-2 24M36 14l-6 24M9 22h30M10 30h28" stroke="#f2c46d" stroke-width="1.2" opacity=".8"/></svg></div><div><span class="n">III</span><b>മുക്കുവരുടെ വല</b><p>ചേറ്റുവയ്ക്കടുത്ത് കടലിൽ മീൻപിടിക്കുന്നവരുടെ വലയിൽ വിഗ്രഹങ്ങൾ കുടുങ്ങി. അവർ അവ നാട്ടുപ്രമാണിയായ വാക്കയിൽ കൈമളെ ഏൽപ്പിച്ചു.</p></div></div>
+      <div class="step reveal"><div class="ic"><svg viewBox="0 0 48 48" fill="none"><path d="M10 28c4-8 12-12 20-10l8-6-2 8c2 3 2 7-1 10-4 4-12 5-19 3l-8 3z" stroke="#ffe2a3" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="20" r="1.6" fill="#f2c46d"/></svg></div><div><span class="n">IV</span><b>നാലു പ്രാവുകൾ</b><p>ജ്യോതിഷിയായ കൈമൾ പ്രശ്നം വെച്ച് വിഗ്രഹങ്ങൾ തിരിച്ചറിഞ്ഞു. മന്ത്രശക്തിയാൽ നാലു പ്രാവുകളെ സൃഷ്ടിച്ച്, ഓരോന്നും ഇരിക്കുന്നിടത്ത് പ്രതിഷ്ഠിക്കാൻ നിർദ്ദേശിച്ചു.</p></div></div>
+      <div class="step reveal"><div class="ic"><svg viewBox="0 0 48 48" fill="none"><path d="M24 6c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z" fill="#ffe2a3"/><path d="M10 40h28M14 40V28h20v12" stroke="#f2c46d" stroke-width="2"/><path d="M8 28l16-8 16 8" stroke="#f2c46d" stroke-width="2" stroke-linejoin="round"/></svg></div><div><span class="n">V</span><b>തൃപ്രയാർ</b><p>ശ്രീരാമന്റെ പ്രാവ് തീവ്രാനദിയുടെ തീരത്തിരുന്നു. ഭരതന് കൂടൽമാണിക്യം, ലക്ഷ്മണന് മൂഴിക്കുളം, ശത്രുഘ്നന് പായമ്മൽ.</p></div></div>
+    </div>
+    <div class="split" style="margin-top:80px">
+      <div class="prose reveal">
+        <h3 style="font-size:1.6rem;margin-bottom:14px">പേരിന്റെ പിന്നിൽ</h3>
+        <p>വാമനൻ ത്രിവിക്രമനായി ലോകം അളന്നപ്പോൾ ഭഗവാന്റെ തൃപ്പാദം കഴുകിയ ജലം ഒഴുകിയ പുഴ എന്ന അർത്ഥത്തിൽ <b>തൃപ്പാദയാർ</b>, അത് <b>തൃപ്രയാർ</b> ആയി എന്നൊരു വിശ്വാസം.</p>
+        <p>ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വിവരണം: തീവ്രാനദിയുടെ മറ്റൊരു പേര് <b>പുറയാർ</b>. പുണ്യനദി എന്ന അർത്ഥത്തിൽ <b>തിരുപുറയാർ</b>, പിന്നീട് തൃപ്രയാർ. ശ്രീപ്രിയ, നന്ദിയാർ എന്നീ പേരുകളും പുഴയ്ക്കുണ്ട്.</p>
+        <p>തൃക്കാക്കരയിലേക്കുള്ള യാത്രയിൽ ഇവിടെയെത്തിയ വാമനൻ കാൽ കഴുകാൻ വെള്ളം കിട്ടാതെ കമണ്ഡലുവിൽ നിന്ന് ജലം ഒഴുക്കി. ആ ഉറവ വറ്റാതെ പുഴയായി എന്നാണ് ഐതിഹ്യം.</p>
+        <div class="quote">കർക്കടകമാസത്തിൽ ഉച്ചപ്പൂജയ്ക്ക് മുൻപ് നാലു ക്ഷേത്രങ്ങളിലും ദർശനം നടത്തുന്നത് ഏറ്റവും പുണ്യമെന്ന് വിശ്വാസം.<small>നാലമ്പലം ദർശനത്തിന്റെ ആചാരം</small></div>
+      </div>
+      <figure class="frame reveal" style="aspect-ratio:4/3"><img data-img="aerial" alt="തൃപ്രയാർ ക്ഷേത്രം, ആകാശദൃശ്യം" loading="lazy"><small data-credit-line="aerial"></small></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DEITY -->
+<section class="sec" id="prathishtha">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">പ്രതിഷ്ഠ</span>
+      <h2>ഖരവധം കഴിഞ്ഞ ഉഗ്രഭാവം, <span class="gold-t">ചതുർബാഹുവായ ശ്രീരാമൻ</span></h2>
+      <p>ഖര-ദൂഷണ-ത്രിശിരസ്സുകളെയും അവരുടെ സൈന്യത്തെയും നിഗ്രഹിച്ച ശേഷമുള്ള ഭാവത്തിലാണ് തൃപ്രയാറപ്പൻ. ആറടിയിലേറെ ഉയരമുള്ള, നിൽക്കുന്ന, കിഴക്കോട്ട് ദർശനമായ വിഗ്രഹം. </p>
+    </div>
+    <div class="deity">
+      <div class="reveal"><div class="halo"><svg id="halo" viewBox="0 0 400 400" aria-hidden="true"></svg><figure class="dimg"><img src="assets/deity.jpg" alt="തൃപ്രയാറപ്പൻ, ചതുർബാഹുവായ ശ്രീരാമൻ"></figure></div><p class="dcap">തൃപ്രയാറപ്പൻ: ശംഖ്, ചക്രം, വില്ല്, മാല</p></div>
+      <div class="reveal">
+        <div class="prose">
+          <p>ലക്ഷ്മീ-ഭൂമീസമേതനായ <b>മഹാവിഷ്ണുവിന്റെ</b> രൂപത്തിലാണ് ശ്രീരാമൻ. ഇരുവശത്തുമുള്ള ലക്ഷ്മിയും ഭൂമിയും <b>ഊരകത്തമ്മയും ചേർപ്പിലമ്മയും</b> ആണെന്നാണ് സങ്കല്പം. ആറാട്ടുപുഴ പൂരത്തിൽ ഈ ദേവിമാർ തേവർക്കൊപ്പം അണിനിരക്കുന്നത് ഇതോടു ചേർത്തു വായിക്കാം.</p>
+          <p>ബ്രഹ്മാവിന്റെയും ശിവന്റെയും ചൈതന്യവും വിഗ്രഹത്തിലുണ്ടെന്നും, അതിനാൽ ത്രിമൂർത്തീസങ്കല്പമാണെന്നും പറയപ്പെടുന്നു. കാലപ്പഴക്കത്താൽ തേയ്മാനം വന്ന മൂലശിലാവിഗ്രഹം മാറ്റാൻ ഭഗവാന് ഇഷ്ടമില്ലെന്ന് പ്രശ്നവിധിയിൽ കണ്ടതിനാൽ, അതിനു മുകളിൽ പഞ്ചലോഹ ഗോളക ചാർത്തിയിരിക്കുന്നു. ഖരനെ വധിച്ചതിനാൽ <b>ഖരസംഹാരമൂർത്തി</b> എന്നും വിളിക്കുന്നു.</p>
+        </div>
+        <div class="attrs" id="attrs"></div>
+        <p class="note">കൈകളിലെ ആയുധങ്ങൾ ഉറവിടങ്ങളിൽ ചെറിയ വ്യത്യാസത്തോടെയാണ്: ശംഖ്, ചക്രം, വില്ല്, മാല എന്നും; വില്ലിന് പകരം ഗദ എന്നും; മാലയ്ക്ക് പകരം അക്ഷമാല എന്നും കാണാം.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUB DEITIES -->
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">ഉപദേവതകൾ</span><h2>തേവർക്ക് ചുറ്റും</h2></div>
+    <div class="subs">
+      <div class="sd reveal"><div class="k">നാലമ്പലത്തിന് പുറത്ത് തെക്ക്</div><h3>ശാസ്താവ്</h3><p>ശ്രീരാമക്ഷേത്രത്തേക്കാൾ പഴക്കമുള്ള ശാസ്താസന്നിധി. ശ്രീരാമപ്രതിഷ്ഠയ്ക്ക് മുൻപ് ആറാട്ടുപുഴ പൂരത്തിൽ പങ്കെടുത്തിരുന്നത് ശാസ്താവായിരുന്നു എന്നും പറയുന്നു. ഏകാദശിയുടെ തലേന്ന് ദശമിനാളിൽ തേവർക്ക് പകരം ശാസ്താവാണ് എഴുന്നള്ളുന്നത്: മറ്റെങ്ങുമില്ലാത്ത ആചാരം.</p></div>
+      <div class="sd reveal"><div class="k">നാലമ്പലത്തിനകത്ത്</div><h3>ഗണപതി</h3><p>നാലമ്പലത്തിനകത്ത് രണ്ട് ഗണപതി: ശ്രീകോവിലിന്റെ തെക്കേ വാതിലിനടുത്ത് തെക്കോട്ട് ദർശനമായും, നാലമ്പലത്തിന്റെ തെക്കുപടിഞ്ഞാറേ മൂലയിലെ ചെറിയ ശ്രീകോവിലിൽ കിഴക്കോട്ട് ദർശനമായും.</p></div>
+      <div class="sd reveal"><div class="k">ശിവസാന്നിധ്യം</div><h3>ദക്ഷിണാമൂർത്തി</h3><p>ശ്രീകോവിലിനകത്ത് തെക്കോട്ട് ദർശനം. രുദ്രാക്ഷമാലയും ചന്ദ്രക്കലയും അണിഞ്ഞ ശിവലിംഗരൂപം. പിന്നിൽ ഒരു വിളക്ക് എപ്പോഴും കത്തുന്നു.</p></div>
+      <div class="sd reveal"><div class="k">മതിലകത്ത് വടക്ക്</div><h3>ഗോശാലകൃഷ്ണൻ</h3><p>ക്ഷേത്രമുറ്റത്തിന്റെ വടക്കുഭാഗത്ത് കിഴക്കോട്ട് ദർശനമായി. ഗോശാലയുടെ മാതൃകയിലുള്ള നാലമ്പലം. പഴയ സന്ദേശകാവ്യങ്ങളിൽ ഈ ക്ഷേത്രത്തെക്കുറിച്ച് പരാമർശമുണ്ട്.</p></div>
+      <div class="sd reveal"><div class="k">സങ്കല്പം</div><h3>ഹനുമാൻ</h3><p>പ്രത്യേക വിഗ്രഹമില്ല. ശ്രീകോവിലിന് മുന്നിലെ നമസ്കാരമണ്ഡപത്തിൽ ഹനുമാൻ സാന്നിധ്യം. ഭക്തർ ആദ്യം അവിടെ വണങ്ങുന്നു. ഹനുമാന് അവിൽ നിവേദ്യം.</p></div>
+      <div class="sd reveal"><div class="k">സങ്കല്പം</div><h3>വിഷ്ണുമായ (ചാത്തൻ)</h3><p>ചാത്തനെ വിഷ്ണുമായ സ്വാമിയായി സങ്കല്പിക്കുന്നു. ദുഷ്ടശക്തികളെ അകറ്റാൻ ചാത്തൻ ഭണ്ഡാരം വഴിപാട്.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="sec" id="ghatana">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">ക്ഷേത്രഘടന</span>
+      <h2>പുഴയിലേക്ക് മുഖം നോക്കുന്ന <span class="gold-t">വട്ടശ്രീകോവിൽ</span></h2>
+      <p>കിഴക്കോട്ട് ദർശനം. മുന്നിൽ പുഴയും കടവും. കൊടിയേറ്റുത്സവം ഇല്ലാത്തതിനാൽ കൊടിമരവുമില്ല. ഭാഗങ്ങളിൽ തൊട്ടാൽ വിവരം കാണാം.</p>
+    </div>
+    <div class="plan">
+      <div class="planbox reveal"><svg id="plan" viewBox="0 0 520 480" role="img" aria-label="ക്ഷേത്രത്തിന്റെ രൂപരേഖ"></svg></div>
+      <div class="reveal">
+        <div class="pinfo" id="pinfo"></div>
+        <div class="pfacts">
+          <div><b>കരിങ്കല്ല്</b><span>വട്ടശ്രീകോവിൽ, ചെമ്പോല മേൽക്കൂര, സ്വർണ്ണ താഴികക്കുടം</span></div>
+          <div><b>16 തൂണുകൾ</b><span>നമസ്കാരമണ്ഡപം</span></div>
+          <div><b>2013 → 2020</b><span>ദേവപ്രശ്നം, പുനർനിർമ്മാണം, 2020 ജനുവരി 12-ന് സമർപ്പണം</span></div>
+          <div><b>കൊടിമരമില്ല</b><span>കൊടിയേറ്റുത്സവം ഇല്ലാത്ത ക്ഷേത്രം</span></div>
+        </div>
+        <p class="note">രൂപരേഖ സൂചന മാത്രം, അളവുകൾക്ക് അനുസൃതമല്ല.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERINGS -->
+<section class="sec" id="vazhipadu" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">വഴിപാടുകൾ</span>
+      <h2>വെടിയുടെ മുഴക്കം, മീനുകൾക്ക് അന്നം</h2>
+      <p>തൃപ്രയാറിലെ ഏറ്റവും പ്രധാന വഴിപാടുകൾ രണ്ടാണ്: വെടിവഴിപാടും മീനൂട്ടും.</p>
+    </div>
+    <div class="offer-hero">
+      <article class="oh reveal"><img data-img="vedi" alt="വെടിവഴിപാട്" loading="lazy"><div class="bd"><div class="k">പ്രധാന വഴിപാട്</div><h3>വെടിവഴിപാട്</h3><p>ക്ഷേത്രത്തിനടുത്ത് മുഴങ്ങിയ വെടി ശ്രീരാമനുള്ള ആചാരവെടിയാണെന്നറിഞ്ഞ ടിപ്പു സുൽത്താൻ പീരങ്കികൾ പുഴയിലെറിഞ്ഞെന്നും, ഭഗവാനെ വെല്ലുവിളിച്ചപ്പോൾ അവ വെള്ളത്തിൽ പൊട്ടിത്തെറിച്ചെന്നുമാണ് ഐതിഹ്യം. സീതാന്വേഷണം കഴിഞ്ഞുള്ള ഹനുമാന്റെ വരവിന്റെ ഓർമ്മയാണ് കതിനവെടി എന്നൊരു വാദവുമുണ്ട്. 10, 101, 1001 എന്നിങ്ങനെ എണ്ണം.</p><small data-credit-line="vedi"></small></div></article>
+      <article class="oh reveal"><img data-img="river" alt="തീവ്രാനദി" loading="lazy"><div class="bd"><div class="k">കിഴക്കേ കടവിൽ</div><h3>മീനൂട്ട്</h3><p>ക്ഷേത്രത്തിന് മുന്നിലെ തീവ്രാനദിയിലെ മീനുകൾക്ക് അരി നൽകുന്ന വഴിപാട്. മത്സ്യാവതാരത്തിനുള്ള സമർപ്പണമായും കരുതുന്നു. ആസ്ത്മ ഉൾപ്പെടെയുള്ള ശ്വാസകോശരോഗങ്ങൾക്ക് ആശ്വാസമെന്ന് വിശ്വാസം. മീനൂട്ട് കടവിൽ കുളിക്കാൻ അനുവാദമില്ല.</p><small data-credit-line="river"></small></div></article>
+    </div>
+    <div class="olist reveal"><span>അവിൽ നിവേദ്യം (ഹനുമാന്)</span><span>ചാത്തൻ ഭണ്ഡാരം</span><span>പാൽപ്പായസം</span><span>ചന്ദനം ചാർത്തൽ</span><span>കളഭാഭിഷേകം</span><span>ഉദയാസ്തമയ പൂജ</span><span>ധാര</span><span>നീരാഞ്ജനം</span><span>സുന്ദരകാണ്ഡ പാരായണം</span><span>ചാക്യാർകൂത്ത്</span></div>
+  </div>
+</section>
+
+<!-- NALAMBALAM -->
+<section class="sec nala" id="nalambalam">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">നാലമ്പലം ദർശനം · കർക്കടകം</span>
+      <h2>ശ്രീരാമനിൽ തുടങ്ങി <span class="gold-t">ശത്രുഘ്നനിൽ</span> അവസാനിക്കുന്ന യാത്ര</h2>
+      <p>രാമായണമാസമായ കർക്കടകത്തിൽ ഒരേ ദിവസം നാലു ക്ഷേത്രങ്ങളിലും ദർശനം. തൃപ്രയാറിൽ നിന്ന് തുടങ്ങി ഇരിങ്ങാലക്കുട, മൂഴിക്കുളം വഴി പായമ്മലിൽ സമാപിക്കുന്നു.</p>
+    </div>
+    <div class="ngrid">
+      <div class="nmap reveal"><svg id="nmap" viewBox="0 0 500 540" role="img" aria-label="നാലമ്പലം യാത്രാവഴി"></svg></div>
+      <div class="ncards" id="ncards"></div>
+    </div>
+    <p class="note">ഭൂപടം സൂചന മാത്രം; സ്ഥാനങ്ങൾ ഏകദേശം. തൃപ്രയാർ–ഇരിങ്ങാലക്കുട ഏകദേശം 20 കി.മീ. കോട്ടയത്തും (രാമപുരം) മറ്റു ജില്ലകളിലും വേറെ നാലമ്പലങ്ങളുമുണ്ട്.</p>
+  </div>
+</section>
+
+<!-- FESTIVALS -->
+<section class="sec" id="utsavam">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">ഉത്സവങ്ങൾ</span>
+      <h2>മലയാളവർഷത്തിലൂടെ തേവരുടെ ഉത്സവങ്ങൾ</h2>
+      <p>കൊടിയേറ്റുത്സവമില്ലാത്ത ക്ഷേത്രമാണെങ്കിലും തൃപ്രയാറിന് വർഷം മുഴുവൻ ആഘോഷങ്ങൾ. ചക്രത്തിലെ മാസങ്ങളിൽ തൊട്ടാൽ ഉത്സവം കാണാം.</p>
+    </div>
+    <div class="fest">
+      <div class="wheel reveal"><svg id="wheel" viewBox="-230 -230 460 460"></svg></div>
+      <div class="reveal">
+        <div class="fcard" id="fcard"></div>
+        <div class="fchips" id="fchips"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section class="sec" id="charithram" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">ചരിത്രം</span><h2>ശാസ്താക്കാവിൽ നിന്ന് ദേവസ്വം ബോർഡിലേക്ക്</h2><p>ക്ഷേത്രത്തിന്റെ കൃത്യമായ പഴക്കം രേഖപ്പെടുത്തിയിട്ടില്ല. ഐതിഹ്യവും ലിഖിതങ്ങളും ഭരണമാറ്റങ്ങളും ചേർത്തുള്ള ഒരു ഏകദേശരേഖ.</p></div>
+    <div class="hist">
+      <div class="he reveal"><div class="c"><div class="y">ആദിമകാലം</div><h4>ദ്രാവിഡ ശാസ്താക്ഷേത്രം</h4><p>ആര്യകാലത്തിന് മുൻപ് ശാസ്താവായിരുന്നു ഇവിടത്തെ പ്രതിഷ്ഠ എന്ന് കരുതപ്പെടുന്നു.</p></div><div class="dot"></div></div>
+      <div class="he reveal"><div class="c"><div class="y">ഐതിഹ്യം</div><h4>ശ്രീരാമപ്രതിഷ്ഠ</h4><p>കടലിൽ നിന്ന് ലഭിച്ച വിഗ്രഹം വാക്കയിൽ കൈമളുടെ നേതൃത്വത്തിൽ പ്രതിഷ്ഠിച്ചു. ശാസ്താവിനെ മാറ്റി പ്രതിഷ്ഠിച്ചു.</p></div><div class="dot"></div></div>
+      <div class="he reveal"><div class="c"><div class="y">വട്ടെഴുത്ത്</div><h4>രണ്ട് ശിലാലിഖിതങ്ങൾ</h4><p>ശ്രീകോവിലിന് തെക്ക്. ഒന്ന് തീപിടിച്ച് നശിച്ചു. മറ്റൊന്ന് മുരുകനാട്ട് ശങ്കരൻ കുന്നപ്പൻ നൽകിയ വസ്തുവിന്റെ വിനിയോഗവും മൂഴിക്കുളം കച്ചവും പരാമർശിക്കുന്നു.</p></div><div class="dot"></div></div>
+      <div class="he reveal"><div class="c"><div class="y">സാമൂതിരി</div><h4>ഊരാളന്മാരെ പുറത്താക്കി</h4><p>തൃക്കണാമതിലകത്തേക്കുള്ള യാത്രയിൽ സാമൂതിരി ഊരാളന്മാരായ ചേലൂർ, പുന്നപ്പിള്ളി, ജ്ഞാനപ്പിള്ളി മനക്കാരെ പുറത്താക്കി ക്ഷേത്രം കൈവശപ്പെടുത്തി. ഇന്നും ആചാരങ്ങളിലും ഉത്സവങ്ങളിലും ഈ ഊരാള കുടുംബങ്ങൾക്ക് പ്രധാന പങ്കുണ്ട്; പൂരക്കാലത്ത് തേവർ ഈ മനകളിൽ എഴുന്നള്ളുന്നു.</p></div><div class="dot"></div></div>
+      <div class="he reveal"><div class="c"><div class="y">ഡച്ച് · മൈസൂർ · കൊച്ചി</div><h4>കൈമാറിയ ഭരണം</h4><p>സാമൂതിരിക്ക് ശേഷം ഡച്ചുകാരുടെയും മൈസൂർ സുൽത്താന്മാരുടെയും പിന്നീട് കൊച്ചി രാജാക്കന്മാരുടെയും അധീനതയിൽ.</p></div><div class="dot"></div></div>
+      <div class="he reveal"><div class="c"><div class="y">ഇന്ന്</div><h4>കൊച്ചിൻ ദേവസ്വം ബോർഡ്</h4><p>'എ' ഗ്രേഡ് ദേവസ്വം. തന്ത്രാധികാരം തരണനെല്ലൂർ മനയ്ക്ക്.</p></div><div class="dot"></div></div>
+      <div class="he reveal"><div class="c"><div class="y">2013 – 2020</div><h4>പുതിയ ശ്രീകോവിൽ</h4><p>ദേവപ്രശ്നത്തിൽ നിർമ്മാണദോഷങ്ങൾ കണ്ടതിനെത്തുടർന്ന് ശ്രീകോവിൽ പുതുക്കിപ്പണിതു. 2020 ജനുവരി 12-ന് സമർപ്പണം.</p></div><div class="dot"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DAY -->
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">ഒരു ദിവസം</span><h2>വെടിയൊച്ചയിൽ ഉണരുന്ന ക്ഷേത്രം</h2><p>പുലർച്ചെ ആചാരവെടിയോടെ നട തുറക്കുന്നു. ഉഷഃപൂജ മുതൽ അത്താഴപ്പൂജ വരെ അഞ്ചു പൂജകളും മൂന്നു ശീവേലികളും.</p></div>
+    <div class="day reveal">
+      <div class="dbar" id="dbar"></div>
+      <div class="ticks"><span>0</span><span>3</span><span>6</span><span>9</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24</span></div>
+      <div class="dfacts">
+        <div><b>4:30</b><span>നട തുറക്കൽ</span></div>
+        <div><b>12:00</b><span>ഉച്ചപ്പൂജ കഴിഞ്ഞ് അടയ്ക്കൽ</span></div>
+        <div><b>4:30</b><span>വൈകീട്ട് തുറക്കൽ</span></div>
+        <div><b>8:00</b><span>അത്താഴപ്പൂജ, ശീവേലി കഴിഞ്ഞ് അടയ്ക്കൽ</span></div>
+      </div>
+      <div class="sched">
+        <div><b>4:30</b><span>നട തുറക്കൽ</span></div><div><b>5:00</b><span>ഉഷഃപൂജ</span></div><div><b>5:15</b><span>എതിരേറ്റുപൂജ</span></div><div><b>6:30</b><span>ശീവേലി</span></div><div><b>6:45</b><span>പന്തീരടിപൂജ</span></div><div><b>10:30</b><span>കളഭം</span></div><div><b>11:30</b><span>ഉച്ചപ്പൂജ</span></div><div><b>12:00</b><span>ഉച്ചശീവേലി, നട അടയ്ക്കൽ</span></div><div><b>4:30</b><span>നട തുറക്കൽ</span></div><div><b>6:00</b><span>ദീപാരാധന</span></div><div><b>6:45</b><span>അത്താഴപ്പൂജ, ശീവേലി</span></div><div><b>8:00</b><span>നട അടയ്ക്കൽ</span></div>
+      </div>
+      <p class="note">ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റ് പ്രകാരം. കർക്കടകമാസത്തിൽ ദർശനം പുലർച്ചെ 3 മുതൽ 12:30 വരെയും വൈകീട്ട് 4 മുതൽ 8 വരെയും. വിശേഷദിവസങ്ങളിൽ മാറ്റം വരാം.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="chithrangal" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">ചിത്രങ്ങൾ</span><h2>തീവ്രാനദിയുടെ തീരത്തെ കാഴ്ചകൾ</h2><p>ചിത്രത്തിൽ തൊട്ടാൽ വലുതായി കാണാം.</p></div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec" id="ethan" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">എത്തിച്ചേരാൻ</span><h2>കടലിനും കായലിനുമിടയിൽ</h2><p>തൃശൂർ ജില്ല, ചാവക്കാട് താലൂക്ക്, നാട്ടിക പഞ്ചായത്ത്. അറബിക്കടലിൽ നിന്ന് ഏകദേശം 3 കി.മീ. ഗുരുവായൂരിനും കൊടുങ്ങല്ലൂരിനും ഇടയിൽ.</p></div>
+    <div class="visit">
+      <div class="dist reveal" id="dist"></div>
+      <div class="vcards reveal">
+        <div><b>റെയിൽവേ</b><span>ഏറ്റവും അടുത്ത പ്രധാന സ്റ്റേഷൻ തൃശൂർ, ഏകദേശം 22 കി.മീ കിഴക്ക്.</span></div>
+        <div><b>റോഡ്</b><span>തൃശൂരിൽ നിന്ന് ചേർപ്പ് വഴി പടിഞ്ഞാറോട്ട്. ദേശീയപാതയിൽ ഗുരുവായൂർ–കൊടുങ്ങല്ലൂർ റൂട്ടിൽ.</span></div>
+        <div><b>പുഴ കടക്കാൻ</b><span>പുഴയ്ക്ക് കുറുകെ പാലമുണ്ട്. ചിലർ ഇന്നും തോണിയിൽ കടക്കുന്നു.</span></div>
+        <a class="gmap" href="https://www.google.com/maps/search/?api=1&query=10.414159,76.115486" target="_blank" rel="noopener">തൃപ്രയാർ ക്ഷേത്രം Google Maps-ൽ →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sources" id="urav">
+  <div class="wrap g">
+    <div>
+      <h2>ഉറവിടങ്ങൾ</h2>
+      <ul>
+        <li><a href="https://triprayarsreeramaswamytemple.org/" target="_blank" rel="noopener">triprayarsreeramaswamytemple.org</a>: ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റ് (പൂജാസമയം, ഉപദേവതകൾ, ഐതിഹ്യം)</li>
+        <li>മലയാളം വിക്കിപീഡിയ: തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം</li>
+        <li>Wikipedia: Thriprayar Temple, Nalambalam, Triprayar, Koodalmanikyam Temple</li>
+        <li>തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം: 2023 ആറാട്ടുപുഴ പൂരം അറിയിപ്പ്</li>
+      </ul>
+      <p class="warn">വിഗ്രഹത്തിന്റെ ആയുധങ്ങൾ, വെടിവഴിപാടിന്റെ ഐതിഹ്യം, ഹനുമാൻ സാന്നിധ്യം, ദൂരങ്ങൾ എന്നിവയിൽ ഉറവിടങ്ങൾ തമ്മിൽ വ്യത്യാസമുണ്ട്. പൂജാസമയം ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റിൽ നിന്ന്.</p>
+    </div>
+    <div><h2>ചിത്രങ്ങൾ</h2><ul id="credits"></ul></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© 2026 · തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം. ചിത്രങ്ങൾ Wikimedia Commons, അതത് ലൈസൻസ് പ്രകാരം.</span>
+  <a class="xs" href="#top" aria-label="Crafted by Xtract Studio"><span class="xs-badge"><img src="assets/xtract-logo.png" alt="Xtract Studio"></span><span><small>Crafted by</small><strong>Xtract Studio</strong></span></a>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="അടയ്ക്കുക">×</button><button class="pv" aria-label="മുൻപത്തേത്">‹</button><button class="nx" aria-label="അടുത്തത്">›</button><img alt=""><p></p></div>
+
+<script>
+const CREDITS={"deity":{"label":"തൃപ്രയാറപ്പൻ, ഭക്തചിത്രം","own":1},"hero":{"label":"തൃപ്രയാർ ക്ഷേത്രം, രാത്രിദൃശ്യം","own":1},"aerial":{"label":"തൃപ്രയാർ ക്ഷേത്രം, ആകാശദൃശ്യം","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple,_Thrissur_district,_Kerala_aerial_09_21_2022.jpg"},"front":{"label":"ശ്രീകോവിലിന് മുന്നിൽ, ചുവർചിത്രങ്ങൾ","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_018.jpg"},"sree":{"label":"വട്ടശ്രീകോവിലിന്റെ മേൽക്കൂര","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_199.jpg"},"hanuman":{"label":"ഗോപുരത്തിലെ ഹനുമാൻ ശില്പം","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_286.jpg"},"court":{"label":"ക്ഷേത്രാങ്കണം","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(4).jpg"},"mural":{"label":"ചുവർചിത്രം","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(12).jpg"},"mural2":{"label":"ചുവർചിത്രം, ഗോപുരത്തിൽ","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(13).jpg"},"river":{"label":"തീവ്രാനദിയുടെ മറുകരയിൽ നിന്ന്","artist":"Challiyan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Triprayar_Sri_Rama_Temple.jpg"},"riverview":{"label":"തൃപ്രയാർ പുഴയും ക്ഷേത്രവും","artist":"Kevinsooryan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Triprayar_Temple_and_River_20080530.png"},"koodal":{"label":"കൂടൽമാണിക്യം ക്ഷേത്രം, ഇരിങ്ങാലക്കുട","artist":"Pyngodan","lic":"CC BY 2.0","page":"https://commons.wikimedia.org/wiki/File:Sree_Koodalmanikyam_Temple.jpg"},"moozhikkulam":{"label":"ലക്ഷ്മണപ്പെരുമാൾ ക്ഷേത്രം, മൂഴിക്കുളം","artist":"Ranjithsiji","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Lakshmanaperumal_Temple_Moozhikkulam_IMG_20250826_133123016.jpg"},"payammal":{"label":"പായമ്മൽ ശത്രുഘ്നസ്വാമിക്ഷേത്രം","artist":"Challiyan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Payammal_Shathrugna_temple_kerala.jpg"},"nattika":{"label":"നാട്ടിക കടപ്പുറം","artist":"Pradeep937 at Malayalam Wikipedia","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Nattika_beach.JPG"},"vedi":{"label":"വെടിക്കെട്ട് (പ്രതീകാത്മക ചിത്രം)","artist":"Rameshng","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Fireworks_during_Thrissur_Pooram_2013_7716.JPG"}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cline=k=>{const c=CREDITS[k];return !c?"":c.own?c.label:`${c.label?c.label+" · ":""}ഫോട്ടോ: ${c.artist} · ${c.lic}`};
+const imgOf=k=>`assets/${k}.jpg`;
+document.querySelectorAll("[data-bg]").forEach(el=>el.style.backgroundImage=`url(${imgOf(el.dataset.bg)})`);
+document.querySelectorAll("[data-img]").forEach(el=>el.src=imgOf(el.dataset.img));
+document.querySelectorAll("[data-credit-line]").forEach(el=>el.textContent=cline(el.dataset.creditLine));
+
+/* ---------- deity halo ---------- */
+const ATTR=[
+ {k:"sankh",ml:"ശംഖ്",t:"പാഞ്ചജന്യം",d:"വിഷ്ണുവിന്റെ ശംഖ്. ധർമ്മത്തിന്റെ നാദം."},
+ {k:"chakra",ml:"ചക്രം",t:"സുദർശനം",d:"ദുഷ്ടനിഗ്രഹത്തിന്റെ ആയുധം."},
+ {k:"bow",ml:"വില്ല്",t:"കോദണ്ഡം",d:"ശ്രീരാമന്റെ വില്ല്. ഖരവധത്തിന്റെ ഓർമ്മ."},
+ {k:"mala",ml:"മാല",t:"വനമാല",d:"ക്ഷേത്രം ഔദ്യോഗികമായി പറയുന്നത് മാല; ചില ഉറവിടങ്ങളിൽ അക്ഷമാല."}
+];
+(function(){
+  const s=document.getElementById("halo");
+  let g=`<defs><radialGradient id="hg"><stop offset="0" stop-color="#ffe2a3" stop-opacity=".55"/><stop offset=".5" stop-color="#5b7cff" stop-opacity=".18"/><stop offset="1" stop-color="#5b7cff" stop-opacity="0"/></radialGradient><linearGradient id="fig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b5bdb"/><stop offset="1" stop-color="#1a2566"/></linearGradient></defs>`;
+  g+=`<circle cx="200" cy="200" r="190" fill="url(#hg)"/>`;
+  g+=`<g class="rot">`+Array.from({length:36},(_,i)=>{const a=i*Math.PI/18,r1=150,r2=i%2?166:176;return `<line x1="${200+r1*Math.cos(a)}" y1="${200+r1*Math.sin(a)}" x2="${200+r2*Math.cos(a)}" y2="${200+r2*Math.sin(a)}" stroke="rgba(242,196,109,.45)" stroke-width="2" stroke-linecap="round"/>`}).join("")+`<circle cx="200" cy="200" r="145" fill="none" stroke="rgba(242,196,109,.35)" stroke-dasharray="3 7"/></g>`;
+  s.innerHTML=g;
+  const box=document.getElementById("attrs");
+  box.innerHTML=ATTR.map((a,i)=>`<div data-i="${i}"><b>${a.ml} · ${a.t}</b><span>${a.d}</span></div>`).join("");
+  function pick(i){box.querySelectorAll("div").forEach(e=>e.classList.toggle("on",+e.dataset.i===i))}
+  box.addEventListener("mouseover",e=>{const a=e.target.closest("div[data-i]");if(a)pick(+a.dataset.i)});
+  pick(2);
+})();
+
+/* ---------- temple plan ---------- */
+const PARTS={
+ river:["തീവ്രാനദി","ക്ഷേത്രത്തിന് കിഴക്ക് മുന്നിലൂടെ ഒഴുകുന്ന പുഴ. കരുവന്നൂർ പുഴയുടെ കൈവഴി; ഇന്ന് കനോലി കനാലിന്റെ ഭാഗം. പൂരക്കാലത്ത് തേവർ പള്ളിയോടത്തിൽ ഈ പുഴ കടക്കുന്നു."],
+ ghat:["കിഴക്കേ കടവ്","പടവുകളിറങ്ങി പുഴയിലേക്ക്. മീനൂട്ട് വഴിപാട് ഇവിടെ. ഈ കടവിൽ കുളിക്കാൻ അനുവാദമില്ല."],
+ east:["കിഴക്കേ നട","ക്ഷേത്രത്തിന്റെ പ്രധാന കവാടം. ദർശനം കിഴക്കോട്ട്, പുഴയിലേക്ക്. കൊടിമരമില്ല."],
+ nalam:["നാലമ്പലം","കരിങ്കല്ലിൽ തീർത്ത വലിയ നാലമ്പലം. അകത്ത് രണ്ട് ഗണപതി പ്രതിഷ്ഠകൾ, തിടപ്പള്ളി, കിണർ. പുറംചുമരിൽ വിളക്കുമാടം."],
+ mandapam:["നമസ്കാരമണ്ഡപം","16 തൂണുകളുള്ള ചതുരമണ്ഡപം, ചെമ്പോല മേൽക്കൂര, സ്വർണ്ണ താഴികക്കുടം. നവകം, പഞ്ചഗവ്യ കലശപൂജകൾ ഇവിടെ. ഹനുമാനായി ഇവിടെ വിളക്ക്."],
+ sree:["വട്ടശ്രീകോവിൽ","കരിങ്കല്ലിൽ തീർത്ത വൃത്താകൃതിയിലുള്ള ശ്രീകോവിൽ, ഏകദേശം 160 അടി ചുറ്റളവ്. ചെമ്പോല മേൽക്കൂര, സ്വർണ്ണ താഴികക്കുടം. അകത്ത് ചുവർചിത്രങ്ങളും ദാരുശില്പങ്ങളും. 2020-ൽ പുതുക്കി സമർപ്പിച്ചു."],
+ sastha:["ശാസ്താവ്","നാലമ്പലത്തിന് പുറത്ത്, മതിലകത്തിന്റെ തെക്കുഭാഗത്ത്. ശ്രീരാമക്ഷേത്രത്തേക്കാൾ പഴക്കമുള്ളത്. ഏകാദശിയുടെ ദശമിനാളിൽ എഴുന്നള്ളുന്നത് ശാസ്താവാണ്."],
+ krishna:["ഗോശാലകൃഷ്ണൻ","മതിലകത്തിന്റെ വടക്കുഭാഗത്ത്, കിഴക്കോട്ട് ദർശനം. ഗോശാലയുടെ മാതൃകയിലുള്ള നാലമ്പലം."],
+ bali:["ബലിക്കല്ലുകൾ","ബ്രഹ്മാവ്, അനന്തൻ, സുബ്രഹ്മണ്യൻ, ദുർഗ്ഗ, വീരഭദ്രൻ, സപ്തമാതൃക്കൾ തുടങ്ങിയവരുടെ ബലിക്കല്ലുകൾ ചുറ്റും."],
+ west:["പടിഞ്ഞാറേ ഗോപുരം","രണ്ടുനില ഗോപുരവും നടപ്പന്തലും. സേതുബന്ധനകഥയുടെ ചുവർചിത്രം. സമീപത്ത് ഷണ്മുഖസമാജത്തിന്റെ സുബ്രഹ്മണ്യ-ഹനുമാൻ ക്ഷേത്രം (പ്രധാന ക്ഷേത്രവുമായി ആചാരബന്ധമില്ല)."],
+ vedi:["വെടിപ്പുര","തെക്കേ മതിലിന് പുറത്ത് വെടിവഴിപാടിനുള്ള കൗണ്ടർ."]
+};
+(function(){
+  const s=document.getElementById("plan");
+  let g=`<defs><pattern id="pg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(242,196,109,.05)"/></pattern><linearGradient id="rv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a4bd0" stop-opacity=".25"/><stop offset="1" stop-color="#5fd6c7" stop-opacity=".35"/></linearGradient></defs><rect width="520" height="480" fill="url(#pg)"/>`;
+  const P=(k,shape,lbl,lx,ly)=>`<g class="pp" data-k="${k}" tabindex="0">${shape}${lbl?`<text x="${lx}" y="${ly}">${lbl}</text>`:""}</g>`;
+  g+=P("river",`<path class="s water" d="M440 0h80v480h-80c10-60-10-120 0-240s-10-180 0-240z" style="fill:url(#rv)"/>`,"തീവ്രാനദി",482,60);
+  g+=P("ghat",`<path class="s" d="M400 210h44v60h-44z"/><path d="M406 214v52M414 214v52M422 214v52M430 214v52M438 214v52" stroke="rgba(242,196,109,.4)"/>`,"കടവ്",422,290);
+  g+=P("west",`<rect class="s" x="20" y="200" width="44" height="80" rx="4"/>`,"ഗോപുരം",42,300);
+  g+=P("vedi",`<rect class="s" x="250" y="438" width="110" height="30" rx="6"/>`,"വെടിപ്പുര",305,458);
+  g+=P("nalam",`<path class="s" fill-rule="evenodd" d="M90 70h300v340H90zM130 110v260h220V110z"/>`,"നാലമ്പലം",240,98);
+  g+=P("east",`<rect class="s" x="370" y="215" width="40" height="50" rx="4"/>`,"",0,0);
+  g+=`<text class="plbl" x="390" y="200">കിഴക്കേ നട</text>`;
+  g+=P("mandapam",`<rect class="s" x="290" y="205" width="56" height="70" rx="3"/>`+Array.from({length:16},(_,i)=>`<circle cx="${296+(i%4)*14.6}" cy="${212+Math.floor(i/4)*18.6}" r="2" fill="rgba(255,226,163,.6)"/>`).join(""),"മണ്ഡപം",318,295);
+  g+=P("sree",`<circle class="s" cx="215" cy="240" r="62"/><circle cx="215" cy="240" r="40" fill="none" stroke="rgba(242,196,109,.35)"/><circle cx="215" cy="240" r="9" fill="#ffe2a3"/>`,"ശ്രീകോവിൽ",215,326);
+  g+=P("sastha",`<rect class="s" x="110" y="430" width="110" height="34" rx="6"/>`,"ശാസ്താവ്",165,452);
+  g+=P("krishna",`<rect class="s" x="170" y="18" width="140" height="34" rx="6"/>`,"ഗോശാലകൃഷ്ണൻ",240,40);
+  g+=P("bali",`<g>${Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<circle class="s" cx="${215+92*Math.cos(a)}" cy="${240+92*Math.sin(a)}" r="5"/>`}).join("")}</g>`,"",0,0);
+  g+=`<g transform="translate(480,440)"><text x="0" y="0" fill="#f2c46d" font-size="11" text-anchor="middle">കിഴക്ക് →</text></g>`;
+  s.innerHTML=g;
+  function show(k){const [t,d]=PARTS[k];document.getElementById("pinfo").innerHTML=`<h3>${t}</h3><p>${d}</p>`;s.querySelectorAll(".pp").forEach(e=>e.classList.toggle("on",e.dataset.k===k))}
+  s.addEventListener("click",e=>{const p=e.target.closest(".pp");if(p)show(p.dataset.k)});
+  s.addEventListener("keydown",e=>{const p=e.target.closest(".pp");if(p&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(p.dataset.k)}});
+  show("sree");
+})();
+
+/* ---------- nalambalam ---------- */
+const NAL=[
+ {k:"thriprayar",img:"front",who:"ശ്രീരാമൻ",ml:"തൃപ്രയാർ ശ്രീരാമസ്വാമിക്ഷേത്രം",d:"യാത്രയുടെ തുടക്കം. തീവ്രാനദിയുടെ തീരത്ത്, ചതുർബാഹുവായ ശ്രീരാമൻ. തൃശൂർ ജില്ല.",ll:[10.4142,76.1156],dx:-110,dy:-14},
+ {k:"koodal",img:"koodal",who:"ഭരതൻ",ml:"കൂടൽമാണിക്യം, ഇരിങ്ങാലക്കുട",d:"ഭരതന് സമർപ്പിച്ച ഇന്ത്യയിലെ അപൂർവ്വം പുരാതനക്ഷേത്രം. തൃപ്രയാറിൽ നിന്ന് ഏകദേശം 20 കി.മീ.",ll:[10.3433,76.2111],dx:14,dy:-10},
+ {k:"moozhikkulam",img:"moozhikkulam",who:"ലക്ഷ്മണൻ",ml:"തിരുമൂഴിക്കുളം ലക്ഷ്മണപ്പെരുമാൾ",d:"ചാലക്കുടിപ്പുഴയുടെ തീരത്ത്, എറണാകുളം ജില്ലയിൽ. നാലിൽ ദിവ്യദേശമായ ഏക ക്ഷേത്രം. അന്നമനട വഴി.",ll:[10.215,76.315],dx:-60,dy:30},
+ {k:"payammal",img:"payammal",who:"ശത്രുഘ്നൻ",ml:"പായമ്മൽ ശത്രുഘ്നസ്വാമിക്ഷേത്രം",d:"യാത്രയുടെ സമാപനം. വെള്ളാങ്ങല്ലൂരിൽ നിന്ന് ഏകദേശം 4 കി.മീ പടിഞ്ഞാറ്, അരിപ്പാലത്ത്. നാലിൽ ഏറ്റവും ചെറിയ ക്ഷേത്രവും വിഗ്രഹവും.",ll:[10.302,76.178],dx:-118,dy:6}
+];
+(function(){
+  const P=(lat,lon)=>[(lon-76.03)/.33*500,(10.50-lat)/.35*540];
+  const s=document.getElementById("nmap");
+  const coast=[[10.50,76.075],[10.42,76.095],[10.35,76.115],[10.28,76.14],[10.20,76.17],[10.15,76.185]].map(p=>P(...p));
+  let g=`<defs><pattern id="ng" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(242,196,109,.05)"/></pattern></defs><rect width="500" height="540" fill="url(#ng)"/>`;
+  g+=`<polygon points="${[...coast,[0,540],[0,0]].map(p=>p.join(",")).join(" ")}" fill="rgba(91,124,255,.12)"/><polyline points="${coast.map(p=>p.join(",")).join(" ")}" fill="none" stroke="rgba(150,170,255,.4)"/>`;
+  g+=`<text x="16" y="330" fill="rgba(150,170,255,.5)" font-size="13" font-family="Manjari" transform="rotate(-78 16 330)">അറബിക്കടൽ</text>`;
+  const ch=[[10.27,76.40],[10.24,76.35],[10.22,76.31],[10.20,76.26],[10.18,76.21]].map(p=>P(...p));
+  g+=`<polyline points="${ch.map(p=>p.join(",")).join(" ")}" fill="none" stroke="rgba(95,214,199,.5)" stroke-width="3" stroke-linecap="round"/><text x="${ch[1][0]+6}" y="${ch[1][1]-10}" fill="rgba(95,214,199,.8)" font-size="11" font-family="Manjari">ചാലക്കുടിപ്പുഴ</text>`;
+  const pts=NAL.map(n=>P(...n.ll));
+  let d=`M${pts[0][0]} ${pts[0][1]}`;for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];d+=` Q ${(a[0]+b[0])/2+(i===2?40:-20)} ${(a[1]+b[1])/2-20} ${b[0]} ${b[1]}`}
+  g+=`<path class="nroute" d="${d}"/>`;
+  NAL.forEach((n,i)=>{const [x,y]=pts[i];g+=`<g class="np" data-i="${i}" tabindex="0"><circle class="h" cx="${x}" cy="${y}" r="10"/><circle class="d" cx="${x}" cy="${y}" r="11"/><text class="num" x="${x}" y="${y+4}">${i+1}</text><text x="${x+n.dx}" y="${y+n.dy}">${n.who}</text></g>`});
+  g+=`<g transform="translate(455,46)"><circle r="18" fill="none" stroke="rgba(242,196,109,.4)"/><path d="M0-24 4 0 0 24-4 0z" fill="rgba(242,196,109,.7)"/><text y="-28" text-anchor="middle" fill="#f2c46d" font-size="10">N</text></g>`;
+  s.innerHTML=g;
+  const cards=document.getElementById("ncards");
+  cards.innerHTML=NAL.map((n,i)=>`<div class="nc reveal" data-i="${i}"><div class="ph"><img src="${imgOf(n.img)}" alt="${esc(n.ml)}" loading="lazy"><b>${i+1}</b></div><div class="bd"><div class="who">${n.who}</div><h3>${esc(n.ml)}</h3><p>${esc(n.d)}</p></div></div>`).join("");
+  function pick(i){s.querySelectorAll(".np").forEach(e=>e.classList.toggle("on",+e.dataset.i===i));cards.querySelectorAll(".nc").forEach(e=>e.classList.toggle("on",+e.dataset.i===i))}
+  s.addEventListener("click",e=>{const p=e.target.closest(".np");if(p)pick(+p.dataset.i)});
+  cards.addEventListener("click",e=>{const c=e.target.closest(".nc");if(c)pick(+c.dataset.i)});
+  cards.addEventListener("mouseover",e=>{const c=e.target.closest(".nc");if(c)pick(+c.dataset.i)});
+  pick(0);
+})();
+
+/* ---------- festival wheel ---------- */
+const MONTHS=["ചിങ്ങം","കന്നി","തുലാം","വൃശ്ചികം","ധനു","മകരം","കുംഭം","മീനം","മേടം","ഇടവം","മിഥുനം","കർക്കടകം"];
+const FEST={
+ 0:{m:"ചിങ്ങം · ഓണക്കാലം",t:"തൃപ്രയാർ ജലോത്സവം",d:"ഓണക്കാലത്ത് തൃപ്രയാർ പുഴയിൽ വള്ളംകളി. 2004-ൽ തുടങ്ങി."},
+ 1:{m:"കന്നി · തിരുവോണം",t:"സേതുബന്ധനം",d:"കന്നിമാസത്തിലെ തിരുവോണം നാളിൽ ചെമ്മാപ്പിള്ളി ശ്രീരാമൻചിറയിൽ സേതുബന്ധനം ചടങ്ങ്. അന്ന് ക്ഷേത്രനട നേരത്തേ അടയ്ക്കുന്നു."},
+ 3:{m:"വൃശ്ചികം · കറുത്തപക്ഷ ഏകാദശി",t:"തൃപ്രയാർ ഏകാദശി",d:"ക്ഷേത്രത്തിലെ പ്രധാന ഉത്സവം. 21 ആനകളുടെ എഴുന്നള്ളിപ്പ്, മേളം, പഞ്ചവാദ്യം, രാത്രി വെടിക്കെട്ട്. തലേന്ന് ദശമിനാളിൽ തേവർക്ക് പകരം ശാസ്താവ് എഴുന്നള്ളുന്നു. ദ്വാദശിപ്പണ സമർപ്പണവും."},
+ 7:{m:"മീനം · മകീര്യം മുതൽ ഉത്രം വരെ",t:"ആറാട്ടുപുഴ പൂരം",d:"മകീര്യം പുറപ്പാടോടെ തേവർ പൂരയാത്ര തുടങ്ങുന്നു. ആറാട്ടുകളും ഇല്ലങ്ങളിലെ പൂരങ്ങളും കഴിഞ്ഞ് പൂരരാത്രി ആറാട്ടുപുഴയിലെ ദേവസംഗമത്തിന്റെ നായകനായി. ഉത്രം വിളക്കോടെ സമാപനം.",link:1},
+ 11:{m:"കർക്കടകം · രാമായണമാസം",t:"നാലമ്പലം ദർശനം",d:"രാമായണമാസത്തിൽ ഒരേ ദിവസം നാലു ക്ഷേത്രങ്ങളിലും ദർശനം. ആയിരക്കണക്കിന് ഭക്തർ തൃപ്രയാറിൽ നിന്ന് യാത്ര തുടങ്ങുന്നു."}
+};
+(function(){
+  const s=document.getElementById("wheel"),R1=110,R2=200,n=12;
+  const arc=(a0,a1,r1,r2)=>{const p=(a,r)=>[r*Math.cos(a),r*Math.sin(a)];const [x0,y0]=p(a0,r2),[x1,y1]=p(a1,r2),[x2,y2]=p(a1,r1),[x3,y3]=p(a0,r1);return `M${x0} ${y0}A${r2} ${r2} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${r1} ${r1} 0 0 0 ${x3} ${y3}Z`};
+  let g="";
+  MONTHS.forEach((m,i)=>{const a0=-Math.PI/2+i*2*Math.PI/n-Math.PI/n,a1=a0+2*Math.PI/n,am=(a0+a1)/2,r=(R1+R2)/2;
+    g+=`<g class="mo${FEST[i]?" has":""}" data-i="${i}" ${FEST[i]?'tabindex="0"':""}><path d="${arc(a0+.01,a1-.01,R1,R2)}"/><text x="${(r*Math.cos(am)).toFixed(1)}" y="${(r*Math.sin(am)+4).toFixed(1)}">${m}</text></g>`});
+  g+=`<circle r="${R1-12}" fill="#0c1130" stroke="rgba(242,196,109,.35)"/><text id="wc1" y="-6" text-anchor="middle" fill="#ffe2a3" font-size="18" font-family="Noto Serif Malayalam" font-weight="800"></text><text id="wc2" y="20" text-anchor="middle" fill="#a9b0d6" font-size="12" font-family="Manjari"></text>`;
+  s.innerHTML=g;
+  const chips=document.getElementById("fchips"),card=document.getElementById("fcard");
+  chips.innerHTML=Object.keys(FEST).map(i=>`<button data-i="${i}">${FEST[i].t}</button>`).join("");
+  function show(i){const f=FEST[i];card.innerHTML=`<div class="m">${f.m}</div><h3>${f.t}</h3><p>${f.d}</p>${f.link?'<p style="margin-top:14px"><a href="https://shijithpulikkal.github.io/landing/arattupuzha/" target="_blank" rel="noopener">ആറാട്ടുപുഴ പൂരം പേജ് കാണാം →</a></p>':""}`;
+    s.querySelectorAll(".mo").forEach(e=>e.classList.toggle("on",+e.dataset.i===+i));chips.querySelectorAll("button").forEach(b=>b.classList.toggle("on",+b.dataset.i===+i));
+    document.getElementById("wc1").textContent=MONTHS[i];document.getElementById("wc2").textContent=f.t}
+  s.addEventListener("click",e=>{const m=e.target.closest(".mo.has");if(m)show(+m.dataset.i)});
+  s.addEventListener("mouseover",e=>{const m=e.target.closest(".mo.has");if(m)show(+m.dataset.i)});
+  chips.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});
+  show(3);
+})();
+
+/* ---------- day bar ---------- */
+(function(){
+  const b=document.getElementById("dbar"),x=h=>(h/24*100).toFixed(2)+"%";
+  b.innerHTML=`<div class="open" style="left:${x(4.5)};width:calc(${x(12-4.5)})"><span>4:30 – 12</span></div><div class="open" style="left:${x(16.5)};width:calc(${x(20-16.5)})"><span>4:30 – 8</span></div>`;
+})();
+
+/* ---------- distances ---------- */
+(function(){
+  const D=[["അറബിക്കടൽ",3],["ഇരിങ്ങാലക്കുട",20],["തൃശൂർ",22],["ഗുരുവായൂർ",23],["കൊടുങ്ങല്ലൂർ",24],["എറണാകുളം",60]];
+  const el=document.getElementById("dist");el.innerHTML=D.map(([n,k])=>`<div><span>${n}</span><span class="tr"><span class="fl" data-w="${(k/60*100).toFixed(1)}%"></span></span><b>~${k} കി.മീ</b></div>`).join("");
+  new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){el.querySelectorAll(".fl").forEach((f,i)=>setTimeout(()=>f.style.width=f.dataset.w,i*120));o.disconnect()}},{threshold:.2}).observe(el);
+})();
+
+/* ---------- gallery ---------- */
+const GAL=["hero","aerial","front","sree","court","mural","hanuman","mural2","river","riverview","nattika","koodal"];
+(function(){
+  const list=GAL.filter(k=>CREDITS[k]);
+  const g=document.getElementById("gal");
+  g.innerHTML=list.map((k,i)=>`<figure class="reveal" data-i="${i}"><img src="${imgOf(k)}" alt="${esc(CREDITS[k].label||"")}" loading="lazy"><figcaption>${esc(CREDITS[k].label||"")}</figcaption></figure>`).join("");
+  const lb=document.getElementById("lb"),im=lb.querySelector("img"),cp=lb.querySelector("p");let cur=0;
+  const draw=()=>{const k=list[cur];im.src=imgOf(k);im.alt=CREDITS[k].label||"";cp.textContent=cline(k)};
+  const close=()=>{lb.classList.remove("on");document.body.style.overflow=""};
+  g.addEventListener("click",e=>{const f=e.target.closest("figure");if(f){cur=+f.dataset.i;draw();lb.classList.add("on");document.body.style.overflow="hidden"}});
+  lb.querySelector(".x").onclick=close;
+  lb.querySelector(".pv").onclick=e=>{e.stopPropagation();cur=(cur-1+list.length)%list.length;draw()};
+  lb.querySelector(".nx").onclick=e=>{e.stopPropagation();cur=(cur+1)%list.length;draw()};
+  lb.addEventListener("click",e=>{if(e.target===lb)close()});
+  addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")lb.querySelector(".pv").click();if(e.key==="ArrowRight")lb.querySelector(".nx").click()});
+})();
+
+document.getElementById("credits").innerHTML=Object.entries(CREDITS).map(([k,c])=>c.own?`<li>${esc(c.label)}</li>`:`<li>${esc(c.label||k)}: <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.artist)}</a> · ${esc(c.lic)}</li>`).join("");
+
+/* nav, progress, reveal, counters */
+const nav=document.getElementById("nav"),bar=document.getElementById("bar");
+addEventListener("scroll",()=>{nav.classList.toggle("scrolled",scrollY>40);bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+"%"},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);
+  e.target.querySelectorAll("[data-count]").forEach(c=>{const n=+c.dataset.count,t0=performance.now(),st=n>1000?n-60:0;const f=t=>{const p=Math.min(1,(t-t0)/1400);c.textContent=Math.round(st+(n-st)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* lamp-light shimmer on water + floating lamp sparks */
+(function(){
+  const cv=document.getElementById("shimmer"),cx=cv.getContext("2d");
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  let W,H,S=[],F=[],run=true;
+  function size(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+    S=Array.from({length:W<700?40:90},()=>({x:Math.random()*W,y:H*.62+Math.random()*H*.38,w:8+Math.random()*40,ph:Math.random()*6,sp:.6+Math.random()*1.4,h:38+Math.random()*12}));
+    F=Array.from({length:W<700?16:34},()=>({x:Math.random()*W,y:Math.random()*H*.7,r:.8+Math.random()*1.8,v:.15+Math.random()*.4,ph:Math.random()*6}))}
+  function f(t){if(!run)return;cx.clearRect(0,0,W,H);const s=t/1000;
+    S.forEach(o=>{const a=(Math.sin(s*o.sp+o.ph)+1)/2;cx.fillStyle=`hsla(${o.h},100%,70%,${.05+a*.22})`;cx.fillRect(o.x+Math.sin(s*.7+o.ph)*6,o.y,o.w*(.5+a*.5),1.6)});
+    F.forEach(p=>{p.y-=p.v;p.x+=Math.sin(s+p.ph)*.2;if(p.y<-10){p.y=H*.7;p.x=Math.random()*W}const a=.3+(Math.sin(s*2+p.ph)+1)*.25;
+      const g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*5);g.addColorStop(0,`rgba(255,226,163,${a})`);g.addColorStop(1,"rgba(255,226,163,0)");cx.fillStyle=g;cx.beginPath();cx.arc(p.x,p.y,p.r*5,0,7);cx.fill()});
+    requestAnimationFrame(f)}
+  size();addEventListener("resize",size);
+  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(f)}).observe(cv);
+})();
+</script>
+</body>
+</html>
