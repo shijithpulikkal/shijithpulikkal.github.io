@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>പുലിക്കളി · തൃശ്ശൂരിന്റെ നാലാമോണം</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="പുലിക്കളി: തൃശ്ശൂരിലെ നാലാമോണനാളിലെ പുലിവേഷങ്ങൾ. ഉത്ഭവം, ചരിത്രം, പുലിവര, പുലിക്കൊട്ട്, സ്വരാജ് റൗണ്ട്, ദേശങ്ങൾ, കെട്ടുകാഴ്ചകൾ, ഓർമ്മകൾ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@600;700;800;900&family=Manjari:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f1e6;--paper2:#efe6d4;--ink:#1c1812;--muted:#6b6255;--orange:#f2851c;--yellow:#f6b917;--green:#1f4d3a;--green2:#2f6b50;--night:#120e0a;--red:#d7263d;--line:rgba(28,24,18,.12);
+  --disp:"Noto Sans Malayalam","Manjari",system-ui,sans-serif;--sans:"Manjari",system-ui,sans-serif;--num:"Fraunces",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1220px,92vw);margin:0 auto}
+h1,h2,h3,h4{font-family:var(--disp);font-weight:800;line-height:1.3}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;color:var(--orange)}
+.tag i{width:28px;height:10px;display:inline-block;background:repeating-linear-gradient(100deg,var(--ink) 0 4px,transparent 4px 9px);border-radius:3px;opacity:.85}
+.sec{padding:110px 0;position:relative}
+.head{max-width:820px;margin-bottom:46px}
+.head h2{font-size:clamp(1.8rem,4.6vw,3.4rem);margin:8px 0 10px}
+.head p{color:var(--muted)}
+.hl{background:linear-gradient(180deg,transparent 62%,rgba(246,185,23,.55) 62%);padding:0 .1em}
+.note{font-size:.8rem;color:var(--muted);margin-top:14px}
+.dark{background:var(--night);color:#f3ead9}
+.dark .head p,.dark .note{color:#b8ab95}
+.dark .tag{color:var(--yellow)}
+.dark .tag i{background:repeating-linear-gradient(100deg,var(--yellow) 0 4px,transparent 4px 9px)}
+.green{background:var(--green);color:#f1ead8}
+.green .head p,.green .note{color:#c4d3c6}
+.green .tag{color:var(--yellow)}
+.green .tag i{background:repeating-linear-gradient(100deg,var(--yellow) 0 4px,transparent 4px 9px)}
+
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.35s}
+nav.scrolled{background:rgba(247,241,230,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{text-decoration:none;font-family:var(--disp);font-weight:800;font-size:1.2rem;display:flex;gap:10px;align-items:center;color:#fff;transition:.35s}
+nav.scrolled .brand{color:var(--ink)}
+.brand svg{width:34px;height:34px}
+nav ul{list-style:none;display:flex;gap:22px;font-size:.92rem}
+nav ul a{text-decoration:none;color:rgba(255,255,255,.85);font-weight:700;transition:.2s}
+nav.scrolled ul a{color:var(--muted)}
+nav ul a:hover{color:var(--orange)!important}
+@media(max-width:1060px){nav ul{display:none}}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;z-index:60;background:repeating-linear-gradient(100deg,var(--ink) 0 6px,var(--orange) 6px 16px)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden;background:#000;color:#fff}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 30%;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 30%,rgba(0,0,0,.25) 50%,rgba(18,14,10,.96) 92%),linear-gradient(90deg,rgba(0,0,0,.55),transparent 60%)}
+.hero .wrap{position:relative;z-index:2;padding:0 0 90px}
+.hero .kick{font-weight:700;color:var(--yellow);font-size:1rem;display:flex;align-items:center;gap:12px}
+.hero h1{font-size:clamp(4rem,15vw,12rem);line-height:1.05;padding:.15em 0 0;background:linear-gradient(180deg,#fff3c4 10%,var(--yellow) 45%,var(--orange) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 40px rgba(242,133,28,.35))}
+.hero .sub{font-family:var(--disp);font-size:clamp(1.2rem,2.6vw,1.9rem);font-weight:700;color:#fff}
+.hero .sub i{font-family:var(--num);font-style:italic;font-weight:600;color:rgba(255,255,255,.7);font-size:.8em}
+.hero p.lead{max-width:640px;margin-top:14px;color:rgba(255,255,255,.88)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.96rem;transition:.25s;cursor:pointer;font-family:var(--sans);border:0}
+.btn.p{background:var(--yellow);color:var(--ink);box-shadow:0 14px 34px -14px rgba(246,185,23,.9)}
+.btn.s{border:1.5px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn.d{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.hero .cap{position:absolute;right:4vw;bottom:22px;z-index:2;font-size:.72rem;color:rgba(255,255,255,.65)}
+.stripes{position:absolute;left:0;right:0;bottom:-1px;height:40px;z-index:3;color:var(--night)}
+@media(max-width:700px){.hero .cap{display:none}.hero .wrap{padding-bottom:70px}}
+
+/* stats */
+.statband{background:var(--night);color:#f3ead9;padding:20px 0 70px}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.stat{border:1px solid rgba(246,185,23,.22);border-radius:20px;padding:22px 14px;text-align:center;background:rgba(255,255,255,.03)}
+.stat b{display:block;font-family:var(--num);font-size:clamp(1.6rem,3vw,2.4rem);color:var(--yellow);line-height:1.15}
+.stat span{font-size:.8rem;color:#b8ab95;display:block;line-height:1.5;margin-top:6px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:34px}}
+.prose p{margin-bottom:16px}
+.prose p b{color:var(--orange)}
+.frame{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame small{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 12px;font-size:.74rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+
+/* legends */
+.legends{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:10px}
+@media(max-width:800px){.legends{grid-template-columns:1fr}}
+.lg{border-radius:26px;padding:30px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
+.lg::before{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:repeating-linear-gradient(110deg,rgba(242,133,28,.18) 0 10px,transparent 10px 22px)}
+.lg .k{font-size:.8rem;font-weight:700;color:var(--orange)}
+.lg h3{font-size:1.5rem;margin:4px 0 10px}
+.lg p{color:#3d362c;font-size:.96rem}
+
+/* timeline */
+.tl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.tl::-webkit-scrollbar{height:8px}.tl::-webkit-scrollbar-thumb{background:var(--orange);border-radius:9px}
+.te{scroll-snap-align:start;border-radius:22px;padding:22px;background:rgba(255,255,255,.06);border:1px solid rgba(246,185,23,.22);position:relative}
+.te b{font-family:var(--num);font-size:1.7rem;color:var(--yellow);line-height:1.1;display:block}
+.te h4{font-size:1.05rem;margin:6px 0 4px;color:#fff}
+.te p{font-size:.86rem;color:#cbbfa9;line-height:1.65}
+
+/* builder */
+.bgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr}}
+.torso svg{width:100%;max-width:470px;margin:0 auto;display:block;overflow:visible}
+.lay{transition:opacity .7s}
+.lay.off{opacity:0}
+.clock{font-family:var(--num);font-size:clamp(2.6rem,6vw,4rem);color:var(--orange);line-height:1}
+.step h3{font-size:1.5rem;margin:6px 0}
+.step p{color:#3d362c}
+input[type=range]{width:100%;accent-color:var(--orange);margin:22px 0 8px}
+.ticks{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}
+.coats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.coats button{display:flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:.88rem;padding:7px 14px 7px 8px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.coats button i{width:24px;height:24px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.2)}
+.coats button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.acontrols{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+/* rhythm */
+.rgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:50px;align-items:center}
+@media(max-width:900px){.rgrid{grid-template-columns:1fr}}
+.drum svg{width:100%;max-width:420px;display:block;margin:0 auto;overflow:visible}
+#belly{transform-origin:50% 80%;transform-box:fill-box}
+#belly.bump{animation:bump .22s ease-out}
+@keyframes bump{30%{transform:scale(1.05,.95) translateY(4px)}}
+.steps8{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:22px 0 12px}
+.steps8 span{height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:.9rem;color:#cbbfa9;transition:background .08s}
+.steps8 span.hit{background:var(--yellow);color:var(--ink)}
+.vay{font-family:var(--disp);font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.4;color:#fff}
+.vay span{transition:color .1s}
+.vay span.on{color:var(--yellow)}
+.instr{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.instr span{border:1px solid rgba(246,185,23,.35);border-radius:99px;padding:4px 14px;font-size:.86rem;color:#efe3cc}
+.tempo{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:.86rem;color:#cbbfa9}
+.tempo input{width:160px;margin:0}
+
+/* round */
+.rdgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+@media(max-width:900px){.rdgrid{grid-template-columns:1fr}}
+.round svg{width:100%;display:block;max-width:600px;margin:0 auto;overflow:visible}
+.teams{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.teams button{font-family:var(--sans);font-weight:700;font-size:.86rem;padding:6px 14px;border-radius:99px;border:1.5px solid rgba(255,255,255,.25);background:transparent;color:#f1ead8;cursor:pointer;display:flex;align-items:center;gap:8px}
+.teams button i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.teams button.on{background:#f1ead8;color:var(--green);border-color:#f1ead8}
+.rcard{border-radius:22px;padding:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.rcard h3{font-size:1.25rem;color:var(--yellow)}
+.rcard p{font-size:.92rem;color:#d7e2d8}
+
+/* full bleed */
+.fb{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.fb .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.fb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,rgba(0,0,0,.85) 85%)}
+.fb .wrap{position:relative;z-index:1;padding:0 0 70px}
+.fb h2{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.2}
+.fb p{max-width:720px;margin-top:10px;color:rgba(255,255,255,.9)}
+.fb .cap{position:absolute;right:4vw;bottom:18px;z-index:1;font-size:.7rem;color:rgba(255,255,255,.7)}
+@media(max-width:700px){.fb{min-height:auto;padding-top:46vh}.fb::after{background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.6) 40%,rgba(0,0,0,.92))}}
+
+/* coat types */
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.types{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.types{grid-template-columns:1fr}}
+.ty{border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);transition:.35s}
+.ty:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(0,0,0,.4)}
+.ty .ph{aspect-ratio:4/5;overflow:hidden}
+.ty .ph img{width:100%;height:100%;object-fit:cover;transition:1s}
+.ty:hover .ph img{transform:scale(1.06)}
+.ty .bd{padding:18px 20px 22px}
+.ty .sw{height:10px;border-radius:6px;margin-bottom:12px}
+.ty h3{font-size:1.25rem}
+.ty p{font-size:.88rem;color:#4a4237;line-height:1.65}
+
+/* anatomy */
+.anat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+@media(max-width:900px){.anat{grid-template-columns:1fr}}
+.hot{position:relative;border-radius:26px;overflow:hidden}
+.hot img{width:100%}
+.hot button{position:absolute;width:30px;height:30px;border-radius:50%;border:3px solid #fff;background:var(--red);cursor:pointer;transform:translate(-50%,-50%);box-shadow:0 0 0 0 rgba(215,38,61,.6);animation:pulse 2s infinite}
+.hot button.on{background:var(--yellow)}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(215,38,61,0)}100%{box-shadow:0 0 0 0 rgba(215,38,61,0)}}
+.acard{border-radius:24px;padding:28px;background:#fff;border:1px solid var(--line);min-height:220px}
+.acard .k{font-size:.8rem;font-weight:700;color:var(--orange)}
+.acard h3{font-size:1.5rem}
+.acard p{color:#3d362c;margin-top:6px}
+
+/* nostalgia */
+.nos{background:#e9dcc3;position:relative;overflow:hidden}
+.nos::before{content:"";position:absolute;inset:0;opacity:.35;background-image:radial-gradient(rgba(80,55,20,.35) 1px,transparent 1px);background-size:4px 4px;pointer-events:none}
+.ngrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:56px;align-items:center;position:relative}
+@media(max-width:900px){.ngrid{grid-template-columns:1fr}}
+.polar{background:#fffaf0;padding:14px 14px 50px;border-radius:6px;box-shadow:0 30px 50px -25px rgba(60,40,10,.6);transform:rotate(-2.5deg);position:relative}
+.polar img{filter:sepia(.55) saturate(.8) contrast(1.05);transition:filter 1.2s}
+.polar:hover img{filter:none}
+.polar span{position:absolute;bottom:14px;left:18px;right:0;text-align:left;font-family:var(--disp);color:#6b5534}
+.polar.b{position:absolute;width:50%;right:-4%;bottom:-16%;transform:rotate(4deg)}
+@media(max-width:700px){.polar.b{position:relative;width:72%;right:auto;bottom:auto;margin:18px 0 0 auto}}
+.mem{font-size:1.06rem;color:#3a2f1f}
+.mem p{margin-bottom:16px}
+.mem p:first-of-type::first-letter{font-family:var(--disp);font-size:3.4em;float:left;line-height:1;margin:6px 10px 0 0;color:var(--orange)}
+.memlist{display:grid;gap:10px;margin-top:22px}
+.memlist div{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:#4b3d27}
+.memlist div b{font-family:var(--disp);color:var(--orange);font-size:1.2rem;line-height:1.3}
+
+/* places */
+.pgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+.kmap svg{width:100%;max-width:400px;display:block;margin:0 auto}
+.cousins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:600px){.cousins{grid-template-columns:1fr}}
+.cz{border-radius:20px;padding:20px;background:#fff;border:1px solid var(--line)}
+.cz .k{font-size:.78rem;font-weight:700;color:var(--green2)}
+.cz h4{font-size:1.1rem}
+.cz p{font-size:.86rem;color:#4a4237;line-height:1.6}
+
+/* gallery */
+.gal{columns:3 300px;column-gap:16px}
+.gal figure{break-inside:avoid;margin-bottom:16px;border-radius:18px;overflow:hidden;position:relative;cursor:zoom-in}
+.gal img{width:100%;transition:.8s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:.8rem;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,6,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:4vh 4vw}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;border-radius:10px}
+.lb p{margin-top:12px;font-size:.86rem;color:#cbbfa9;text-align:center}
+.lb button{position:absolute;background:none;border:0;color:var(--yellow);font-size:2.4rem;cursor:pointer;padding:10px 18px}
+.lb .x{top:10px;right:14px}.lb .pv{left:6px;top:50%;transform:translateY(-50%)}.lb .nx{right:6px;top:50%;transform:translateY(-50%)}
+
+.sources{padding:80px 0;background:var(--night);color:#cbbfa9}
+.sources .g{display:grid;grid-template-columns:1.3fr 1fr;gap:50px}
+@media(max-width:900px){.sources .g{grid-template-columns:1fr}}
+.sources h2{font-size:1.5rem;margin-bottom:16px;color:#fff}
+.sources ul{list-style:none;font-size:.86rem;display:grid;gap:6px}
+.sources a{color:var(--yellow)}
+.sources .warn{margin-top:18px;font-size:.82rem;border-left:3px solid var(--orange);padding-left:12px}
+footer{padding:34px 0;background:#0b0906;color:#a1957f}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:.84rem}
+.xs{display:flex;align-items:center;gap:14px;text-decoration:none;color:#f3ead9}
+.xs-badge{background:#002B3D;border-radius:14px;padding:10px;display:flex}
+.xs-badge img{width:110px;height:auto}
+.xs small{display:block;font-size:.72rem;color:#a1957f}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+.fade{animation:fd .5s ease}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero .bg,.hot button{animation:none}}
+</style>
+</head>
+<body id="top">
+<div id="bar"></div>
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#f6b917"/><path d="M6 14c6 2 8 0 10-4M34 14c-6 2-8 0-10-4M5 24c7-1 9 1 11 4M35 24c-7-1-9 1-11 4M17 8c1 4 1 6 3 8 2-2 2-4 3-8" stroke="#1c1812" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="14" cy="19" r="2" fill="#1c1812"/><circle cx="26" cy="19" r="2" fill="#1c1812"/><path d="M17 26q3 3 6 0" stroke="#d7263d" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>പുലിക്കളി</a>
+  <ul>
+    <li><a href="#uthbhavam">ഉത്ഭവം</a></li>
+    <li><a href="#varayal">പുലിവര</a></li>
+    <li><a href="#kottu">പുലിക്കൊട്ട്</a></li>
+    <li><a href="#round">സ്വരാജ് റൗണ്ട്</a></li>
+    <li><a href="#inangal">പുലിയിനങ്ങൾ</a></li>
+    <li><a href="#orma">ഓർമ്മകൾ</a></li>
+    <li><a href="#chithrangal">ചിത്രങ്ങൾ</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="bg" data-bg="vellappuli"></div>
+  <div class="wrap">
+    <div class="kick reveal">തൃശ്ശൂർ · നാലാമോണം · സ്വരാജ് റൗണ്ട്</div>
+    <h1 class="reveal">പുലിക്കളി</h1>
+    <div class="sub reveal">പുലിയിറങ്ങുന്ന നാട് <i>· Thrissur's tiger dance</i></div>
+    <p class="lead reveal">ഓണം കഴിഞ്ഞ് നാലാം നാൾ വൈകുന്നേരം തൃശ്ശൂർ നഗരം കാടാകുന്നു. മഞ്ഞയും കറുപ്പും വരകളും പുള്ളികളുമായി, കുടവയർ കുലുക്കി, അരമണി കിലുക്കി, ചെണ്ടയുടെ താളത്തിൽ നൂറുകണക്കിന് മനുഷ്യപ്പുലികൾ സ്വരാജ് റൗണ്ടിലേക്ക്. ഇരുനൂറിലേറെ വർഷം പഴക്കമുള്ള ഒരു നാടിന്റെ ആഘോഷം.</p>
+    <div class="cta reveal"><a class="btn p" href="#varayal">ഒരു പുലിയെ വരയ്ക്കാം →</a><a class="btn s" href="#kottu">🥁 പുലിക്കൊട്ട് കേൾക്കാം</a></div>
+  </div>
+  <div class="cap" data-credit-line="vellappuli"></div>
+  <svg class="stripes" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V22l40-8 30 10 50-14 40 12 60-16 30 14 50-10 40 12 70-18 30 14 60-12 40 10 50-16 40 14 60-10 30 12 70-16 40 12 50-10 40 14 60-12 30 10 50-14 40 12V40z" fill="currentColor"/></svg>
+</header>
+
+<div class="statband">
+  <div class="wrap stats reveal">
+    <div class="stat"><b>200+</b><span>വർഷത്തെ പാരമ്പര്യം</span></div>
+    <div class="stat"><b>4</b><span>-ാം ഓണം · ചതയം നാൾ</span></div>
+    <div class="stat"><b data-count="9">9</b><span>ദേശസംഘങ്ങൾ (2026)</span></div>
+    <div class="stat"><b>~400</b><span>പുലികൾ ഒരേ ദിവസം</span></div>
+    <div class="stat"><b>5–8</b><span>മണിക്കൂർ നീളുന്ന പുലിവര</span></div>
+    <div class="stat"><b>35–51</b><span>പുലികൾ ഒരു സംഘത്തിൽ</span></div>
+  </div>
+</div>
+
+<!-- ORIGIN -->
+<section class="sec" id="uthbhavam">
+  <div class="wrap">
+    <div class="split">
+      <div class="prose reveal">
+        <span class="tag"><i></i>ഉത്ഭവം</span>
+        <h2 style="font-size:clamp(1.8rem,4.4vw,3.2rem);margin:8px 0 18px">ഒരു രാജാവിന്റെ <span class="hl">കളിയോ</span>, പടയാളികളുടെ ഓർമ്മയോ?</h2>
+        <p>“പുലിക്കളി” എന്നാൽ പുലിയുടെ കളി. പഴയ പേര് <b>പുലിക്കെട്ടിക്കളി</b>. പുലിയെ വേട്ടയാടുന്നതും പുലി ഇരപിടിക്കുന്നതുമാണ് പ്രമേയം. പുലികൾക്കൊപ്പം തോക്കുമായി ഒരു <b>വേട്ടക്കാരനും</b> ഉണ്ടാകും.</p>
+        <p>പുലിക്കളിയുടെ തുടക്കത്തെക്കുറിച്ച് രണ്ട് പ്രധാന കഥകളുണ്ട്. രണ്ടും തൃശ്ശൂരിന്റെ ചരിത്രത്തിലെ ഒരേ കാലഘട്ടത്തിലേക്ക്, പതിനെട്ടാം നൂറ്റാണ്ടിന്റെ അവസാനത്തിലേക്ക്, നമ്മെ കൊണ്ടുപോകുന്നു.</p>
+        <p>ആദ്യകാലത്ത് മുഖംമൂടി ഉണ്ടായിരുന്നില്ല; മുഖമടക്കം ദേഹം മുഴുവൻ ചായം തേച്ചായിരുന്നു പുലിവേഷം. ഇന്ന് റെഡിമെയ്ഡ് മുഖംമൂടികളും കൃത്രിമ പല്ലും നാവും താടിയും മീശയുമുണ്ട്.</p>
+      </div>
+      <figure class="frame reveal" style="aspect-ratio:4/3"><img data-img="sangham" alt="പുലിസംഘം സ്വരാജ് റൗണ്ടിൽ" loading="lazy"><small data-credit-line="sangham"></small></figure>
+    </div>
+    <div class="legends" style="margin-top:50px">
+      <div class="lg reveal"><div class="k">കഥ 1 · കൊച്ചി രാജവംശം</div><h3>ശക്തൻ തമ്പുരാന്റെ ഓണം</h3><p>തൃശ്ശൂർ നഗരം പണിതുയർത്തിയ കൊച്ചി മഹാരാജാവ് രാമവർമ്മ ശക്തൻ തമ്പുരാൻ (ഭരണം 1790–1805) ഓണാഘോഷത്തിന് വീറും വാശിയുമുള്ള ഒരു കളി വേണമെന്ന് ആഗ്രഹിച്ചു എന്നും അങ്ങനെ പുലിക്കെട്ടിക്കളി തുടങ്ങി എന്നും പറയപ്പെടുന്നു. ഇന്നത്തെ തൃശ്ശൂർ പുലിക്കളി ആ ഓർമ്മയിലാണ്.</p></div>
+      <div class="lg reveal"><div class="k">കഥ 2 · മൈസൂർ പടയോട്ടകാലം</div><h3>പഠാണി പടയാളികളുടെ പുലിവേഷം</h3><p>ടിപ്പു സുൽത്താന്റെ സൈന്യം തൃശ്ശൂരിൽ തമ്പടിച്ച കാലത്ത്, ടിപ്പുവിന്റെ കൊടിയടയാളമായ പുലിയുടെ വേഷം കെട്ടി പഠാണി പടയാളികൾ നടത്തിയിരുന്ന പ്രകടനം, പിന്നീട് തൃശ്ശൂരിൽ സ്ഥിരതാമസമാക്കിയവർ മുഹറം കാലത്തെ “പഞ്ചയെടുക്കൽ” ചടങ്ങുമായി ചേർത്ത് തുടർന്നു എന്നും ഐതിഹ്യമുണ്ട്.</p></div>
+    </div>
+    <p class="note reveal">രണ്ടും ഐതിഹ്യങ്ങളാണ്; ഏതാണ് ശരി എന്നതിന് രേഖാപരമായ തെളിവില്ല. ചില ഉറവിടങ്ങൾ 1886 എന്ന വർഷവും പറയുന്നു.</p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec dark" style="padding:90px 0">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>കാലരേഖ</span><h2>പുലിക്കെട്ടിക്കളി മുതൽ <span style="color:var(--yellow)">ഇന്നുവരെ</span></h2><p>വശങ്ങളിലേക്ക് നീക്കി കാണാം.</p></div>
+    <div class="tl reveal" id="tl"></div>
+  </div>
+</section>
+
+<!-- BUILDER -->
+<section class="sec" id="varayal">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>പുലിവര</span><h2>മനുഷ്യൻ <span class="hl">പുലിയാകുന്ന</span> ഒരു പകൽ</h2><p>നാലാമോണനാൾ പുലർച്ചെ മുതൽ ദേശങ്ങളിലെ “പുലിമടകളിൽ” ചിത്രകാരന്മാർ വരതുടങ്ങും. സ്ലൈഡർ നീക്കി ഒരു പുലി ജനിക്കുന്നത് കാണാം; താഴെ നിന്ന് പുലിയുടെ ഇനം തിരഞ്ഞെടുക്കാം.</p></div>
+    <div class="bgrid">
+      <div class="torso reveal"><svg id="torso" viewBox="0 -50 400 520" aria-label="പുലിവര"></svg></div>
+      <div class="reveal">
+        <div class="step" id="step"></div>
+        <input type="range" id="slide" min="0" max="6" value="0" step="1" aria-label="പുലിവരയുടെ ഘട്ടം">
+        <div class="ticks"><span>പുലർച്ചെ</span><span>ഉച്ച</span><span>വൈകുന്നേരം</span></div>
+        <div class="coats" id="coats"></div>
+        <div class="acontrols"><button class="btn d" id="bplay">▶ മുഴുവൻ കാണാം</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RHYTHM -->
+<section class="sec dark" id="kottu">
+  <div class="wrap rgrid">
+    <div class="drum reveal"><svg viewBox="0 0 400 420" aria-hidden="true" id="drumsvg"></svg></div>
+    <div class="reveal">
+      <span class="tag"><i></i>പുലിക്കൊട്ട്</span>
+      <h2 style="font-size:clamp(1.8rem,4.4vw,3.2rem);margin:8px 0 14px">“പുലിക്കൊട്ടും <span style="color:var(--yellow)">പനംതേങ്ങേം</span>”</h2>
+      <p style="color:#cbbfa9">ചെണ്ടയുടെ വന്യമായ താളം, വീക്കുചെണ്ടയുടെ “ഡും ഡും”, ഇലത്താളത്തിന്റെ കിലുക്കം. ഈ പുലിക്കൊട്ടിനൊപ്പം വായ്ത്താരി ചൊല്ലി, വയർ കുലുക്കി, കാൽ ചവിട്ടിയാണ് പുലികൾ കളിക്കുക. ഉടുക്കും തകിലും ചെണ്ടയുമാണ് പ്രധാന വാദ്യങ്ങൾ.</p>
+      <div class="steps8" id="steps8"></div>
+      <div class="vay" id="vay"><span>പുലിക്കൊട്ടും</span> <span>പനംതേങ്ങേം,</span><br><span>പറക്കൊട്ടും</span> <span>പനംതേങ്ങേം!</span></div>
+      <div class="acontrols"><button class="btn p" id="rplay">▶ താളം കേൾക്കാം</button></div>
+      <div class="tempo"><span>വേഗം</span><input type="range" id="tempo" min="110" max="190" value="150" aria-label="താളത്തിന്റെ വേഗം"><span id="tval">150</span></div>
+      <div class="instr"><span>ചെണ്ട</span><span>വീക്കുചെണ്ട</span><span>ഉടുക്ക്</span><span>തകിൽ</span><span>ഇലത്താളം</span><span>അരമണി</span></div>
+      <p class="note">ബ്രൗസറിൽ തത്സമയം ഉണ്ടാക്കുന്ന ഒരു ലളിതമായ താളമാതൃക മാത്രം; യഥാർത്ഥ പുലിക്കൊട്ടിന്റെ ശബ്ദമല്ല.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NADUVILAL FB -->
+<section class="fb">
+  <div class="bg" data-bg="naduvilal"></div>
+  <div class="wrap">
+    <span class="tag reveal" style="color:var(--yellow)"><i style="background:repeating-linear-gradient(100deg,var(--yellow) 0 4px,transparent 4px 9px)"></i>നടുവിലാൽ</span>
+    <h2 class="reveal">തേങ്ങയുടച്ച്, പുലികൾ റൗണ്ടിലേക്ക്</h2>
+    <p class="reveal">സ്വരാജ് റൗണ്ടിലെ നടുവിലാൽ ഗണപതിക്ക് മുന്നിൽ ഓരോ സംഘവും നാളികേരമുടച്ചാണ് വടക്കുന്നാഥക്ഷേത്രം ചുറ്റിയുള്ള റൗണ്ടിലേക്ക് പ്രവേശിക്കുക. ചുറ്റും ക്യാമറകൾ, പോലീസ്, പതിനായിരക്കണക്കിന് കാണികൾ.</p>
+  </div>
+  <div class="cap" data-credit-line="naduvilal"></div>
+</section>
+
+<!-- ROUND -->
+<section class="sec green" id="round">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>സ്വരാജ് റൗണ്ട്</span><h2>നഗരം ചുറ്റി <span style="color:var(--yellow)">പുലിയിറക്കം</span></h2><p>ഉച്ചതിരിഞ്ഞ് ദേശങ്ങളിൽ നിന്ന് ഓരോ സംഘവും പാലസ് റോഡ്, കരുണാകരൻ നമ്പ്യാർ റോഡ്, ഷൊർണ്ണൂർ റോഡ്, എം.ജി. റോഡ് തുടങ്ങിയ വഴികളിലൂടെ സ്വരാജ് റൗണ്ടിലെത്തുന്നു. 2026-ലെ ഒൻപത് സംഘങ്ങളിൽ തൊട്ടുനോക്കൂ.</p></div>
+    <div class="rdgrid">
+      <div class="round reveal"><svg id="rsvg" viewBox="-480 -300 960 600" aria-label="സ്വരാജ് റൗണ്ട് രേഖാചിത്രം"></svg></div>
+      <div class="reveal">
+        <div class="teams" id="teams"></div>
+        <div class="rcard" id="rcard"></div>
+        <p class="note">രേഖാചിത്രം മാത്രം; ദിശകളും പ്രവേശനകവാടങ്ങളും ഏകദേശം. സംഘങ്ങളുടെ പേരുകൾ 2026-ലെ പത്രറിപ്പോർട്ടുകൾ പ്രകാരം.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES -->
+<section class="sec" id="inangal">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>പുലിയിനങ്ങൾ</span><h2>വരയൻ, പുള്ളി, കരിം, <span class="hl">വെള്ള</span></h2><p>മഞ്ഞയും കറുപ്പും മാത്രമല്ല; പച്ച, വെള്ളി, ചുവപ്പ്, നീല, പിങ്ക്, വയലറ്റ് എന്നിങ്ങനെ എല്ലാ നിറത്തിലുമുള്ള പുലികളെ റൗണ്ടിൽ കാണാം. പ്രധാന ഇനങ്ങൾ:</p></div>
+    <div class="types">
+      <article class="ty reveal"><div class="ph"><img data-img="vayar1" alt="വരയൻ പുലി" loading="lazy"></div><div class="bd"><div class="sw" style="background:repeating-linear-gradient(100deg,#1c1812 0 8px,#f2851c 8px 22px)"></div><h3>വരയൻ പുലി</h3><p>മഞ്ഞ-ഓറഞ്ച് ദേഹത്ത് കറുത്ത വരകൾ: ക്ലാസിക് കടുവ. വയറിൽ ഗർജ്ജിക്കുന്ന പുലിമുഖം.</p></div></article>
+      <article class="ty reveal"><div class="ph"><img data-img="kai" alt="പുള്ളിപ്പുലി" loading="lazy"></div><div class="bd"><div class="sw" style="background:radial-gradient(circle at 30% 50%,#1c1812 3px,transparent 4px) 0 0/14px 10px,#f6b917"></div><h3>പുള്ളിപ്പുലി</h3><p>മഞ്ഞയിലോ വെള്ളയിലോ കറുത്ത പുള്ളികൾ: പുലിക്കൂട്ടത്തിലെ പുള്ളിപ്പുലികൾ.</p></div></article>
+      <article class="ty reveal"><div class="ph"><img data-img="karimpuli" alt="കരിമ്പുലി" loading="lazy" style="object-position:20% 50%"></div><div class="bd"><div class="sw" style="background:linear-gradient(90deg,#111,#3a3a3a,#111)"></div><h3>കരിമ്പുലി</h3><p>ദേഹം മുഴുവൻ കറുപ്പ്, മഞ്ഞക്കണ്ണുകൾ, ചുവന്ന നാവ്: ആൾക്കൂട്ടത്തെ ഞെട്ടിക്കുന്നവൻ.</p></div></article>
+      <article class="ty reveal"><div class="ph"><img data-img="karim2" alt="വെള്ളപ്പുലി" loading="lazy" style="object-position:70% 50%"></div><div class="bd"><div class="sw" style="background:repeating-linear-gradient(100deg,#1c1812 0 6px,#f4f1ea 6px 18px)"></div><h3>വെള്ളപ്പുലി</h3><p>വെള്ളയിൽ കറുത്ത വരകൾ, നീലക്കണ്ണുകൾ: ഇടയ്ക്കിടെ തിളങ്ങുന്ന വെള്ളക്കടുവ.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ANATOMY -->
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>വേഷവിധാനം</span><h2>ഒരു പുലിയുടെ <span class="hl">ശരീരശാസ്ത്രം</span></h2><p>ചിത്രത്തിലെ ചുവന്ന ബിന്ദുക്കളിൽ തൊടൂ.</p></div>
+    <div class="anat">
+      <div class="hot reveal" id="hot"><img data-img="vayar3" alt="പുലിവേഷം" loading="lazy"></div>
+      <div class="reveal"><div class="acard" id="acard"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GARUDA FB -->
+<section class="fb" id="kettukazhcha">
+  <div class="bg" data-bg="garuda" style="background-position:center 40%"></div>
+  <div class="wrap">
+    <span class="tag reveal" style="color:var(--yellow)"><i style="background:repeating-linear-gradient(100deg,var(--yellow) 0 4px,transparent 4px 9px)"></i>കെട്ടുകാഴ്ചകൾ</span>
+    <h2 class="reveal">പുലികൾക്കൊപ്പം നീങ്ങുന്ന ശില്പങ്ങൾ</h2>
+    <p class="reveal">ഓരോ ദേശവും ട്രക്കുകളിൽ ഒരുക്കുന്ന നിശ്ചലദൃശ്യങ്ങൾ പുലിക്കളിയുടെ മറ്റൊരു ആകർഷണം. പുരാണകഥാപാത്രങ്ങൾ മുതൽ സമകാലിക വിഷയങ്ങൾ വരെ; മാസങ്ങളുടെ അദ്ധ്വാനം. മികച്ച പുലിക്കും മികച്ച കെട്ടുകാഴ്ചയ്ക്കും സംഘങ്ങൾ മത്സരിക്കുന്നു. ചിത്രത്തിൽ: അമൃതകലശവുമായി ഗരുഡൻ.</p>
+  </div>
+  <div class="cap" data-credit-line="garuda"></div>
+</section>
+
+<!-- NOSTALGIA -->
+<section class="sec nos" id="orma">
+  <div class="wrap ngrid">
+    <div class="reveal" style="position:relative;padding-bottom:60px">
+      <div class="polar"><img data-img="photographer" alt="പുലിക്കളി പകർത്തുന്ന ഫോട്ടോഗ്രാഫർ" loading="lazy"><span>ക്യാമറക്കണ്ണിലെ ചിരി</span></div>
+      <div class="polar b"><img data-img="nirappu" alt="കടകൾക്ക് മുന്നിൽ പുലിനിര" loading="lazy"><span>കടത്തിണ്ണയിലെ കാത്തിരിപ്പ്</span></div>
+    </div>
+    <div class="reveal">
+      <span class="tag"><i></i>ഓർമ്മകൾ</span>
+      <h2 style="font-size:clamp(1.8rem,4.4vw,3.2rem);margin:8px 0 18px">“പുലി വരുന്നേ…!”</h2>
+      <div class="mem">
+        <p>ഉത്രാടപ്പാച്ചിലും തിരുവോണസദ്യയും കഴിഞ്ഞാലും തൃശ്ശൂരുകാരുടെ ഓണം തീരില്ല. നാലാമോണനാൾ ഉച്ചയാകുമ്പോഴേക്കും റൗണ്ടിലെ കടത്തിണ്ണകളിലും മതിലുകളിലും മരക്കൊമ്പുകളിലും ഇടം പിടിച്ചിരിക്കും. അച്ഛന്റെ തോളത്തിരുന്ന് കുട്ടികൾ ദൂരേക്ക് കണ്ണുനീട്ടും.</p>
+        <p>അകലെ നിന്ന് ചെണ്ടയുടെ ഇരമ്പം കേൾക്കുമ്പോൾ ആൾക്കൂട്ടം ഒന്നിളകും. പിന്നെ അതാ, കുടവയർ കുലുക്കി, അരമണി കിലുക്കി, ആദ്യത്തെ പുലി! പേടിച്ച് അമ്മയുടെ സാരിത്തുമ്പിൽ ഒളിച്ച കുട്ടി തന്നെ അടുത്ത നിമിഷം പുലിക്കൊപ്പം ചുവടുവയ്ക്കുന്നുണ്ടാകും.</p>
+        <p>രാത്രി വൈകി കളി കഴിഞ്ഞാൽ മണ്ണെണ്ണ കൊണ്ട് ചായം കഴുകിക്കളയുന്ന പുലികൾ. പിറ്റേന്ന് സ്കൂളിൽ ആരും പറയുന്നത് ഒന്നുമാത്രം: “ഇക്കൊല്ലം ഏറ്റവും വലിയ വയറ് ഏത് ദേശത്തെ പുലിക്കായിരുന്നു?”</p>
+      </div>
+      <div class="memlist">
+        <div><b>01</b><span>ദേഹത്തെ രോമം കളഞ്ഞ്, പുലർച്ചെ തുടങ്ങുന്ന ചായം തേപ്പ്.</span></div>
+        <div><b>02</b><span>മണ്ണെണ്ണയുടെയും ഇനാമൽ ചായത്തിന്റെയും മണമുള്ള പുലിമടകൾ.</span></div>
+        <div><b>03</b><span>കുട്ടിപ്പുലികളും വയസ്സൻ പുലികളും ഒരേ നിരയിൽ.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NIGHT FB -->
+<section class="fb">
+  <div class="bg" data-bg="vadakkunnathan"></div>
+  <div class="wrap">
+    <span class="tag reveal" style="color:var(--yellow)"><i style="background:repeating-linear-gradient(100deg,var(--yellow) 0 4px,transparent 4px 9px)"></i>വടക്കുന്നാഥൻ</span>
+    <h2 class="reveal">എല്ലാ വഴികളും തേക്കിൻകാട്ടിലേക്ക്</h2>
+    <p class="reveal">തൃശ്ശൂർ പൂരത്തിന്റെയും പുലിക്കളിയുടെയും കേന്ദ്രം ഒന്നുതന്നെ: വടക്കുന്നാഥക്ഷേത്രവും അതിനെ ചുറ്റുന്ന സ്വരാജ് റൗണ്ടും. ക്ഷേത്രത്തിന്റെ കഥ <a href="../vadakkunnathan/" style="color:var(--yellow)">വടക്കുന്നാഥൻ പേജിൽ</a>.</p>
+  </div>
+  <div class="cap" data-credit-line="vadakkunnathan"></div>
+</section>
+
+<!-- PLACES -->
+<section class="sec" id="sthalangal">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>സ്ഥലങ്ങൾ</span><h2>തൃശ്ശൂരിന് പുറത്തും <span class="hl">പുലികൾ</span></h2><p>പുലിക്കളിയുടെ തലസ്ഥാനം തൃശ്ശൂർ തന്നെ. എങ്കിലും കേരളത്തിലെ മറ്റിടങ്ങളിലും ഇന്ത്യയിലെ പല നാടുകളിലും പുലിവേഷക്കളികളുണ്ട്.</p></div>
+    <div class="pgrid">
+      <div class="kmap reveal"><svg id="kmap" viewBox="30 0 400 460" aria-label="കേരളം"></svg></div>
+      <div class="cousins reveal">
+        <div class="cz"><div class="k">കേരളം · തൃശ്ശൂർ</div><h4>സ്വരാജ് റൗണ്ട് പുലിക്കളി</h4><p>നാലാമോണനാളിലെ പ്രധാന പുലിക്കളി; തൃശ്ശൂർ കോർപ്പറേഷനും പുലിക്കളി ഏകോപന സമിതിയും ചേർന്ന് നടത്തുന്നു.</p></div>
+        <div class="cz"><div class="k">കേരളം · തെക്ക്</div><h4>കൊല്ലം, തിരുവനന്തപുരം</h4><p>പുലിക്കളിയുടെ മറ്റ് പ്രധാന കേന്ദ്രങ്ങൾ എന്ന് മലയാളം വിക്കിപീഡിയ. ഓണക്കാലത്തും മറ്റ് ഉത്സവങ്ങളിലും പുലിവേഷങ്ങൾ ഇറങ്ങുന്നു.</p></div>
+        <div class="cz"><div class="k">കർണാടക · തുളുനാട്</div><h4>ഹുലിവേഷ</h4><p>ഉഡുപ്പി, മംഗളൂരു ഭാഗങ്ങളിൽ ദസറയ്ക്കും കൃഷ്ണാഷ്ടമിക്കും നടക്കുന്ന പുലിനൃത്തം; പുലിക്കളിയുടെ അടുത്ത ബന്ധു.</p></div>
+        <div class="cz"><div class="k">ഒഡീഷ</div><h4>ബാഘ നാച</h4><p>ദേഹത്ത് പുലിവര വരച്ച് ചെണ്ടപോലുള്ള വാദ്യത്തിനൊത്ത് നൃത്തം ചെയ്യുന്ന ഒഡീഷയിലെ പുലിനൃത്തം.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec dark" id="chithrangal">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag"><i></i>ചിത്രങ്ങൾ</span><h2>സ്വരാജ് റൗണ്ടിലെ <span style="color:var(--yellow)">പുലിക്കാഴ്ചകൾ</span></h2><p>ചിത്രത്തിൽ തൊട്ടാൽ വലുതായി കാണാം.</p></div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="sources" id="urav">
+  <div class="wrap g">
+    <div>
+      <h2>ഉറവിടങ്ങൾ</h2>
+      <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Puli_Kali" target="_blank" rel="noopener">Wikipedia: Pulikali</a> (ചരിത്രം, ഒരുക്കങ്ങൾ, വഴികൾ, 2016, 2020)</li>
+        <li><a href="https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF" target="_blank" rel="noopener">മലയാളം വിക്കിപീഡിയ: പുലിക്കളി</a> (ഐതിഹ്യങ്ങൾ, പുലിവർണ്ണങ്ങൾ, പുലിക്കൊട്ട്)</li>
+        <li><a href="https://www.onmanorama.com/news/kerala/2026/08/29/thrissur-pulikali-celebration-painted-tigers-take-streets.html" target="_blank" rel="noopener">Onmanorama, 29 ഓഗസ്റ്റ് 2026: Pulikali takes over Thrissur</a></li>
+        <li><a href="https://www.onmanorama.com/travel/travel-news/2025/09/08/pulikali-spectacle-delights-thousands-in-thrissur.html" target="_blank" rel="noopener">Onmanorama, 8 സെപ്റ്റംബർ 2025: Pulikali spectacle</a></li>
+        <li><a href="https://www.onmanorama.com/news/kerala/2025/09/07/pulikali-thrissur-suresh-gopi-secures-aid-from-central-government.amp.html" target="_blank" rel="noopener">Onmanorama, 2025: കേന്ദ്രസഹായം ആദ്യമായി</a></li>
+        <li><a href="https://www.onmanorama.com/news/kerala/2024/08/24/pulikali-on-september-18-in-thrissur-corporation-withdraws-controversial-order.html" target="_blank" rel="noopener">Onmanorama, 24 ഓഗസ്റ്റ് 2024: റദ്ദാക്കൽ പിൻവലിച്ചു</a></li>
+      </ul>
+      <p class="warn">ഉത്ഭവം സംബന്ധിച്ച് രണ്ട് ഐതിഹ്യങ്ങൾ; ഒന്നും രേഖാപരമായി ഉറപ്പിച്ചിട്ടില്ല. സംഘങ്ങളുടെ എണ്ണവും പേരും സമ്മാനത്തുകയും ഓരോ വർഷവും മാറുന്നു. റൗണ്ടിന്റെയും കേരളത്തിന്റെയും ഭൂപടങ്ങൾ ഏകദേശ രേഖാചിത്രങ്ങൾ മാത്രം. പുലിക്കൊട്ട് ശബ്ദം ബ്രൗസർ നിർമ്മിത മാതൃകയാണ്.</p>
+    </div>
+    <div><h2>ചിത്രങ്ങൾ</h2><ul><li>ഈ പേജിലെ എല്ലാ ഫോട്ടോകളും സ്വന്തം ശേഖരത്തിൽ നിന്ന്, തൃശ്ശൂർ പുലിക്കളി.</li></ul></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© 2026 · പുലിക്കളി · തൃശ്ശൂർ</span>
+  <a class="xs" href="#top" aria-label="Crafted by Xtract Studio"><span class="xs-badge"><img src="assets/xtract-logo.png" alt="Xtract Studio"></span><span><small>Crafted by</small><strong>Xtract Studio</strong></span></a>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="അടയ്ക്കുക">×</button><button class="pv" aria-label="മുൻപത്തേത്">‹</button><button class="nx" aria-label="അടുത്തത്">›</button><img alt=""><p></p></div>
+
+<script>
+const CREDITS={
+ vellappuli:"വെള്ളപ്പുലിയും പുലിക്കൂട്ടവും, പകൽ",sangham:"ചെണ്ടയ്ക്കൊപ്പം പുലിസംഘം",naduvilal:"നടുവിലാൽ, ക്യാമറകൾക്ക് മുന്നിൽ",garuda:"കെട്ടുകാഴ്ച: ഗരുഡൻ",vadakkunnathan:"വടക്കുന്നാഥക്ഷേത്രം, പുലിക്കളി രാത്രി",
+ photographer:"പുലികൾക്കിടയിലെ ഫോട്ടോഗ്രാഫർ",nirappu:"കടകൾക്ക് മുന്നിൽ പുലിനിര",vayar1:"വരയൻ പുലി, കുടവയറിൽ പുലിമുഖം",vayar2:"പുലിനിര, രാത്രി",vayar3:"പുലിവേഷം, അടുത്തുനിന്ന്",
+ kai:"കൈകോർത്ത് പുള്ളിപ്പുലികൾ",karimpuli:"കരിമ്പുലിയും വെള്ളപ്പുലിയും",karim2:"കരിമ്പുലിയും വെള്ളപ്പുലിയും, രാത്രി",varna:"പിങ്കും വെള്ളയും: നിറപ്പുലികൾ",nritham:"തീവെട്ടത്തിൽ പുലിനൃത്തം",
+ camera:"മൊബൈൽ ക്യാമറയിൽ പുലി",mask:"വെള്ളപ്പുലിയുടെ മുഖംമൂടി",kani:"കാണികൾക്ക് മുന്നിൽ",rathri:"രാത്രിയിലെ പുലിക്കൂട്ടം",mukham:"പുലിമുഖം, അടുത്തുനിന്ന്"};
+const imgOf=k=>`assets/${k}.jpg`;
+const cline=k=>CREDITS[k]?`${CREDITS[k]} · ഫോട്ടോ: സ്വന്തം ശേഖരം`:"";
+document.querySelectorAll("[data-bg]").forEach(el=>el.style.backgroundImage=`url(${imgOf(el.dataset.bg)})`);
+document.querySelectorAll("[data-img]").forEach(el=>el.src=imgOf(el.dataset.img));
+document.querySelectorAll("[data-credit-line]").forEach(el=>el.textContent=cline(el.dataset.creditLine));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const once=(el,fn,th=.3)=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:th}).observe(el);
+
+(function(){
+  const nav=document.getElementById("nav"),bar=document.getElementById("bar");
+  addEventListener("scroll",()=>{nav.classList.toggle("scrolled",scrollY>60);bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+"%"},{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));window._rio=io;
+})();
+
+/* timeline */
+(function(){
+  const T=[["1780–90","മൈസൂർ പടയോട്ടം","ടിപ്പുവിന്റെ പഠാണി പടയാളികളുടെ പുലിവേഷം എന്ന ഐതിഹ്യത്തിന്റെ കാലം."],["1790–1805","ശക്തൻ തമ്പുരാൻ","കൊച്ചി രാജാവിന്റെ ഓണാഘോഷത്തിൽ “പുലിക്കെട്ടിക്കളി” എന്ന് പരമ്പരാഗത വിശ്വാസം."],["പണ്ട്","മുഖംമൂടിയില്ലാത്ത പുലികൾ","മുഖമടക്കം ദേഹം മുഴുവൻ ചായം. പിന്നീട് മുഖംമൂടിയും കൃത്രിമ പല്ലും നാവും വന്നു."],["2004","ഏകോപന സമിതി","കലാരൂപം സംരക്ഷിക്കാൻ തൃശ്ശൂരിലെ പുലിക്കളി സംഘങ്ങൾ ചേർന്ന് പുലിക്കളി ഏകോപന സമിതി രൂപീകരിച്ചു."],["2016","ആദ്യത്തെ പെൺപുലികൾ","51 അംഗ സംഘത്തിൽ മൂന്ന് സ്ത്രീകൾ: തൃശ്ശൂർ പുലിക്കളിയിൽ ആദ്യമായി."],["2020","ഓൺലൈൻ പുലിക്കളി","കോവിഡ് കാലത്ത് അയ്യന്തോൾ ദേശം ഫേസ്ബുക്കിൽ തത്സമയം; 17 പേർ പല സ്ഥലങ്ങളിൽ നിന്ന്."],["2024","റദ്ദാക്കലും തിരിച്ചുവരവും","വയനാട് ഉരുൾപൊട്ടലിനെ തുടർന്ന് ഓഗസ്റ്റ് 9-ന് റദ്ദാക്കി; സംഘങ്ങളുടെ പ്രതിഷേധത്തിനൊടുവിൽ തീരുമാനം പിൻവലിച്ചു, സെപ്റ്റംബർ 18-ന് പുലിക്കളി."],["2025","കേന്ദ്രസഹായം ആദ്യമായി","സെപ്റ്റംബർ 8-ന് ഒൻപത് സംഘങ്ങൾ. പുലിക്കളിക്ക് ആദ്യമായി കേന്ദ്രസർക്കാർ ധനസഹായം."],["2026","ഒൻപത് ദേശം, നാനൂറോളം പുലികൾ","ഓഗസ്റ്റ് 29-ന്. ഒന്നാം സമ്മാനം ₹70,000. ലഹരിവിരുദ്ധ സന്ദേശവുമായി “ഓപ്പറേഷൻ തൂഫാൻ” നിശ്ചലദൃശ്യം."]];
+  document.getElementById("tl").innerHTML=T.map(t=>`<div class="te"><b>${t[0]}</b><h4>${t[1]}</h4><p>${t[2]}</p></div>`).join("");
+})();
+
+/* builder */
+(function(){
+  const s=document.getElementById("torso");
+  const COATS={
+    varayan:{n:"വരയൻ",base:"#f39a1e",light:"#ffd24a",mark:"stripes",ink:"#16120c",sw:"#f39a1e"},
+    pulli:{n:"പുള്ളി",base:"#f6c12a",light:"#fff0a8",mark:"spots",ink:"#16120c",sw:"#f6c12a"},
+    karim:{n:"കരിം",base:"#202022",light:"#4a4a50",mark:"none",ink:"#000",sw:"#202022",eye:"#f6d41a"},
+    vella:{n:"വെള്ള",base:"#f2efe8",light:"#ffffff",mark:"stripes",ink:"#16120c",sw:"#f2efe8",eye:"#58b7e8"}};
+  let coat="varayan";
+  function draw(){
+    const c=COATS[coat],eye=c.eye||"#f6d41a";
+    // torso path: big belly
+    const body="M120 70C95 80 80 110 78 150 74 200 60 260 70 320 80 380 130 410 200 410 270 410 320 380 330 320 340 260 326 200 322 150 320 110 305 80 280 70Z";
+    let g=`<defs><clipPath id="bc"><path d="${body}"/></clipPath><radialGradient id="bl" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="${c.light}"/><stop offset="1" stop-color="${c.base}"/></radialGradient><radialGradient id="sh" cx="50%" cy="40%" r="70%"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>`;
+    // arms
+    const arm=(x,f)=>`<path d="M${x} 90C${x+f*-40} 120 ${x+f*-55} 200 ${x+f*-46} 290" stroke="SKIN" stroke-width="44" fill="none" stroke-linecap="round"/>`;
+    g+=`<g class="lay" data-l="0">${arm(110,1).replace("SKIN","#b9805a")}${arm(290,-1).replace("SKIN","#b9805a")}<path d="${body}" fill="#c48b62"/><path d="${body}" fill="url(#sh)"/></g>`;
+    // L1 base coat
+    g+=`<g class="lay" data-l="1">${arm(110,1).replace("SKIN",c.base)}${arm(290,-1).replace("SKIN",c.base)}<path d="${body}" fill="url(#bl)" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="${body}" fill="url(#sh)"/></g>`;
+    // L2 marks
+    let m="";
+    if(c.mark==="stripes"){for(let i=0;i<9;i++){const y=95+i*36;m+=`<path d="M60 ${y}q22 10 30 26M340 ${y}q-22 10 -30 26" stroke="${c.ink}" stroke-width="9" fill="none" stroke-linecap="round"/>`}
+      m+=[...Array(6)].map((_,i)=>`<path d="M${62+i*6} ${120+i*34}l-30 8M${338-i*6} ${120+i*34}l30 8" stroke="${c.ink}" stroke-width="8" stroke-linecap="round"/>`).join("")}
+    else if(c.mark==="spots"){let sd=7;const rnd=()=>(sd=(sd*9301+49297)%233280)/233280;for(let i=0;i<90;i++){const x=70+rnd()*260,y=80+rnd()*330,r=3+rnd()*4;m+=`<g fill="${c.ink}" opacity=".85"><circle cx="${(x-r).toFixed(1)}" cy="${y.toFixed(1)}" r="${(r*.6).toFixed(1)}"/><circle cx="${(x+r*.7).toFixed(1)}" cy="${(y-r*.5).toFixed(1)}" r="${(r*.55).toFixed(1)}"/><circle cx="${(x+r*.4).toFixed(1)}" cy="${(y+r*.8).toFixed(1)}" r="${(r*.5).toFixed(1)}"/></g>`}}
+    else{m+=`<path d="M90 120q110 -30 220 0" stroke="#3b3b40" stroke-width="3" fill="none" opacity=".6"/>`}
+    g+=`<g class="lay" data-l="2" clip-path="url(#bc)">${m}</g>`;
+    // L3 belly face
+    const fc=coat==="karim"?"#2b2b30":coat==="vella"?"#ffffff":"#ffd760";
+    g+=`<g class="lay" data-l="3"><ellipse cx="200" cy="300" rx="104" ry="92" fill="${fc}" opacity=".95"/>
+      <path d="M130 240q30 -20 50 10M270 240q-30 -20 -50 10" stroke="${c.ink}" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <ellipse cx="160" cy="262" rx="20" ry="13" fill="${eye}" stroke="${c.ink}" stroke-width="4"/><ellipse cx="240" cy="262" rx="20" ry="13" fill="${eye}" stroke="${c.ink}" stroke-width="4"/>
+      <circle cx="160" cy="262" r="5" fill="#000"/><circle cx="240" cy="262" r="5" fill="#000"/>
+      <path d="M186 290h28l-14 16z" fill="#e76a8a"/>
+      <path d="M150 320q50 70 100 0q-50 22 -100 0z" fill="#d7263d" stroke="${c.ink}" stroke-width="4"/>
+      <path d="M160 322l8 22 8 -18M240 322l-8 22 -8 -18" fill="#fff"/>
+      ${coat!=="karim"?[...Array(4)].map((_,i)=>`<path d="M${120+i*8} ${210+i*14}l18 6M${280-i*8} ${210+i*14}l-18 6" stroke="${c.ink}" stroke-width="5" stroke-linecap="round"/>`).join(""):""}</g>`;
+    // L4 belt of bells
+    let bells="";for(let i=0;i<13;i++){const x=88+i*19,y=392+Math.sin(i/12*Math.PI)*12;bells+=`<circle cx="${x}" cy="${y}" r="9" fill="#d6a531" stroke="#7a5a12" stroke-width="2"/><circle cx="${x}" cy="${y+3}" r="2" fill="#5a4210"/>`}
+    g+=`<g class="lay" data-l="4"><path d="M76 380q124 40 248 0v26q-124 40 -248 0z" fill="#e2701c"/>${bells}<path d="M80 418q120 40 240 0l-6 40q-114 30 -228 0z" fill="${coat==="karim"?"#141414":coat==="vella"?"#e9e6df":"#f28c1b"}"/></g>`;
+    // L5 mask
+    g+=`<g class="lay" data-l="5" transform="translate(200 40)"><path d="M-62 -10c-12 -40 0 -54 14 -52l14 16c10 -8 58 -8 68 0l14 -16c14 -2 26 12 14 52 6 30 -8 64 -62 74 -54 -10 -68 -44 -62 -74z" fill="${coat==="karim"?"#1a1a1c":coat==="vella"?"#fbfaf6":"#f28c1b"}" stroke="${c.ink}" stroke-width="3"/>
+      ${coat!=="karim"?`<path d="M-30 -40l10 14M30 -40l-10 14M0 -48v16M-50 0l16 4M50 0l-16 4" stroke="${c.ink}" stroke-width="5" stroke-linecap="round"/>`:""}
+      <ellipse cx="-22" cy="-6" rx="10" ry="7" fill="${eye}" stroke="#000" stroke-width="2"/><ellipse cx="22" cy="-6" rx="10" ry="7" fill="${eye}" stroke="#000" stroke-width="2"/>
+      <path d="M-10 12h20l-10 10z" fill="#e76a8a"/><path d="M-20 32q20 14 40 0" fill="#d7263d"/><path d="M-6 38q6 40 0 62q10 -20 12 -62z" fill="#d7263d" stroke="#8d1022" stroke-width="2"/>
+      <path d="M-60 10c-20 10 -30 30 -24 54M60 10c20 10 30 30 24 54" stroke="#f4f1ea" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/>
+      <path d="M-30 22l-40 -6M-30 26l-40 4M30 22l40 -6M30 26l40 4" stroke="#fff" stroke-width="1.5"/></g>`;
+    s.innerHTML=g;apply(cur)}
+  const STEPS=[["4:00","പുലിമടയിൽ","ദേശത്തെ “പുലിമട”യിൽ കളിക്കാർ എത്തുന്നു. ആദ്യം ദേഹത്തെ രോമം കളയുന്നു; കുടവയറുള്ളവർക്ക് മുൻഗണന."],["5:00","അടിച്ചായം","ചായപ്പൊടിയും വാർണീഷും (ഇന്ന് ഇനാമൽ ചായവും) ചേർത്തരച്ച അടിച്ചായം ദേഹമാകെ. ഉണങ്ങാൻ രണ്ടുമൂന്ന് മണിക്കൂർ."],["8:00","വരകളും പുള്ളികളും","രണ്ടാം കോട്ടിൽ വിശദമായ വരകൾ: വരയൻ, പുള്ളി, കരിം, വെള്ള. ഓരോ ദേശത്തിനും സ്വന്തം ചിത്രകാരന്മാർ."],["11:00","വയറിലെ പുലിമുഖം","കുടവയറിൽ ഗർജ്ജിക്കുന്ന പുലിമുഖം: പുലിക്കളിയുടെ ഏറ്റവും വലിയ കലാസൃഷ്ടി. ഇത് കുലുക്കിയാണ് നൃത്തം."],["13:00","അരമണി","അരയിൽ ഓട്ടുമണികൾ കോർത്ത വീതിയുള്ള അരപ്പട്ട; ഓരോ ചുവടിനും കിലുക്കം. താഴെ നിറമുള്ള അരവസ്ത്രം."],["15:00","മുഖംമൂടി","പല്ലും നാവും താടിയും മീശയുമുള്ള മുഖംമൂടി. ഇനി ഇയാൾ മനുഷ്യനല്ല, പുലിയാണ്!"],["16:00","പുലിയിറക്കം","ചെണ്ട മുറുകുന്നു. സംഘം റൗണ്ടിലേക്ക്. മുഴുവൻ ഒരുക്കത്തിന് അഞ്ചുമുതൽ എട്ടുവരെ മണിക്കൂർ."]];
+  const sl=document.getElementById("slide"),st=document.getElementById("step");let cur=0;
+  function apply(n){cur=n;s.querySelectorAll(".lay").forEach(l=>{const i=+l.dataset.l;l.classList.toggle("off",n===0?i!==0:(i===0?n>=1:i>Math.min(n,5)))});
+    const t=STEPS[n];st.innerHTML=`<div class="fade"><div class="clock">${t[0]}</div><h3>${t[1]}</h3><p>${t[2]}</p></div>`;sl.value=n}
+  sl.oninput=()=>apply(+sl.value);
+  const cb=document.getElementById("coats");
+  cb.innerHTML=Object.entries(COATS).map(([k,c])=>`<button data-k="${k}"${k===coat?' class="on"':""}><i style="background:${c.sw}"></i>${c.n} പുലി</button>`).join("");
+  cb.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;coat=b.dataset.k;cb.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));if(cur<3){cur=6}draw()});
+  let tm=null;function play(){clearInterval(tm);let n=0;apply(0);tm=setInterval(()=>{n++;apply(n);if(n>=6)clearInterval(tm)},reduce?50:1100)}
+  document.getElementById("bplay").onclick=play;
+  draw();once(s,play,.4);
+})();
+
+/* rhythm */
+(function(){
+  const sv=document.getElementById("drumsvg");
+  let g=`<defs><radialGradient id="bg2" cx="50%" cy="60%" r="60%"><stop offset="0" stop-color="#ffd24a"/><stop offset="1" stop-color="#f28c1b"/></radialGradient></defs>`;
+  g+=`<circle cx="200" cy="210" r="190" fill="rgba(246,185,23,.08)"/>`;
+  g+=`<g id="belly"><ellipse cx="200" cy="230" rx="150" ry="140" fill="url(#bg2)"/>`;
+  for(let i=0;i<7;i++){g+=`<path d="M${60+i*4} ${140+i*26}q24 6 34 22M${340-i*4} ${140+i*26}q-24 6 -34 22" stroke="#16120c" stroke-width="8" fill="none" stroke-linecap="round"/>`}
+  g+=`<ellipse cx="150" cy="200" rx="22" ry="14" fill="#f6d41a" stroke="#16120c" stroke-width="4"/><ellipse cx="250" cy="200" rx="22" ry="14" fill="#f6d41a" stroke="#16120c" stroke-width="4"/><circle cx="150" cy="200" r="6"/><circle cx="250" cy="200" r="6"/><path d="M186 232h28l-14 16z" fill="#e76a8a"/><path d="M140 268q60 80 120 0q-60 26 -120 0z" fill="#d7263d" stroke="#16120c" stroke-width="4"/><path d="M152 270l9 26 9 -22M248 270l-9 26 -9 -22" fill="#fff"/>`;
+  let bl="";for(let i=0;i<15;i++){const x=70+i*18.5,y=356+Math.sin(i/14*Math.PI)*14;bl+=`<circle class="bell" cx="${x}" cy="${y}" r="8" fill="#d6a531" stroke="#7a5a12" stroke-width="2"/>`}
+  g+=bl+`</g>`;
+  sv.innerHTML=g;
+  const belly=sv.querySelector("#belly"),cells=document.getElementById("steps8"),words=[...document.querySelectorAll("#vay span")];
+  const P=["ധീം","","ത","ത","ധീം","","ത","ധി"];
+  cells.innerHTML=P.map(p=>`<span>${p||"·"}</span>`).join("");const C=[...cells.children];
+  let ctx=null,timer=null,step=0,bpm=150,noiseBuf=null;
+  function noise(){const b=ctx.createBuffer(1,ctx.sampleRate*.5,ctx.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return b}
+  function low(t,v=1){const o=ctx.createOscillator(),g=ctx.createGain();o.type="sine";o.frequency.setValueAtTime(140,t);o.frequency.exponentialRampToValueAtTime(48,t+.25);g.gain.setValueAtTime(.9*v,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.4)}
+  function crack(t,v=1){const s=ctx.createBufferSource();s.buffer=noiseBuf;const f=ctx.createBiquadFilter();f.type="bandpass";f.frequency.value=1800;f.Q.value=1.2;const g=ctx.createGain();g.gain.setValueAtTime(.7*v,t);g.gain.exponentialRampToValueAtTime(.001,t+.09);s.connect(f).connect(g).connect(ctx.destination);s.start(t);s.stop(t+.12)}
+  function cym(t){const s=ctx.createBufferSource();s.buffer=noiseBuf;const f=ctx.createBiquadFilter();f.type="highpass";f.frequency.value=7000;const g=ctx.createGain();g.gain.setValueAtTime(.22,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);s.connect(f).connect(g).connect(ctx.destination);s.start(t);s.stop(t+.2)}
+  function tick(){const t=ctx.currentTime+.02,p=P[step];
+    if(p==="ധീം"){low(t);crack(t,.5)}else if(p==="ധി"){low(t,.6)}else if(p==="ത"){crack(t)}
+    if(step%2===0)cym(t);
+    C.forEach((c,i)=>c.classList.toggle("hit",i===step));
+    if(p==="ധീം"||p==="ധി"){belly.classList.remove("bump");void belly.getBoundingClientRect();belly.classList.add("bump")}
+    words.forEach((w,i)=>w.classList.toggle("on",i===Math.floor(step/2)));
+    step=(step+1)%8}
+  function start(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();noiseBuf=noise()}ctx.resume();step=0;clearInterval(timer);timer=setInterval(tick,60000/bpm/2);btn.textContent="■ നിർത്തുക"}
+  function stop(){clearInterval(timer);timer=null;C.forEach(c=>c.classList.remove("hit"));words.forEach(w=>w.classList.remove("on"));btn.textContent="▶ താളം കേൾക്കാം"}
+  const btn=document.getElementById("rplay");btn.onclick=()=>timer?stop():start();
+  const tp=document.getElementById("tempo"),tv=document.getElementById("tval");tp.oninput=()=>{bpm=+tp.value;tv.textContent=bpm;if(timer){clearInterval(timer);timer=setInterval(tick,60000/bpm/2)}};
+  new IntersectionObserver(es=>{if(!es[0].isIntersecting&&timer)stop()}).observe(document.getElementById("kottu"));
+})();
+
+/* round */
+(function(){
+  const TEAMS=[["അയ്യന്തോൾ","#f6b917","2020-ൽ കോവിഡ് കാലത്ത് ഫേസ്ബുക്കിലൂടെ ഓൺലൈൻ പുലിക്കളി നടത്തിയ ദേശം."],["കുട്ടൻകുളങ്ങര","#f2851c","പുലിക്കളിയിലെ പരിചിത സംഘങ്ങളിലൊന്ന്."],["സീതാറാം മിൽ","#e94f37","പഴയ മിൽ മേഖലയിൽ നിന്നുള്ള തൊഴിലാളിപാരമ്പര്യമുള്ള സംഘം."],["ചക്കാമുക്ക്","#ffffff","നഗരത്തോട് ചേർന്ന ദേശം."],["നായ്ക്കനാൽ","#8fd3ff","സ്വരാജ് റൗണ്ടിനോട് ചേർന്ന ദേശം."],["യുവജനസംഘം വിയ്യൂർ","#c4f27c","വിയ്യൂരിൽ നിന്നുള്ള യുവജനസംഘം."],["ശങ്കരംകുളങ്ങര","#ff9ad0","ശങ്കരംകുളങ്ങര ദേശം."],["പാട്ടുരായ്ക്കൽ","#b59cff","പാട്ടുരായ്ക്കൽ ദേശം."],["ഒളരിക്കര","#ffcf8a","2026-ലെ സംഘങ്ങളിൽ ഒന്ന്."]];
+  const s=document.getElementById("rsvg"),R=190;
+  let g=`<circle r="${R+26}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="2"/><circle r="${R}" fill="none" stroke="#2a5c46" stroke-width="44"/><circle r="${R}" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1" stroke-dasharray="4 8"/>`;
+  g+=`<circle r="${R-28}" fill="#183d2e"/>`;
+  for(let i=0;i<60;i++){const a=i*2.4,r=30+((i*37)%120);g+=`<circle cx="${(r*Math.cos(a)).toFixed(1)}" cy="${(r*Math.sin(a)).toFixed(1)}" r="${(6+(i%4)*2)}" fill="#24563f" opacity=".9"/>`}
+  g+=`<g><rect x="-46" y="-34" width="92" height="68" rx="6" fill="#3b2a18" stroke="#f6b917" stroke-width="2"/><path d="M-56 -34L0 -70 56 -34z" fill="#8a3b1c"/><text y="8" text-anchor="middle" font-family="Manjari" font-weight="700" font-size="14" fill="#ffe9b0">വടക്കുന്നാഥൻ</text></g>`;
+  g+=`<text y="${-R+64}" text-anchor="middle" font-family="Manjari" font-size="16" fill="#9fc3ad">തേക്കിൻകാട് മൈതാനം</text>`;
+  const roads=[["ഷൊർണ്ണൂർ റോഡ്",-80],["പാലസ് റോഡ്",-20],["കരുണാകരൻ നമ്പ്യാർ റോഡ്",50],["എം.ജി. റോഡ്",140],["എ.ആർ. മേനോൻ റോഡ്",205]];
+  roads.forEach(([n,d])=>{const a=d*Math.PI/180,x1=(R+22)*Math.cos(a),y1=(R+22)*Math.sin(a),x2=(R+80)*Math.cos(a),y2=(R+80)*Math.sin(a);g+=`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="#2a5c46" stroke-width="16" stroke-linecap="round"/><text x="${(R+92)*Math.cos(a)}" y="${(R+92)*Math.sin(a)+4}" text-anchor="${Math.cos(a)>.3?"start":Math.cos(a)<-.3?"end":"middle"}" font-family="Manjari" font-weight="700" font-size="18" fill="#c4d3c6">${n}</text>`});
+  const na=140*Math.PI/180;g+=`<g><circle cx="${(R)*Math.cos(na)}" cy="${R*Math.sin(na)}" r="13" fill="#d7263d" stroke="#fff" stroke-width="2"/><text x="${(R-24)*Math.cos(na)}" y="${(R-24)*Math.sin(na)}" text-anchor="start" font-family="Manjari" font-weight="700" font-size="17" fill="#ffd9de">നടുവിലാൽ ഗണപതി</text></g>`;
+  g+=`<g id="tigers"></g>`;
+  s.innerHTML=g;
+  const tg=s.querySelector("#tigers");
+  const dots=[];TEAMS.forEach((t,ti)=>{for(let j=0;j<5;j++){const c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("r",5.5);c.setAttribute("fill",t[1]);c.setAttribute("stroke","#16120c");c.setAttribute("stroke-width","1.5");tg.appendChild(c);dots.push({c,ti,off:ti*0.7+j*0.075})}});
+  let sel=-1,t0=performance.now();
+  function frame(t){const tt=(t-t0)/1000;dots.forEach(d=>{const a=na-(tt*0.12+d.off)%(Math.PI*2),r=R+((d.off*100)%3-1)*8;d.c.setAttribute("cx",(r*Math.cos(a)).toFixed(1));d.c.setAttribute("cy",(r*Math.sin(a)).toFixed(1));d.c.setAttribute("opacity",sel<0||d.ti===sel?1:.18);d.c.setAttribute("r",d.ti===sel?8:5.5)});if(!reduce)requestAnimationFrame(frame)}
+  requestAnimationFrame(frame);
+  const tb=document.getElementById("teams"),rc=document.getElementById("rcard");
+  tb.innerHTML=TEAMS.map((t,i)=>`<button data-i="${i}"><i style="background:${t[1]}"></i>${t[0]}</button>`).join("");
+  function show(i){sel=i;tb.querySelectorAll("button").forEach((b,j)=>b.classList.toggle("on",j===i));
+    rc.innerHTML=i<0?`<div class="fade"><h3>ഒൻപത് ദേശം, നാനൂറോളം പുലികൾ</h3><p>2026 ഓഗസ്റ്റ് 29-ന് ഒൻപത് സംഘങ്ങൾ; ഓരോന്നിലും 35 മുതൽ 51 വരെ പുലികളും വാദ്യക്കാരും. നടുവിലാലിൽ നിന്ന് പുലികൾ റൗണ്ട് ചുറ്റുന്നു. ഒന്നാം സമ്മാനം ₹70,000, രണ്ടാം സമ്മാനം ₹60,000, മൂന്നാം സമ്മാനം ₹50,000.</p></div>`:`<div class="fade"><h3>${TEAMS[i][0]}</h3><p>${TEAMS[i][2]}</p></div>`;if(reduce)frame(performance.now())}
+  tb.addEventListener("click",e=>{const b=e.target.closest("button");if(b){const i=+b.dataset.i;show(sel===i?-1:i)}});
+  show(-1);
+})();
+
+/* anatomy */
+(function(){
+  const H=[[50,22,"മുഖംമൂടി","പല്ലും ചുവന്ന നാവും വെള്ളത്താടിയുമുള്ള മുഖംമൂടി. ആദ്യകാലത്ത് മുഖത്തും ചായമായിരുന്നു."],[62,62,"വയറിലെ പുലിമുഖം","കുടവയറിൽ വരയ്ക്കുന്ന ഗർജ്ജിക്കുന്ന പുലിമുഖം. വയർ കുലുക്കുമ്പോൾ മുഖം ജീവൻ വയ്ക്കുന്നു. വലിയ വയറുള്ളവരാണ് “പ്രധാന പുലികൾ”."],[82,40,"വരകൾ","ചായപ്പൊടിയും വാർണീഷും ഇനാമലും ചേർത്ത ചായം. രണ്ട് കോട്ട്; അഞ്ചുമുതൽ എട്ടുവരെ മണിക്കൂർ. കളി കഴിഞ്ഞ് മണ്ണെണ്ണ കൊണ്ട് കഴുകിക്കളയും."],[64,86,"അരമണിയും അരവസ്ത്രവും","വീതിയുള്ള അരപ്പട്ടയിൽ നിറയെ ഓട്ടുമണികൾ; ഓരോ കുലുക്കത്തിലും കിലുക്കം. താഴെ തിളങ്ങുന്ന സാറ്റിൻ അരവസ്ത്രം."],[22,68,"കൈകോർത്ത നിര","സംഘങ്ങൾ കൈകോർത്ത് നിരയായി നീങ്ങുന്നു; ഇടയ്ക്ക് വേട്ടക്കാരനും പുലിയും തമ്മിലുള്ള രംഗങ്ങൾ."]];
+  const box=document.getElementById("hot"),card=document.getElementById("acard");
+  H.forEach((h,i)=>{const b=document.createElement("button");b.style.left=h[0]+"%";b.style.top=h[1]+"%";b.setAttribute("aria-label",h[2]);b.onclick=()=>show(i);box.appendChild(b)});
+  const B=[...box.querySelectorAll("button")];
+  function show(i){B.forEach((b,j)=>b.classList.toggle("on",j===i));card.innerHTML=`<div class="fade"><div class="k">${i+1} / ${H.length}</div><h3>${H[i][2]}</h3><p>${H[i][3]}</p></div>`}
+  show(1);
+})();
+
+/* kerala map */
+(function(){
+  const K=[[74.86,12.78],[75.2,12.1],[75.38,11.85],[75.77,11.25],[76.0,10.55],[76.22,9.95],[76.42,9.05],[76.9,8.48],[77.1,8.27],[77.25,8.5],[77.17,9.0],[77.3,9.6],[77.2,10.1],[76.85,10.35],[76.75,10.65],[76.88,11.0],[76.5,11.35],[76.25,11.75],[75.95,11.95],[75.6,12.3],[75.25,12.65]];
+  const X=lo=>(lo-74.6)*120+20,Y=la=>(12.95-la)*92+10;
+  const P=[["തൃശ്ശൂർ",10.52,76.21,1],["കൊല്ലം",8.89,76.61,0],["തിരുവനന്തപുരം",8.52,76.94,0]];
+  let g=`<path d="M${K.map(([a,b])=>`${X(a).toFixed(1)} ${Y(b).toFixed(1)}`).join("L")}Z" fill="#dfe9dd" stroke="#2f6b50" stroke-width="2" stroke-linejoin="round"/>`;
+  g+=`<text x="${X(75.1)}" y="${Y(9.6)}" font-family="Manjari" font-size="12" fill="#7a9a88">അറബിക്കടൽ</text>`;
+  P.forEach(p=>{const x=X(p[2]),y=Y(p[1]);g+=`${p[3]?`<circle cx="${x}" cy="${y}" r="20" fill="#f6b917" opacity=".35"><animate attributeName="r" values="10;26;10" dur="2.4s" repeatCount="indefinite"/></circle>`:""}<circle cx="${x}" cy="${y}" r="${p[3]?9:6}" fill="${p[3]?"#f2851c":"#1f4d3a"}" stroke="#fff" stroke-width="2"/><text x="${x+14}" y="${y+5}" font-family="Noto Sans Malayalam" font-weight="700" font-size="${p[3]?17:13}" fill="#1c1812">${p[0]}</text>`});
+  document.getElementById("kmap").innerHTML=g;
+})();
+
+/* gallery */
+(function(){
+  const GL=["vellappuli","sangham","vayar1","naduvilal","mask","nritham","karimpuli","rathri","varna","camera","garuda","kai","photographer","mukham","kani","vayar2","nirappu","karim2","vadakkunnathan","vayar3"];
+  const gal=document.getElementById("gal");
+  gal.innerHTML=GL.map((k,i)=>`<figure class="reveal" data-i="${i}"><img src="${imgOf(k)}" alt="${CREDITS[k]}" loading="lazy"><figcaption>${CREDITS[k]}</figcaption></figure>`).join("");
+  gal.querySelectorAll(".reveal").forEach(el=>window._rio.observe(el));
+  const lb=document.getElementById("lb"),im=lb.querySelector("img"),cp=lb.querySelector("p");let li=0;
+  const open=i=>{li=(i+GL.length)%GL.length;const k=GL[li];im.src=imgOf(k);im.alt=CREDITS[k];cp.textContent=cline(k);lb.classList.add("on")};
+  gal.addEventListener("click",e=>{const f=e.target.closest("figure");if(f)open(+f.dataset.i)});
+  lb.querySelector(".x").onclick=()=>lb.classList.remove("on");lb.querySelector(".pv").onclick=()=>open(li-1);lb.querySelector(".nx").onclick=()=>open(li+1);
+  lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
+  addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")open(li-1);if(e.key==="ArrowRight")open(li+1)});
+})();
+</script>
+</body>
+</html>
