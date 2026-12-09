@@ -147,6 +147,10 @@ nav ul a:hover{color:var(--gold2)}
 @keyframes wv{50%{transform:translateX(-6px)}}
 
 /* offerings */
+.rav{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:auto auto;gap:18px}
+.rav .frame:first-child{grid-row:span 2;min-height:520px}
+.rav .frame{min-height:250px}
+@media(max-width:800px){.rav{grid-template-columns:1fr}.rav .frame:first-child{grid-row:auto;min-height:340px}.rav .frame{min-height:230px}}
 .offer-hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 @media(max-width:900px){.offer-hero{grid-template-columns:1fr}}
 .oh{border-radius:24px;overflow:hidden;position:relative;min-height:420px;display:flex;align-items:flex-end;border:1px solid var(--line)}
@@ -469,6 +473,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
   </div>
 </section>
 
+<!-- FESTIVAL NIGHTS -->
+<section class="sec" id="utsavaravu" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">ഉത്സവരാവുകൾ</span><h2>ദീപപ്രഭയിൽ തേവരുടെ എഴുന്നള്ളത്ത്</h2><p>സന്ധ്യയാകുന്നതോടെ തീവ്രാനദിയുടെ തീരം ദീപമാലകളിൽ തിളങ്ങുന്നു. നെറ്റിപ്പട്ടമണിഞ്ഞ ഗജവീരന്മാർ തിടമ്പേറ്റി, മുത്തുക്കുടകൾക്ക് കീഴിൽ, തീവെട്ടിയുടെയും വാളേന്തിയ കോമരങ്ങളുടെയും അകമ്പടിയോടെ എഴുന്നള്ളുമ്പോൾ ഭക്തജനങ്ങൾ ആ കാഴ്ചയിൽ ലയിക്കുന്നു.</p></div>
+    <div class="rav">
+      <figure class="frame reveal"><img data-img="thidambu" alt="തിടമ്പേറ്റിയ ഗജവീരൻ" loading="lazy"><small data-credit-line="thidambu"></small></figure>
+      <figure class="frame reveal"><img data-img="sandhya" alt="സന്ധ്യയിൽ ക്ഷേത്രപരിസരം" loading="lazy"><small data-credit-line="sandhya"></small></figure>
+      <figure class="frame reveal"><img data-img="deepam" alt="ദീപപ്രഭയിൽ ഉത്സവരാവ്" loading="lazy"><small data-credit-line="deepam"></small></figure>
+    </div>
+  </div>
+</section>
+
 <!-- HISTORY -->
 <section class="sec" id="charithram" style="padding-top:40px">
   <div class="wrap">
@@ -554,7 +570,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 <div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="അടയ്ക്കുക">×</button><button class="pv" aria-label="മുൻപത്തേത്">‹</button><button class="nx" aria-label="അടുത്തത്">›</button><img alt=""><p></p></div>
 
 <script>
-const CREDITS={"deity":{"label":"തൃപ്രയാറപ്പൻ, ഭക്തചിത്രം","own":1},"hero":{"label":"തൃപ്രയാർ ക്ഷേത്രം, രാത്രിദൃശ്യം","own":1},"aerial":{"label":"തൃപ്രയാർ ക്ഷേത്രം, ആകാശദൃശ്യം","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple,_Thrissur_district,_Kerala_aerial_09_21_2022.jpg"},"front":{"label":"ശ്രീകോവിലിന് മുന്നിൽ, ചുവർചിത്രങ്ങൾ","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_018.jpg"},"sree":{"label":"വട്ടശ്രീകോവിലിന്റെ മേൽക്കൂര","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_199.jpg"},"hanuman":{"label":"ഗോപുരത്തിലെ ഹനുമാൻ ശില്പം","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_286.jpg"},"court":{"label":"ക്ഷേത്രാങ്കണം","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(4).jpg"},"mural":{"label":"ചുവർചിത്രം","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(12).jpg"},"mural2":{"label":"ചുവർചിത്രം, ഗോപുരത്തിൽ","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(13).jpg"},"river":{"label":"തീവ്രാനദിയുടെ മറുകരയിൽ നിന്ന്","artist":"Challiyan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Triprayar_Sri_Rama_Temple.jpg"},"riverview":{"label":"തൃപ്രയാർ പുഴയും ക്ഷേത്രവും","artist":"Kevinsooryan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Triprayar_Temple_and_River_20080530.png"},"koodal":{"label":"കൂടൽമാണിക്യം ക്ഷേത്രം, ഇരിങ്ങാലക്കുട","artist":"Pyngodan","lic":"CC BY 2.0","page":"https://commons.wikimedia.org/wiki/File:Sree_Koodalmanikyam_Temple.jpg"},"moozhikkulam":{"label":"ലക്ഷ്മണപ്പെരുമാൾ ക്ഷേത്രം, മൂഴിക്കുളം","artist":"Ranjithsiji","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Lakshmanaperumal_Temple_Moozhikkulam_IMG_20250826_133123016.jpg"},"payammal":{"label":"പായമ്മൽ ശത്രുഘ്നസ്വാമിക്ഷേത്രം","artist":"Challiyan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Payammal_Shathrugna_temple_kerala.jpg"},"nattika":{"label":"നാട്ടിക കടപ്പുറം","artist":"Pradeep937 at Malayalam Wikipedia","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Nattika_beach.JPG"},"vedi":{"label":"വെടിക്കെട്ട് (പ്രതീകാത്മക ചിത്രം)","artist":"Rameshng","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Fireworks_during_Thrissur_Pooram_2013_7716.JPG"}};
+const CREDITS={"ezh_pandal":{"label": "രാത്രിയെഴുന്നള്ളിപ്പ്, ദീപാലങ്കൃത പന്തലിനരികെ", "own": 1},"odam":{"label": "തീവ്രാനദിയിൽ നിന്ന് ക്ഷേത്രം, അലങ്കരിച്ച തോണി", "own": 1},"ezh_night":{"label": "നെറ്റിപ്പട്ടമണിഞ്ഞ ഗജവീരന്മാർ", "own": 1},"thidambu":{"label": "തിടമ്പേറ്റിയ ഗജവീരൻ, എഴുന്നള്ളിപ്പ്", "own": 1},"deepam":{"label": "ദീപപ്രഭയിൽ ഉത്സവരാവ്", "own": 1},"sandhya":{"label": "സന്ധ്യയിൽ ക്ഷേത്രപരിസരം, ദീപാലങ്കാരം", "own": 1},"deity":{"label":"തൃപ്രയാറപ്പൻ, ഭക്തചിത്രം","own":1},"hero":{"label":"തൃപ്രയാർ ക്ഷേത്രം, രാത്രിദൃശ്യം","own":1},"aerial":{"label":"തൃപ്രയാർ ക്ഷേത്രം, ആകാശദൃശ്യം","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple,_Thrissur_district,_Kerala_aerial_09_21_2022.jpg"},"front":{"label":"ശ്രീകോവിലിന് മുന്നിൽ, ചുവർചിത്രങ്ങൾ","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_018.jpg"},"sree":{"label":"വട്ടശ്രീകോവിലിന്റെ മേൽക്കൂര","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_199.jpg"},"hanuman":{"label":"ഗോപുരത്തിലെ ഹനുമാൻ ശില്പം","artist":"Ms Sarah Welch","lic":"CC0","page":"https://commons.wikimedia.org/wiki/File:009212022_Triprayar_Rama_temple,_Kerala_286.jpg"},"court":{"label":"ക്ഷേത്രാങ്കണം","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(4).jpg"},"mural":{"label":"ചുവർചിത്രം","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(12).jpg"},"mural2":{"label":"ചുവർചിത്രം, ഗോപുരത്തിൽ","artist":"Ssriram mt","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Thriprayar_Rama_temple_(13).jpg"},"river":{"label":"തീവ്രാനദിയുടെ മറുകരയിൽ നിന്ന്","artist":"Challiyan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Triprayar_Sri_Rama_Temple.jpg"},"riverview":{"label":"തൃപ്രയാർ പുഴയും ക്ഷേത്രവും","artist":"Kevinsooryan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Triprayar_Temple_and_River_20080530.png"},"koodal":{"label":"കൂടൽമാണിക്യം ക്ഷേത്രം, ഇരിങ്ങാലക്കുട","artist":"Pyngodan","lic":"CC BY 2.0","page":"https://commons.wikimedia.org/wiki/File:Sree_Koodalmanikyam_Temple.jpg"},"moozhikkulam":{"label":"ലക്ഷ്മണപ്പെരുമാൾ ക്ഷേത്രം, മൂഴിക്കുളം","artist":"Ranjithsiji","lic":"CC BY-SA 4.0","page":"https://commons.wikimedia.org/wiki/File:Lakshmanaperumal_Temple_Moozhikkulam_IMG_20250826_133123016.jpg"},"payammal":{"label":"പായമ്മൽ ശത്രുഘ്നസ്വാമിക്ഷേത്രം","artist":"Challiyan","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Payammal_Shathrugna_temple_kerala.jpg"},"nattika":{"label":"നാട്ടിക കടപ്പുറം","artist":"Pradeep937 at Malayalam Wikipedia","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Nattika_beach.JPG"},"vedi":{"label":"വെടിക്കെട്ട് (പ്രതീകാത്മക ചിത്രം)","artist":"Rameshng","lic":"CC BY-SA 3.0","page":"https://commons.wikimedia.org/wiki/File:Fireworks_during_Thrissur_Pooram_2013_7716.JPG"}};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const cline=k=>{const c=CREDITS[k];return !c?"":c.own?c.label:`${c.label?c.label+" · ":""}ഫോട്ടോ: ${c.artist} · ${c.lic}`};
 const imgOf=k=>`assets/${k}.jpg`;
@@ -693,7 +709,7 @@ const FEST={
 })();
 
 /* ---------- gallery ---------- */
-const GAL=["hero","aerial","front","sree","court","mural","hanuman","mural2","river","riverview","nattika","koodal"];
+const GAL=["hero","odam","thidambu","sandhya","aerial","front","sree","court","mural","hanuman","mural2","river","riverview","nattika","koodal","ezh_pandal","ezh_night","deepam"];
 (function(){
   const list=GAL.filter(k=>CREDITS[k]);
   const g=document.getElementById("gal");
