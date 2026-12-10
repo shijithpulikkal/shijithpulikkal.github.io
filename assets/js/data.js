@@ -89,7 +89,7 @@ window.CATEGORIES = [
   "kind": "sites",
   "url": "dashboards.html?tool=web",
   "cover": "assets/covers/web.webp",
-  "blurb": "Business websites I designed and built: a bilingual corporate gifting store for the UAE and the Xtract Studio agency site.",
+  "blurb": "Business websites I designed and built: a bilingual corporate gifting store for the UAE and xtractstudio.com, the site for my own freelance brand.",
   "count": 2
  },
  {
@@ -1813,7 +1813,7 @@ window.DASHBOARDS = [
  {
   "tool": "web",
   "title": "Xtract Studio",
-  "cat": "Agency website",
+  "cat": "My own freelance brand",
   "img": "assets/dashboards/web-xtract-studio.webp",
   "url": "https://www.xtractstudio.com/",
   "w": 1440,
@@ -1954,7 +1954,7 @@ window.DASHBOARDS = [
  {
   "tool": "landing",
   "title": "Xtract Studio Signature",
-  "cat": "Agency landing page",
+  "cat": "My own brand landing page",
   "img": "assets/dashboards/landing-xtract-studio-premium.webp",
   "imgM": "assets/dashboards/landing-xtract-studio-premium-m.webp",
   "url": "landing/xtract-studio-premium/",
