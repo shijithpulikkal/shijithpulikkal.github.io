@@ -79,7 +79,7 @@ window.CATEGORIES = [
   "title": "UI / App Design",
   "kind": "ui",
   "url": "dashboards.html?tool=ui",
-  "cover": "assets/covers/ui.webp?v=2",
+  "cover": "assets/covers/ui.webp?v=3",
   "blurb": "Mobile app interfaces designed in Figma: Xtract Insights, a calm, data-rich business analytics app for Xtract Studio clients, with a design system, a clickable prototype and a launch film.",
   "count": 9
  },
@@ -1723,15 +1723,15 @@ window.DASHBOARDS = [
   "tool": "ui",
   "title": "Xtract Insights · App overview",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-overview.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-overview.webp?v=3",
   "w": 1440,
-  "h": 900
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Launch film · neon glass arrow",
   "cat": "Xtract Insights · App film",
-  "img": "assets/dashboards/ui-xtract-insights-film.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-film.webp?v=3",
   "url": "assets/ui/xtract-insights-app-film.mp4",
   "embed": "assets/ui/xtract-insights-app-film.mp4",
   "embedH": 720,
@@ -1742,64 +1742,64 @@ window.DASHBOARDS = [
   "tool": "ui",
   "title": "Welcome",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-welcome.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-welcome-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-welcome.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-welcome-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Sign in",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-signin.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-signin-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-signin.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-signin-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Dashboard overview",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-dashboard.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-dashboard-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-dashboard.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-dashboard-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Report detail · Website traffic",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-report.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-report-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-report.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-report-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Insights feed",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-insights.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-insights-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-insights.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-insights-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Client switcher",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-clients.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-clients-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-clients.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-clients-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "ui",
   "title": "Profile & settings",
   "cat": "Xtract Insights · Mobile app",
-  "img": "assets/dashboards/ui-xtract-insights-profile.webp?v=2",
-  "imgM": "assets/dashboards/ui-xtract-insights-profile-m.webp?v=2",
+  "img": "assets/dashboards/ui-xtract-insights-profile.webp?v=3",
+  "imgM": "assets/dashboards/ui-xtract-insights-profile-m.webp?v=3",
   "w": 1440,
-  "h": 1080
+  "h": 1152
  },
  {
   "tool": "web",
