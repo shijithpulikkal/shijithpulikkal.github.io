@@ -19,7 +19,8 @@
     app: { ext: true, pill: 'Live app', label: () => 'Interactive web app', go: `Open app ${ICON.ext}` },
     dashboards: { ext: false, pill: 'Dashboards', label: c => `${c.count} dashboards`, go: `View gallery ${ICON.arrow}` },
     sites: { ext: false, pill: 'Websites', label: c => `${c.count} websites`, go: `View gallery ${ICON.arrow}` },
-    landing: { ext: false, pill: 'Landing pages', label: c => `${c.count} live pages`, go: `View gallery ${ICON.arrow}` }
+    landing: { ext: false, pill: 'Landing pages', label: c => `${c.count} live pages`, go: `View gallery ${ICON.arrow}` },
+    ui: { ext: false, pill: 'UI design', label: c => `${c.count} screens & film`, go: `View project ${ICON.arrow}` }
   };
   const kindOf = c => KIND[c.kind] || KIND.dashboards;
   const target = c => kindOf(c).ext ? ' target="_blank" rel="noopener"' : '';
@@ -55,7 +56,7 @@
   const params = new URLSearchParams(location.search);
   const TOOLS = {
     looker: 'Looker Studio', claude: 'Claude', powerbi: 'Power BI', tableau: 'Tableau', sheets: 'Google Sheets',
-    excel: 'Excel', ai: 'AI', animated: 'Animated', web: 'Website', landing: 'Landing page'
+    excel: 'Excel', ai: 'AI', animated: 'Animated', web: 'Website', landing: 'Landing page', ui: 'UI design'
   };
   // old links from before the tabs were merged
   const OLD = { base44: 'ai', lovable: 'ai', softr: 'ai', html: 'claude' };
@@ -68,12 +69,15 @@
   let view = items;
 
   const isLanding = tool === 'landing';
-  const isWeb = tool === 'web' || isLanding;   // websites and landing pages share the site layout
-  const pageTitle = isLanding ? 'Landing Pages' : isWeb ? 'Website Development' : `${toolName} Dashboards`;
+  const isUI = tool === 'ui';
+  const isWeb = tool === 'web' || isLanding || isUI;   // websites and landing pages share the site layout
+  const pageTitle = isUI ? 'UI / App Design' : isLanding ? 'Landing Pages' : isWeb ? 'Website Development' : `${toolName} Dashboards`;
   document.title = `${pageTitle} · Shijith Pulikkal`;
   document.getElementById('gal-title').textContent = pageTitle;
-  const n = items.length, nLabel = `${n} ${isLanding ? 'landing page' : isWeb ? 'website' : 'dashboard'}${n === 1 ? '' : 's'}`;
-  document.getElementById('gal-sub').textContent = isLanding
+  const n = items.length, nLabel = isUI ? 'Xtract Insights mobile app' : `${n} ${isLanding ? 'landing page' : isWeb ? 'website' : 'dashboard'}${n === 1 ? '' : 's'}`;
+  document.getElementById('gal-sub').textContent = isUI
+    ? `${nLabel} · designed in Figma with a full design system and clickable prototype · click any screen to view it full size`
+    : isLanding
     ? `${nLabel} I designed and built · click any one to preview and test it live right here`
     : isWeb
     ? `${nLabel} I designed and built · each one opens the live site`
@@ -84,7 +88,8 @@
     if (isLanding) document.querySelectorAll('.nav a').forEach(a => {      // highlight "Landing pages" in the menu
       if (a.getAttribute('href') === 'dashboards.html?tool=landing') a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
-    const tag = document.querySelector('.gal-head .tagline'); if (tag) tag.textContent = isLanding ? 'Web design · Landing pages' : 'Web design & development';
+    if (isUI) document.querySelectorAll('.nav a[aria-current]').forEach(a => a.removeAttribute('aria-current'));
+    const tag = document.querySelector('.gal-head .tagline'); if (tag) tag.textContent = isUI ? 'Product design · Figma' : isLanding ? 'Web design · Landing pages' : 'Web design & development';
     const s = document.querySelector('.switch'); if (s) s.style.display = 'none';
   }
   document.querySelectorAll('.switch a').forEach(a => a.setAttribute('aria-current', a.dataset.tool === tool ? 'true' : 'false'));
@@ -112,8 +117,8 @@
     gal.classList.toggle('single', view.length === 1);
     gal.innerHTML = view.map((d, i) =>
       `<button class="tile" type="button" data-i="${i}" aria-label="Open ${esc(d.title)}">
-        <img src="${esc(d.img)}" alt="${esc(d.title)} ${isLanding ? 'landing page' : isWeb ? 'website' : toolName + ' dashboard'}" loading="lazy" width="${d.w}" height="${d.h}">
-        ${d.embed ? '<span class="live-tag">Live preview</span>' : ''}
+        <img src="${esc(d.img)}" alt="${esc(d.title)} ${isUI ? 'app screen' : isLanding ? 'landing page' : isWeb ? 'website' : toolName + ' dashboard'}" loading="lazy" width="${d.w}" height="${d.h}">
+        ${d.embed ? `<span class="live-tag">${isUI ? 'Video' : 'Live preview'}</span>` : ''}
         <span class="cap"><small>${esc(d.cat)}</small><b>${esc(d.title)}</b></span></button>`
     ).join('');
   }
@@ -146,15 +151,15 @@
       lbImg.hidden = false;
     }
     if (!d.embed || phone) lbImg.src = phone ? d.imgM : d.img;
-    lbImg.alt = `${d.title} ${isLanding ? 'landing page' : isWeb ? 'website' : toolName + ' dashboard'}`;
+    lbImg.alt = `${d.title} ${isUI ? 'app screen' : isLanding ? 'landing page' : isWeb ? 'website' : toolName + ' dashboard'}`;
     lb.querySelector('[data-f=title]').textContent = d.title;
     lb.querySelector('[data-f=cat]').textContent = d.cat;
-    lb.querySelector('[data-f=tool]').textContent = isLanding ? 'Landing page (HTML, CSS, JS)' : isWeb ? 'Website development' : tool === 'ai' ? d.cat : toolName;
+    lb.querySelector('[data-f=tool]').textContent = isUI ? (d.embed ? 'Remotion (motion design)' : 'Figma (UI design)') : isLanding ? 'Landing page (HTML, CSS, JS)' : isWeb ? 'Website development' : tool === 'ai' ? d.cat : toolName;
     lb.querySelector('[data-f=topic]').textContent = d.cat;
     const link = lb.querySelector('[data-f=link]');
     link.href = d.url || d.img;
-    link.querySelector('.lbl').textContent = isLanding ? (phone ? 'Open live page' : 'Open full page') : isWeb ? 'Visit live website' : d.url ? 'Open live dashboard' : 'View full size';
-    lb.querySelector('.note').textContent = isLanding ? (phone ? 'Opens the live page in a new tab, where you can scroll, tap and play sound and video.' : 'Scroll and click inside the preview to test it, or open the full page in a new tab for sound and video.') : isWeb ? 'Opens the live website in a new tab.' : d.url
+    link.querySelector('.lbl').textContent = isUI ? (d.embed ? 'Play full screen' : 'View full size') : isLanding ? (phone ? 'Open live page' : 'Open full page') : isWeb ? 'Visit live website' : d.url ? 'Open live dashboard' : 'View full size';
+    lb.querySelector('.note').textContent = isUI ? (d.embed ? 'A 30-second launch film for the app, in the Xtract Studio neon glass style.' : 'App screens designed in Figma. All names and figures are sample data.') : isLanding ? (phone ? 'Opens the live page in a new tab, where you can scroll, tap and play sound and video.' : 'Scroll and click inside the preview to test it, or open the full page in a new tab for sound and video.') : isWeb ? 'Opens the live website in a new tab.' : d.url
       ? 'Opens the interactive report in a new tab. Data is anonymised or sample data.'
       : 'Opens the full-size image in a new tab. Data is anonymised or sample data.';
     lb.querySelector('[data-f=count]').textContent = `${cur + 1} of ${view.length}`;
