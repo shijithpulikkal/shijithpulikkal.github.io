@@ -366,3 +366,19 @@ footer a:hover { color: var(--yellow); }
   .hero-top .rule { height: 2px; min-height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--aqua), rgba(104, 203, 219, .05)); }
   .hero-top .rule::before { top: -3.5px; }
 }
+
+/* Promo & brand videos */
+.vid-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+@media (max-width: 900px) { .vid-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .vid-grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; } }
+.vid-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
+.vid-card:hover { border-color: rgba(104, 203, 219, .5); transform: translateY(-3px); }
+.vid-frame { position: relative; aspect-ratio: 9 / 16; background: #00151f; }
+.vid-frame video { width: 100%; height: 100%; display: block; object-fit: cover; background: #00151f; }
+.vid-new { position: absolute; top: 12px; left: 12px; background: var(--yellow); color: var(--midnight); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; pointer-events: none; }
+.vid-body { padding: 18px 20px 22px; }
+.vid-body h3 { margin: 6px 0 8px; font-size: 21px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; color: var(--white); }
+.vid-body p { margin: 0; color: var(--muted); font-size: 15px; }
+.vid-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-weight: 700; font-size: 15px; color: var(--yellow); }
+.vid-link:hover { color: var(--gold); }
+.vid-link svg { width: 16px; height: 16px; }
