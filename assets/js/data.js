@@ -30,6 +30,7 @@ window.CATEGORIES = [
  },
  {
   "id": "tableau",
+  "hero": false,
   "title": "Tableau Dashboards",
   "kind": "dashboards",
   "url": "dashboards.html?tool=tableau",
@@ -39,6 +40,7 @@ window.CATEGORIES = [
  },
  {
   "id": "sheets",
+  "hero": false,
   "title": "Google Sheets Dashboards",
   "kind": "dashboards",
   "url": "dashboards.html?tool=sheets",
@@ -48,6 +50,7 @@ window.CATEGORIES = [
  },
  {
   "id": "excel",
+  "hero": false,
   "title": "Excel Dashboards",
   "kind": "dashboards",
   "url": "dashboards.html?tool=excel",
@@ -57,6 +60,7 @@ window.CATEGORIES = [
  },
  {
   "id": "ai",
+  "hero": false,
   "title": "AI Dashboards",
   "kind": "dashboards",
   "url": "dashboards.html?tool=ai",
