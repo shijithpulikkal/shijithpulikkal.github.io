@@ -646,35 +646,39 @@ html.from-file .reels-note .file-note{display:inline}
         <div class="eyebrow">Golden memories</div>
         <h2>Reels from the <em>shore</em></h2>
       </div>
-      <p class="lead">Sixty years after Chemmeen's cameras left, the same sea still sets the rhythm here. Four short films from 2009 of Nattika's fishermen at work: boats in the surf, nets on the sand, and the catch sold straight from the boat.</p>
+      <p class="lead">Sixty years after Chemmeen's cameras left, the same sea still sets the rhythm here. Start with our tribute to the fishermen, then watch the four short films from 2009 it draws on: boats in the surf, nets on the sand, and the catch sold straight from the boat.</p>
     </div>
     <div class="reels">
       <div class="stage reveal">
-        <button class="yt-poster" type="button" data-yt="x_eXkKv9-8Y" style="background-image:url('https://i.ytimg.com/vi/x_eXkKv9-8Y/hqdefault.jpg')" aria-label="Play video: Fish to the waiting customers (2009)">
+        <button class="yt-poster" type="button" data-src="assets/nattika-tribute.mp4" data-poster="assets/nattika-tribute-poster.jpg" style="background-image:url('assets/nattika-tribute-poster.jpg')" aria-label="Play video: Tribute to the Fishermen (2026)">
           <span class="play" aria-hidden="true"></span>
-          <span class="cap"><small>Now showing · 01</small><b>Fish to the waiting customers <span class="yr">2009</span></b></span>
+          <span class="cap"><small>Now showing · 01</small><b>Tribute to the Fishermen <span class="yr">2026</span></b></span>
         </button>
       </div>
       <ol class="playlist reveal" aria-label="Videos">
-        <li><button type="button" class="pl-item on" data-yt="x_eXkKv9-8Y" data-title="Fish to the waiting customers" data-year="2009" aria-current="true">
-          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/x_eXkKv9-8Y/mqdefault.jpg')"><i>01</i></span>
+        <li><button type="button" class="pl-item on" data-src="assets/nattika-tribute.mp4" data-poster="assets/nattika-tribute-poster.jpg" data-title="Tribute to the Fishermen" data-year="2026" aria-current="true">
+          <span class="pl-thumb" style="background-image:url('assets/nattika-tribute-thumb.jpg')"><i>01</i></span>
+          <span class="pl-text"><b>Tribute to the Fishermen <span class="yr">2026</span></b><small>The 2009 footage cut into one short film, 2 min 20 s</small></span>
+        </button></li>
+        <li><button type="button" class="pl-item" data-yt="x_eXkKv9-8Y" data-title="Fish to the waiting customers" data-year="2009">
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/x_eXkKv9-8Y/mqdefault.jpg')"><i>02</i></span>
           <span class="pl-text"><b>Fish to the waiting customers <span class="yr">2009</span></b><small>The boats come in and buyers crowd the sand</small></span>
         </button></li>
         <li><button type="button" class="pl-item" data-yt="0nV4-ATGsoo" data-title="Nattika, a fishing beach" data-year="2009">
-          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/0nV4-ATGsoo/mqdefault.jpg')"><i>02</i></span>
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/0nV4-ATGsoo/mqdefault.jpg')"><i>03</i></span>
           <span class="pl-text"><b>Nattika, a fishing beach <span class="yr">2009</span></b><small>A morning on the working shore</small></span>
         </button></li>
         <li><button type="button" class="pl-item" data-yt="qLEi73jmptM" data-title="Traditional fishing at Nattika" data-year="2009">
-          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/qLEi73jmptM/mqdefault.jpg')"><i>03</i></span>
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/qLEi73jmptM/mqdefault.jpg')"><i>04</i></span>
           <span class="pl-text"><b>Traditional fishing at Nattika <span class="yr">2009</span></b><small>Nets, hands and old ways of the sea</small></span>
         </button></li>
         <li><button type="button" class="pl-item" data-yt="SFghRISpCbE" data-title="Country boats at sea" data-year="2009">
-          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/SFghRISpCbE/mqdefault.jpg')"><i>04</i></span>
+          <span class="pl-thumb" style="background-image:url('https://i.ytimg.com/vi/SFghRISpCbE/mqdefault.jpg')"><i>05</i></span>
           <span class="pl-text"><b>Country boats at sea <span class="yr">2009</span></b><small>Pushing off through the surf</small></span>
         </button></li>
       </ol>
     </div>
-    <p class="reels-note reveal">Videos published on 2 March 2009 by <a href="https://www.youtube.com/@indiavideodotorg" target="_blank" rel="noopener">indiavideo.org</a> on YouTube.<span class="file-note"> This page is open as a file, so YouTube won't play videos inside it and they open in a new tab. To watch them here, double-click <b>Open Nattika page.bat</b> in the nattika-beach folder.</span></p>
+    <p class="reels-note reveal">The tribute film is edited from archive footage. The 2009 videos were published on 2 March 2009 by <a href="https://www.youtube.com/@indiavideodotorg" target="_blank" rel="noopener">indiavideo.org</a> on YouTube.<span class="file-note"> This page is open as a file, so YouTube won't play videos inside it and they open in a new tab. To watch them here, double-click <b>Open Nattika page.bat</b> in the nattika-beach folder.</span></p>
   </div>
 </section>
 
@@ -872,7 +876,18 @@ html.from-file .reels-note .file-note{display:inline}
   const fromFile = location.protocol === "file:";
   if (fromFile) document.documentElement.classList.add("from-file");
   const items = [...document.querySelectorAll(".pl-item")];
-  const play = (id, title) => {
+  const playFile = (src, poster, title) => {                            // our own film: a plain <video>, works from disk too
+    const v = document.createElement("video");
+    v.src = src; if (poster) v.poster = poster;
+    v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = "auto";
+    v.setAttribute("title", title);
+    v.style.cssText = "position:absolute;inset:0;width:100%;height:100%;background:#000";
+    stage.replaceChildren(v);
+    v.play().catch(() => {});
+    document.dispatchEvent(new CustomEvent("nattika:video"));          // fade the sea sound out
+  };
+  const play = (id, title, el) => {
+    if (el && el.dataset.src) { playFile(el.dataset.src, el.dataset.poster, title); return; }
     if (fromFile) { window.open("https://www.youtube.com/watch?v=" + id, "_blank", "noopener"); return; }
     const f = document.createElement("iframe");
     f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
@@ -883,12 +898,12 @@ html.from-file .reels-note .file-note{display:inline}
     document.dispatchEvent(new CustomEvent("nattika:video"));          // fade the sea sound out
   };
   stage.addEventListener("click", e => {
-    const b = e.target.closest(".yt-poster"); if (b) play(b.dataset.yt, b.getAttribute("aria-label").replace("Play video: ", ""));
+    const b = e.target.closest(".yt-poster"); if (b) play(b.dataset.yt, b.getAttribute("aria-label").replace("Play video: ", ""), b);
   });
   items.forEach((it, i) => it.addEventListener("click", () => {
     items.forEach(x => { x.classList.toggle("on", x === it); x.toggleAttribute("aria-current", x === it); });
-    play(it.dataset.yt, it.dataset.title + " (" + it.dataset.year + ")");
-    if (fromFile) {                                                      // keep a poster on the stage
+    play(it.dataset.yt, it.dataset.title + " (" + it.dataset.year + ")", it);
+    if (fromFile && !it.dataset.src) {                                                      // keep a poster on the stage
       stage.innerHTML = '<button class="yt-poster" type="button" data-yt="' + it.dataset.yt + '" style="background-image:url(\'https://i.ytimg.com/vi/' + it.dataset.yt + '/hqdefault.jpg\')" aria-label="Play video: ' + it.dataset.title + ' (' + it.dataset.year + ')"><span class="play" aria-hidden="true"></span><span class="cap"><small>Now showing · ' + String(i + 1).padStart(2, "0") + '</small><b>' + it.dataset.title + ' <span class="yr">' + it.dataset.year + '</span></b></span></button>';
     }
   }));
