@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ml">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,17 +7,37 @@
 <meta name="description" content="Nattika Beach, Thrissur, Kerala: three kilometres of quiet sand on the Arabian Sea, the shore where Chemmeen was filmed, and a coast with centuries of history.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+Malayalam:wght@400;500;600&family=Noto+Sans+Malayalam:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --night:#0f0806; --night-2:#1a0e09; --ember:#e8641e; --flame:#f28a2e; --gold:#f4b54a; --gold-soft:#e9c98f;
   --sand:#f6efe4; --sand-2:#ede2d0; --ink:#21160f; --ink-soft:#5b4a3d; --line:rgba(33,22,15,.14);
   --on-dark:#f6efe4; --on-dark-soft:rgba(246,239,228,.68); --line-dark:rgba(246,239,228,.14);
-  --serif:"Cormorant Garamond", Georgia, serif; --sans:Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:"Cormorant Garamond", "Noto Serif Malayalam", Georgia, serif; --sans:Inter, "Noto Sans Malayalam", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ml:"Noto Serif Malayalam", serif;
   --max:1180px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
+
+/* LANGUAGE SWITCH (EN / മല) */
+.nav-right{display:flex;align-items:center;gap:26px}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:40px;border:1px solid var(--line-dark);background:rgba(15,8,6,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.lang-switch button{min-width:44px;height:34px;padding:0 12px;border:0;border-radius:30px;background:none;color:var(--on-dark-soft);font:600 .78rem/1 var(--sans);letter-spacing:.08em;cursor:pointer;transition:background .3s,color .3s}
+.lang-switch button[lang="ml"]{font:500 .9rem/1 "Noto Sans Malayalam",var(--sans);letter-spacing:0}
+.lang-switch button:hover{color:var(--on-dark)}
+.lang-switch button[aria-pressed="true"]{background:var(--gold);color:var(--night)}
+.lang-switch button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* Malayalam reading: taller lines, no tracking, upright accents */
+html[lang="ml"] body{line-height:1.85}
+html[lang="ml"] body *:not(.lang-switch button){letter-spacing:normal!important}
+html[lang="ml"] h2{line-height:1.32;font-size:clamp(2rem,4.2vw,3.3rem)}
+html[lang="ml"] h3{line-height:1.42}
+html[lang="ml"] h2 em,html[lang="ml"] h3 em,html[lang="ml"] b em{font-style:normal}
+html[lang="ml"] nav.top ul{gap:24px}
+html[lang="ml"] nav.top ul a{font-size:.86rem;text-transform:none}
+html[lang="ml"] .eyebrow{font-size:.84rem;text-transform:none}
+html[lang="ml"] .v-cell li b{white-space:nowrap}
 html{scroll-behavior:smooth}
 body{background:var(--sand);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
@@ -414,7 +434,7 @@ html.from-file .reels-note .file-note{display:inline}
 <nav class="top" id="nav">
   <div class="wrap">
     <a href="#top" class="brand brand-logo" aria-label="Nattika Beach, back to top"><img src="assets/nattika-logo-sm.webp" alt="Nattika Beach" width="440" height="153"></a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="nav-right">
     <ul id="menu">
       <li><a href="#about">The Shore</a></li>
       <li><a href="#history">History</a></li>
@@ -424,6 +444,12 @@ html.from-file .reels-note .file-note{display:inline}
       <li><a href="#resorts">Stay</a></li>
       <li><a href="#visit">Visit</a></li>
     </ul>
+    <div class="lang-switch" role="group" aria-label="Language / ഭാഷ">
+      <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+      <button type="button" data-lang="ml" lang="ml" aria-pressed="true" title="മലയാളം">മല</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
   </div>
 </nav>
 
@@ -1194,6 +1220,70 @@ html.from-file .reels-note .file-note{display:inline}
     requestAnimationFrame(frame);
   };
   requestAnimationFrame(frame);
+})();
+</script>
+<script src="assets/nattika-ml.js"></script>
+<script>
+/* English / Malayalam switch. Malayalam is the default; the choice is remembered.
+   Every element whose English innerHTML is a key in NATTIKA_ML.TEXT is swapped, plus listed attributes.
+   ?lang=en or ?lang=ml in the address forces a language. */
+(() => {
+  const D = window.NATTIKA_ML; if (!D) return;
+  const KEY = "nattika-lang", html = document.documentElement;
+  const norm = s => s.replace(/\s+/g, " ").trim();
+  const units = [], attrs = [];
+  let last = null;
+  for (const el of document.body.querySelectorAll("*")) {
+    if (last && last.contains(el)) continue;
+    if (el.closest("script,style,svg,canvas,.lang-switch")) continue;
+    const h = el.innerHTML; if (!h || h.length > 4000) continue;
+    const ml = D.TEXT[norm(h)];
+    if (ml !== undefined) { units.push({ el, en: h, ml }); last = el; }
+  }
+  for (const el of document.querySelectorAll("[alt],[aria-label],[title],[data-title]")) {
+    if (el.closest(".lang-switch")) continue;
+    for (const a of ["alt", "aria-label", "title", "data-title"]) {
+      const v = el.getAttribute(a); if (v && D.ATTR[v] !== undefined) attrs.push({ el, a, en: v, ml: D.ATTR[v] });
+    }
+  }
+  const desc = document.querySelector('meta[name="description"]');
+  const en = { title: document.title, desc: desc && desc.content };
+  const btns = [...document.querySelectorAll(".lang-switch button")];
+  let lang = "ml";
+
+  // the sea-sound button rewrites its own label; translate it as it changes
+  const sea = document.getElementById("seaBtn");
+  const fixSea = () => {
+    if (!sea) return;
+    const st = sea.querySelector(".state");
+    if (lang === "ml") {
+      if (st && D.STATE[st.textContent]) st.textContent = D.STATE[st.textContent];
+      for (const a of ["aria-label", "title"]) { const v = sea.getAttribute(a); if (D.ATTR[v]) sea.setAttribute(a, D.ATTR[v]); }
+    } else {
+      const back = (map, v) => Object.keys(map).find(k => map[k] === v);
+      if (st) { const k = back(D.STATE, st.textContent); if (k) st.textContent = k; }
+      for (const a of ["aria-label", "title"]) { const k = back(D.ATTR, sea.getAttribute(a)); if (k) sea.setAttribute(a, k); }
+    }
+  };
+  if (sea) new MutationObserver(fixSea).observe(sea, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ["aria-label"] });
+
+  const apply = (l, save) => {
+    lang = l === "en" ? "en" : "ml";
+    const m = lang === "ml";
+    for (const u of units) u.el.innerHTML = m ? u.ml : u.en;
+    for (const t of attrs) t.el.setAttribute(t.a, m ? t.ml : t.en);
+    html.lang = lang;
+    document.title = m ? D.TITLE : en.title;
+    if (desc) desc.content = m ? D.DESCRIPTION : en.desc;
+    btns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    fixSea();
+    if (save) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+  };
+  btns.forEach(b => b.addEventListener("click", () => apply(b.dataset.lang, true)));
+
+  let start = new URLSearchParams(location.search).get("lang");
+  if (!start) { try { start = localStorage.getItem(KEY); } catch (e) {} }
+  apply(start || "ml", false);
 })();
 </script>
 </body>
