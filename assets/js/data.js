@@ -119,7 +119,7 @@ window.CATEGORIES = [
   "title": "Branding & Identity",
   "kind": "album",
   "url": "https://photos.app.goo.gl/TsWAumEKUmp6vTY36",
-  "cover": "assets/covers/branding-trophy.webp",
+  "cover": "assets/covers/branding-trophy-teal.webp",
   "blurb": "Logos, print, packaging, corporate gifts and marketing collateral.",
   "hero": false
  },
